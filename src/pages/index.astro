@@ -617,16 +617,32 @@ const FAQS = [
 
       <!-- TAB 2: Adicionar ou Subtrair Dias -->
       <div id="tab-add-subtract" class="tab-content hidden">
+        <!-- Hero Banner for Add/Subtract -->
+        <section class="mb-8 py-10 px-6 sm:px-8 rounded-xl mesh-gradient-bg border border-hairline text-center relative overflow-hidden">
+          <div class="relative z-10 max-w-2xl mx-auto">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-canvas-elevated/90 backdrop-blur border border-hairline shadow-2xs mb-4">
+              <span class="flex items-center gap-1.5 font-mono text-[11px] font-medium text-link uppercase tracking-wider">
+                <span class="w-1.5 h-1.5 rounded-full bg-link animate-pulse"></span>
+                Adicionar / Subtrair
+              </span>
+              <span class="text-hairline select-none">•</span>
+              <span class="text-mute font-mono text-[11px] tracking-tight">
+                Datas Futuras e Passadas
+              </span>
+            </div>
+            <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-ink mb-2.5 font-display">
+              Somar Dias em Datas: Calcule uma Data Futura ou Passada
+            </h2>
+            <p class="text-sm sm:text-base text-body leading-relaxed max-w-xl mx-auto">
+              Adicione ou subtraia dias, semanas, meses e anos a uma data de início.
+              Escolha a operação, defina os valores e veja a data resultante,
+              o dia da semana e o tempo restante no ano — sem sair da página.
+            </p>
+          </div>
+        </section>
+
         <div class="card-elevated mb-6">
           <div class="max-w-2xl mx-auto space-y-5">
-            <p class="text-sm text-body mb-4">
-              Use esta aba para <strong class="text-ink font-semibold">somar dias</strong>
-              a uma data ou subtrair dias de uma data. É uma maneira prática de fazer
-              <strong class="text-ink font-semibold">somar dias em datas</strong>
-ing
-              descobrir uma data futura ou passada — útil para prazos de entrega,
-              contagem regressiva de eventos ou planejamento de viagens.
-            </p>
             <div>
               <label
                 for="as-start-date"
@@ -779,6 +795,30 @@ ing
 
       <!-- TAB 3: Calculadora de Dias Úteis -->
       <div id="tab-business-days" class="tab-content hidden">
+        <!-- Hero Banner for Business Days -->
+        <section class="mb-8 py-10 px-6 sm:px-8 rounded-xl mesh-gradient-bg border border-hairline text-center relative overflow-hidden">
+          <div class="relative z-10 max-w-2xl mx-auto">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-canvas-elevated/90 backdrop-blur border border-hairline shadow-2xs mb-4">
+              <span class="flex items-center gap-1.5 font-mono text-[11px] font-medium text-link uppercase tracking-wider">
+                <span class="w-1.5 h-1.5 rounded-full bg-link animate-pulse"></span>
+                Dias Úteis
+              </span>
+              <span class="text-hairline select-none">•</span>
+              <span class="text-mute font-mono text-[11px] tracking-tight">
+                Dias Trabalhados e Feriados
+              </span>
+            </div>
+            <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-ink mb-2.5 font-display">
+              Calculadora de Dias Úteis: Conte Dias Trabalhados Entre Datas
+            </h2>
+            <p class="text-sm sm:text-base text-body leading-relaxed max-w-xl mx-auto">
+              Conte quantos dias úteis existem entre duas datas, excluindo fins de
+              semana e feriados públicos do país que você selecionar. Ideal para
+              prazos de entrega, SLAs, faturamento e planejamento de folga.
+            </p>
+          </div>
+        </section>
+
         <div class="card-elevated mb-6">
           <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-5 pb-4 border-b border-hairline">
             <div>
@@ -952,6 +992,30 @@ ing
 
       <!-- TAB 4: Hub de Feriados Nacionais (País Dinâmico) -->
       <div id="tab-holidays" class="tab-content hidden">
+        <!-- Hero Banner for Holidays -->
+        <section class="mb-8 py-10 px-6 sm:px-8 rounded-xl mesh-gradient-bg border border-hairline text-center relative overflow-hidden">
+          <div class="relative z-10 max-w-2xl mx-auto">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-canvas-elevated/90 backdrop-blur border border-hairline shadow-2xs mb-4">
+              <span class="flex items-center gap-1.5 font-mono text-[11px] font-medium text-link uppercase tracking-wider">
+                <span class="w-1.5 h-1.5 rounded-full bg-link animate-pulse"></span>
+                Feriados
+              </span>
+              <span class="text-hairline select-none">•</span>
+              <span class="text-mute font-mono text-[11px] tracking-tight">
+                Contagem Regressiva
+              </span>
+            </div>
+            <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-ink mb-2.5 font-display">
+              Contagem Regressiva de Feriados: Saiba Quantos Dias Faltam
+            </h2>
+            <p class="text-sm sm:text-base text-body leading-relaxed max-w-xl mx-auto">
+              Veja exatamente quantos dias, horas e minutos faltam para cada feriado
+              nacional do seu país. Escolha o país e o ano, e cada feriado mostra uma
+              contagem regressiva ao vivo — como Em 24 dias ou Amanhã.
+            </p>
+          </div>
+        </section>
+
         <div class="card-elevated mb-6">
           <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-5 pb-4 border-b border-hairline">
             <div>
