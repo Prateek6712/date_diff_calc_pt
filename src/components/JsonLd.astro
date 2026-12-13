@@ -1,0 +1,138 @@
+---
+interface WebApplicationConfig {
+  name: string;
+  description: string;
+  features?: string[];
+}
+
+interface Props {
+  siteUrl?: string;
+  /** Clean, query-free page path used for page-specific @id values. */
+  pagePath?: string;
+  faqs?: { question: string; answer: string }[];
+  breadcrumbs?: { name: string; url: string }[];
+  /** Emit a page-specific WebApplication entity when supplied. */
+  webApplication?: WebApplicationConfig | false;
+}
+
+const {
+  siteUrl = 'https://onlinedayscalculator.com',
+  pagePath = '/',
+  faqs = [],
+  breadcrumbs = [],
+  webApplication,
+} = Astro.props;
+
+// Always use the pathname so query parameters can never leak into schema URLs.
+const cleanPath = new URL(pagePath, siteUrl).pathname;
+const pageUrl = new URL(cleanPath, siteUrl).href;
+
+const organization = {
+  '@type': 'Organization',
+  '@id': `${siteUrl}/#organization`,
+  name: 'Days Calculator',
+  url: siteUrl,
+  logo: {
+    '@type': 'ImageObject',
+    url: `${siteUrl}/og-image.png`,
+    width: 1200,
+    height: 630,
+  },
+};
+
+const website = {
+  '@type': 'WebSite',
+  '@id': `${siteUrl}/#website`,
+  url: siteUrl,
+  name: 'Days Calculator',
+  description:
+    'Free online days calculator for date differences, real days, business days, working days, hours to days, and national holiday countdowns.',
+  publisher: { '@id': `${siteUrl}/#organization` },
+  inLanguage: 'en',
+};
+
+const app = webApplication
+  ? {
+      '@type': 'WebApplication',
+      '@id': `${pageUrl}#app`,
+      name: webApplication.name,
+      alternateName: [
+        'Online Days Calculator',
+        'Date Difference Calculator',
+        'Business Days Calculator',
+        'How Many Days Calculator',
+        'Days Between Dates Calculator',
+        'Holiday Countdown',
+      ],
+      url: pageUrl,
+      description: webApplication.description,
+      applicationCategory: 'UtilityApplication',
+      applicationSubCategory: 'Date and Time Calculator',
+      operatingSystem: 'Web Browser',
+      browserRequirements: 'Requires JavaScript',
+      isAccessibleForFree: true,
+      offers: {
+        '@type': 'Offer',
+        price: '0',
+        priceCurrency: 'USD',
+        availability: 'https://schema.org/InStock',
+      },
+      featureList: webApplication.features ?? [
+        'Date difference calculator with calendar picker',
+        'Real days and calendar days count between two dates',
+        'Business/working days calculation (excludes weekends)',
+        'International holiday countdowns',
+        'Add/subtract days, weeks, months, years from any date',
+        'Hours to days conversion with minutes and seconds',
+      ],
+      screenshot: `${siteUrl}/og-image.png`,
+      isPartOf: { '@id': `${siteUrl}/#website` },
+      publisher: { '@id': `${siteUrl}/#organization` },
+    }
+  : null;
+
+const faqPage =
+  faqs.length > 0
+    ? {
+        '@type': 'FAQPage',
+        '@id': `${pageUrl}#faq`,
+        mainEntity: faqs.map((faq) => ({
+          '@type': 'Question',
+          name: faq.question,
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: faq.answer,
+          },
+        })),
+      }
+    : null;
+
+const breadcrumbList =
+  breadcrumbs.length > 0
+    ? {
+        '@type': 'BreadcrumbList',
+        '@id': `${pageUrl}#breadcrumb`,
+        itemListElement: breadcrumbs.map((crumb, index) => ({
+          '@type': 'ListItem',
+          position: index + 1,
+          name: crumb.name,
+          item: new URL(crumb.url, siteUrl).href,
+        })),
+      }
+    : null;
+
+const graph = [
+  organization,
+  website,
+  ...(app ? [app] : []),
+  ...(faqPage ? [faqPage] : []),
+  ...(breadcrumbList ? [breadcrumbList] : []),
+];
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': graph,
+};
+---
+
+<script type="application/ld+json" set:html={JSON.stringify(jsonLd, null, 2)} />

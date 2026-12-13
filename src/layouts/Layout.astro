@@ -1,0 +1,152 @@
+---
+import '../styles/global.css';
+import JsonLd from '../components/JsonLd.astro';
+
+interface Props {
+  title?: string;
+  description?: string;
+  /** Absolute URL or root-relative path. Defaults to /og-image.png */
+  image?: string;
+  imageAlt?: string;
+  /** Absolute URL or root-relative path. Defaults to the current pathname. */
+  canonical?: string;
+  type?: 'website' | 'article';
+  noindex?: boolean;
+  keywords?: string[];
+  faqs?: { question: string; answer: string }[];
+  breadcrumbs?: { name: string; url: string }[];
+  /** Emit a page-specific WebApplication entity. Omit on non-calculator pages. */
+  webApplication?: {
+    name: string;
+    description: string;
+    features?: string[];
+  };
+}
+
+const SITE_URL = 'https://onlinedayscalculator.com';
+const SITE_NAME = 'Days Calculator';
+
+const {
+  title = 'Days Calculator – Date Difference & Business Days Calculator',
+  description = 'Free days calculator to count the number of days between two dates. Get calendar days, business days, weekends, weeks, and hours instantly in your browser.',
+  image = '/og-image.png',
+  imageAlt = 'Days Calculator – count days between two dates, business days and hours',
+  canonical,
+  type = 'website',
+  noindex = false,
+  keywords = [],
+  faqs = [],
+  breadcrumbs = [],
+  webApplication,
+} = Astro.props;
+
+// Canonical is derived from the current route so every page points at itself.
+// Only the pathname is kept: query params such as ?start=, ?end=, ?date=,
+// ?operation= and ?country= must never appear in the canonical, Open Graph URL
+// or structured data.
+const pathname = Astro.url?.pathname || '/';
+const requestedPath = canonical ? new URL(canonical, SITE_URL).pathname : pathname;
+const cleanPath = requestedPath === '' ? '/' : requestedPath;
+const canonicalURL = new URL(cleanPath, SITE_URL).href;
+const imageURL = new URL(image, SITE_URL).href;
+const isHome = cleanPath === '/' || cleanPath === '';
+
+const BRAND = ` | ${SITE_NAME}`;
+const rawTitle = isHome
+  ? title
+  : title.length + BRAND.length <= 60
+    ? `${title}${BRAND}`
+    : title;
+const pageTitle =
+  rawTitle.length <= 60
+    ? rawTitle
+    : rawTitle.slice(0, 57).replace(/\s+\S*$/, '') + '…';
+const metaDescription =
+  description.length <= 160
+    ? description
+    : description.slice(0, 157).replace(/\s+\S*$/, '') + '…';
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="/favicon-96x96.png?v=2" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=2" />
+    <link rel="shortcut icon" href="/favicon.ico?v=2" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2" />
+    <meta name="apple-mobile-web-app-title" content="onlinedayscalculator.com" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="generator" content={Astro.generator} />
+
+    <!-- Primary meta -->
+    <title>{pageTitle}</title>
+    <meta name="description" content={metaDescription} />
+    {keywords.length > 0 && <meta name="keywords" content={keywords.join(', ')} />}
+    <meta name="author" content={SITE_NAME} />
+    <meta name="application-name" content={SITE_NAME} />
+    <link rel="canonical" href={canonicalURL} />
+    <meta
+      name="robots"
+      content={noindex
+        ? 'noindex, nofollow'
+        : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'}
+    />
+    <meta name="googlebot" content={noindex ? 'noindex, nofollow' : 'index, follow'} />
+    <meta name="theme-color" content="#0070f3" />
+    <meta name="color-scheme" content="light dark" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content={type} />
+    <meta property="og:site_name" content={SITE_NAME} />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:url" content={canonicalURL} />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={metaDescription} />
+    <meta property="og:image" content={imageURL} />
+    <meta property="og:image:secure_url" content={imageURL} />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={imageAlt} />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={metaDescription} />
+    <meta name="twitter:image" content={imageURL} />
+    <meta name="twitter:image:alt" content={imageAlt} />
+    <meta name="twitter:url" content={canonicalURL} />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Script to prevent theme flash -->
+    <script is:inline>
+      const savedTheme = localStorage.getItem('theme');
+      if (
+        savedTheme === 'dark' ||
+        (!savedTheme && window.matchMedia('(prefers-color-scheme: dark)').matches)
+      ) {
+        document.documentElement.classList.add('dark');
+      } else {
+        document.documentElement.classList.remove('dark');
+      }
+    </script>
+  </head>
+  <body class="bg-canvas text-ink antialiased min-h-screen">
+    <JsonLd
+      siteUrl={SITE_URL}
+      pagePath={cleanPath}
+      faqs={faqs}
+      breadcrumbs={breadcrumbs}
+      webApplication={webApplication}
+    />
+    <slot />
+  </body>
+</html>
