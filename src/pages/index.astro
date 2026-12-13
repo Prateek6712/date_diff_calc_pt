@@ -8,10 +8,19 @@ import { COUNTRIES } from "../data/holidays";
 
 const KEYWORDS = [
   "calculadora de dias",
-  "dias entre duas datas",
-  "calculadora de diferença de datas",
+  "calculadora de dias entre datas",
+  "calculadora de dias corridos",
+  "calculadora de dias úteis",
+  "calculadora de dias trabalhados",
+  "quantos dias tem um ano",
+  "quantos dias",
+  "quantos dias faltam para o natal",
+  "falta quantos dias para o natal",
+  "contagem dias",
+  "contador de datas",
+  "somar dias",
+  "somar dias em datas",
   "quantos dias calculadora",
-  "número de dias calculadora",
   "horas para dias calculadora",
   "quantos dias desde calculadora",
   "quantos dias vivo calculadora",
@@ -610,6 +619,14 @@ const FAQS = [
       <div id="tab-add-subtract" class="tab-content hidden">
         <div class="card-elevated mb-6">
           <div class="max-w-2xl mx-auto space-y-5">
+            <p class="text-sm text-body mb-4">
+              Use esta aba para <strong class="text-ink font-semibold">somar dias</strong>
+              a uma data ou subtrair dias de uma data. É uma maneira prática de fazer
+              <strong class="text-ink font-semibold">somar dias em datas</strong>
+ing
+              descobrir uma data futura ou passada — útil para prazos de entrega,
+              contagem regressiva de eventos ou planejamento de viagens.
+            </p>
             <div>
               <label
                 for="as-start-date"
@@ -1002,13 +1019,16 @@ const FAQS = [
               entre duas datas calendário. Escolha uma data de início, escolha uma
               data de fim, e a calculadora subtrai uma da outra para dar um número
               exato — sem contar caixas em um planejador de parede e sem adivinhar
-              se um mês tem 28, 30 ou 31 dias.
+              se um mês tem 28, 30 ou 31 dias. Muitas pessoas também usam para
+              descobrir <strong class="text-ink font-semibold">quantos dias tem um ano</strong>
+              ou para fazer uma <strong class="text-ink font-semibold">contagem de dias</strong>
+              até um evento.
             </p>
             <p>
-              Esta página é mais que uma subtração básica. Ela funciona como uma
-              <strong class="text-ink font-semibold">
-                calculadora de quantos dias
-              </strong>
+              Esta página é mais que uma subtração básica. Ela funciona como um
+              <strong class="text-ink font-semibold">contador de datas</strong>
+              e uma
+              <strong class="text-ink font-semibold">calculadora de quantos dias</strong>
               , uma{' '}
               <strong class="text-ink font-semibold">
                 calculadora de diferença de dias
@@ -1203,12 +1223,14 @@ const FAQS = [
             </div>
             <div>
               <h3 class="font-semibold text-ink mb-1.5 text-sm">
-                Calculadora de Número de Dias
+                Calculadora de Dias Corridos e de Número de Dias
               </h3>
               <p class="text-sm leading-relaxed text-body">
-                Precisa do total incluindo ambas as extremidades? Marque Incluir dia
-                final. Uma estadia de hotel de sexta a domingo são dois dias decorridos,
-                mas três noites.
+                Esta calculadora de dias corridos conta todos os dias do período,
+                incluindo fins de semana. Precisa do total incluindo ambas as
+                extremidades? Marque Incluir dia final. Uma estadia de hotel de sexta a
+                domingo são dois dias decorridos, mas três noites. Uma folga de segunda
+                a sexta são quatro dias decorridos, mas cinco no calendário.
               </p>
             </div>
             <div>
@@ -1218,7 +1240,8 @@ const FAQS = [
               <p class="text-sm leading-relaxed text-body">
                 Não queria fazer a divisão manualmente. Digite o número de horas e a
                 calculadora mostra quantos dias, horas restantes e o total em minutos e
-                segundos. Use para estimates de projeto, horas de voo e turnos de trabalho.
+                segundos. Use para estimativas de projeto, horas de voo, turnos de
+                trabalho e verificações de folha de pagamento.
               </p>
             </div>
             <div>
@@ -1228,7 +1251,9 @@ const FAQS = [
               <p class="text-sm leading-relaxed text-body">
                 Digite uma data de início no passado e deixe a data de fim como hoje.
                 A calculadora mostra quantos dias, semanas e meses se passaram desde
-                esse evento, com a mesma breakdown precisa em horas e minutos.
+                esse evento — com a mesma breakdown precisa em horas e minutos. Use para
+                saber quantos dias desde uma formatura, um início de trabalho ou uma
+                release de software.
               </p>
             </div>
             <div>
@@ -1242,6 +1267,85 @@ const FAQS = [
                 Ideal para planejar tempo livre, viagens e fechamentos.
               </p>
             </div>
+
+            <div>
+              <h3 class="font-semibold text-ink mb-1.5 text-sm">
+                Calculadora de Quantos Dias Vivo
+              </h3>
+              <p class="text-sm leading-relaxed text-body">
+                Defina sua data de nascimento como data de início e hoje como data de fim.
+                Você recebe o total de dias de vida, o mesmo período em semanas e horas,
+                e uma idade em anos, meses e dias — útil para marcos de aniversário,
+                surpresas e curiosidades pessoais.
+              </p>
+            </div>
+
+            <div>
+              <h3 class="font-semibold text-ink mb-1.5 text-sm">
+                Melhor Calculadora de Dias do Google
+              </h3>
+              <p class="text-sm leading-relaxed text-body">
+                Procurar por calculadora de dias no Google geralmente retorna uma única
+                subtração sem contexto. Esta ferramenta adiciona dias úteis,
+                dias trabalhados com feriados, um conversor de horas para dias, um
+                contador de idade e uma página de adicionar ou subtrair datas.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- How the calculator works section -->
+        <div class="card mt-6">
+          <h2 class="text-lg font-bold text-ink tracking-tight font-display mb-4">
+            Como a Calculadora de Dias Conta os Dias
+          </h2>
+          <div class="max-w-3xl space-y-4 text-sm leading-relaxed text-body">
+            <p>
+              Cada data é convertida para um carimbo de data/hora em meia-noite, a data
+              mais antiga é subtraída da mais recente, e a diferença é dividida por
+              86.400.000 — os milissegundos em um dia. O arredondamento para o número
+              inteiro mais próximo absorve mudanças de horário de verão, então o
+              resultado é um número limpo em vez de 29,999 dias.
+            </p>
+            <p>
+              Os fins de semana usam o índice de dia da semana padrão, onde domingo é 0
+              e sábado é 6. Os feriados são comparados com um calendário fixo para seu
+              país, que é por que mudar dos Estados Unidos para o Reino Unido pode
+              alterar o total de dias úteis.
+            </p>
+            <p>
+              Anos bissextos não precisam de tratamento especial: 29 de fevereiro
+existe e é contado como qualquer outra data, e um período inclusivo adiciona o dia
+              final em cima do total decorrido.
+            </p>
+          </div>
+        </div>
+
+        <!-- Who uses section -->
+        <div class="card mt-6">
+          <h2 class="text-lg font-bold text-ink tracking-tight font-display mb-4">
+            Quem Usa uma Calculadora de Dias
+          </h2>
+          <div class="max-w-3xl space-y-4 text-sm leading-relaxed text-body">
+            <p>
+              Uma calculadora de dias é útil onde um período de datas tem consequências.
+              Equipes de RH contam períodos de folga e probação, equipes de finanças
+              verificam condições de pagamento, freelancers medem o tempo de aging de
+              faturas, e gerentes de projeto acompanham relógios de SLA em dias úteis.
+            </p>
+            <p>
+              Advogados contam períodos de aviso, viajantes contam noites fora, e
+              estudantes contam dias de revisão antes de uma prova. Perguntas do dia a dia
+              são tão comuns: quantos dias até minha viagem, quantos dias desde encontrarmos,
+              quantos dias eu tenho de vida, ou quantos dias restam no ano.
+            </p>
+            <p>
+              Como a ferramenta também mostra uma contagem regressiva de feriados para o
+              país que você seleciona, você pode planejar ao redor de feriados públicos
+              em vez de ser surpreendido por eles. Marque a página e estará pronta na
+              próxima vez que você precisar de uma resposta rápida e privada de uma
+              calculadora de dias.
+            </p>
           </div>
         </div>
 
@@ -1314,13 +1418,30 @@ const FAQS = [
                   <span class="shrink-0 w-4 h-4 rounded-full bg-link-soft text-link flex items-center justify-center">
                     +
                   </span>
-                  Como calcular os dias até um feriado?
+                  Quantos dias tem um ano?
+                </summary>
+                <p class="mt-2 text-body">
+                  Um ano comum tem 365 dias. Um ano bissexto tem 366 dias — o dia extra
+                  é 29 de fevereiro. Esta calculadora de dias conta corretamente ambos os
+                  tipos, então você pode descobrir <strong class="text-ink font-semibold">quantos
+                  dias tem um ano</strong> ou usar como contagem regressiva para qualquer
+                  evento anual.
+                </p>
+              </details>
+              <details class="group border-b border-hairline/60 pb-3">
+                <summary class="cursor-pointer list-none text-ink font-semibold flex items-center gap-2">
+                  <span class="shrink-0 w-4 h-4 rounded-full bg-link-soft text-link flex items-center justify-center">
+                    +
+                  </span>
+                  Quantos dias faltam para o Natal?
                 </summary>
                 <p class="mt-2 text-body">
                   Abra a aba de Feriados ou a página de Feriados Nacionais, escolha seu
-                  país e ano. Cada feriado mostra uma contagem regressiva ao vivo. Para
-                  contar a partir de uma data diferente, copie a data do feriado para o
-                  seletor de Data de Fim na aba de Diferença de Datas.
+                  país e o ano. O Natal aparece na lista com uma contagem regressiva ao
+                  vivo — por exemplo, "Em 24 dias" ou "Amanhã". Se você quiser saber
+                  exatamente <strong class="text-ink font-semibold">quantos dias faltam para
+                  o Natal</strong> a partir de uma data diferente, copie a data do feriado
+                  para o seletor de Data de Fim na aba de Diferença de Datas.
                 </p>
               </details>
               <details class="group border-b border-hairline/60 pb-3">
