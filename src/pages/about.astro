@@ -7,34 +7,45 @@ import PageHero from "../components/PageHero.astro";
 const TOOLS = [
   {
     href: "/",
-    title: "Date Difference Calculator",
-    body: "Count the days between two dates, with business days, weekends, weeks, hours and holidays in the same answer.",
+    title: "Calculadora de Dias",
+    body: "Contar os dias entre duas datas, com dias úteis, finais de semana, semanas e horas na mesma resposta.",
   },
   {
     href: "/add-subtract",
-    title: "Add / Subtract Days",
-    body: "Find the date a set number of years, months, weeks or days away — forwards or backwards — from any starting date.",
+    title: "Adicionar / Subtrair Dias de uma Data",
+    body: "Encontre a data um determinado número de anos, meses, semanas ou dias afastados — para frente ou para trás — a partir de qualquer data de início.",
   },
   {
     href: "/holidays",
-    title: "National Holidays",
-    body: "Browse public holidays for eight countries with a live countdown to each one, so you always know how long is left.",
+    title: "Feriados Nacionais",
+    body: "Confira os feriados públicos de oito países com um countdown ao vivo para cada um, para que você sempre saiba quanto resta.",
   },
 ];
 ---
 
 <Layout
-  title="About Us"
-  description="Days Calculator is a free, privacy-first date calculator. Learn how the tools work, where the holiday data comes from, and how to suggest a correction."
+  title="Sobre Nós"
+  description="Calculadora de Dias é um conjunto gratuito e privacy-first de ferramentas de data. Aprenda como as ferramentas funcionam, de onde vêm os dados de feriado e como sugerir uma correção."
   keywords={[
-    "about days calculator",
-    "free date calculator",
-    "privacy-first date tools",
-    "business days calculator",
+    "sobre calculadora de dias",
+    "calculadora de data gratuita",
+    "ferramentas de data privacy-first",
+    "calculadora de dias úteis",
+    "calculadora de dias corridos",
+    "quantos dias tem um ano",
+    "calculadora de dias entre datas",
+    "calculadora de dias trabalhados",
+    "contagem dias",
+    "quantos dias",
+    "quantos dias faltam para o natal",
+    "falta quantos dias para o natal",
+    "contador de datas",
+    "somar dias",
+    "somar dias em datas",
   ]}
   breadcrumbs={[
-    { name: "Home", url: "/" },
-    { name: "About", url: "/about" },
+    { name: "Início", url: "/" },
+    { name: "Sobre", url: "/about" },
   ]}
 >
   <div class="min-h-screen bg-canvas text-ink flex flex-col justify-between transition-colors duration-200 overflow-x-hidden">
@@ -42,33 +53,33 @@ const TOOLS = [
 
     <main class="max-w-5xl mx-auto px-4 py-8 flex-1 w-full">
       <PageHero
-        eyebrow="About"
-        title="About Days Calculator"
-        description="A small set of date tools built on one idea: counting days should be instant, accurate and private."
+        eyebrow="Sobre"
+        title="Sobre Calculadora de Dias"
+        description="Um pequeno conjunto de ferramentas de data construídas em uma ideia: contar dias deve ser instantâneo, preciso e privado."
       />
 
       <div class="card">
         <h2 class="text-lg font-bold text-ink tracking-tight font-display mb-3">
-          Why this site exists
+          Por que este site existe
         </h2>
         <div class="space-y-4 text-sm leading-relaxed text-body max-w-3xl">
           <p>
-            Counting days sounds trivial until a real deadline is involved. A
-            30-day notice period that crosses a public holiday, a project
-            milestone measured in working days, a leave request that spans a
-            weekend — these are the moments when a mental count goes wrong.
+            Contar dias soa trivial até um prazo real estar envolvido. Um
+            período de 30 dias que atravessa um feriado público, um marco de
+            projeto medido em dias úteis, um pedido de férias que abrange um
+            fim de semana — esses são os momentos quando uma conta mental dá errado.
           </p>
           <p>
-            Most quick answers online stop at subtracting one date from another.
-            That is useful, but it leaves out the parts people actually need:
-            which days are working days, which are public holidays, and what the
-            target date is after a fixed offset. Days Calculator puts all of that
-            on one page and adds a holiday countdown for the countries whose
-            calendars we track.
+            Respostas rápidas online normalmente param na subtração de uma data
+            da outra. Isso é útil, mas deixa de lado as partes que as pessoas
+            realmente precisam: quais dias são dias úteis, quais são feriados
+            públicos, e qual a data alvo após um offset fixo. Calculadora de
+            Dias coloca tudo em uma página e adiciona um countdown de feriados
+            para os países cujos calendários rastreamos.
           </p>
           <p>
-            The site is free to use, needs no account, and does not ask you to
-            enter dates into a server. Every calculation runs in your browser.
+            O site é gratuito para uso, não precisa de conta e não pede que você
+            envie datas para um servidor. Cada cálculo roda no seu navegador.
           </p>
         </div>
       </div>
@@ -78,7 +89,7 @@ const TOOLS = [
           id="about-tools"
           class="text-lg font-bold text-ink tracking-tight font-display mb-4"
         >
-          What you can do here
+          O que você pode fazer aqui
         </h2>
         <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
           {
@@ -103,64 +114,66 @@ const TOOLS = [
         </h2>
         <div class="space-y-4 text-sm leading-relaxed text-body max-w-3xl">
           <p>
-            Dates can be personal. A medical appointment, a notice period, a
-            birth date — none of it needs to leave your device to produce an
-            answer. The calculators use the dates you type only in the current
-            browser tab. Preferences such as dark mode and your selected country
-            are saved in your browser's local storage so the site feels the same
-            on your next visit; they are not sent to us.
+            Datas podem ser pessoais. Uma consulta médica, um período de aviso,
+            uma data de nascimento — nenhum deles precisa sair do seu dispositivo
+            para produzir um resultado. As calculadoras usam apenas as datas que
+            você digita no navegador atual. Preferências como modo escuro e seu
+            país selecionado são salvos no armazenamento local do seu navegador
+            para que o site sinta o mesmo na sua próxima visita; eles não são
+            enviados para nós.
           </p>
           <p>
-            Read the{" "}
+            Leia a{" "}
             <a
               href="/privacy"
               class="text-link hover:text-link-deep underline underline-offset-2"
             >
-              privacy policy
-            </a>{" "}
-            for the full detail on what is and is not stored.
+              política de privacidade
+            </a>
+            para o detalhe completo do que é e não é armazenado.
           </p>
         </div>
       </div>
 
       <div class="card mt-6">
         <h2 class="text-lg font-bold text-ink tracking-tight font-display mb-3">
-          Holiday data and accuracy
+          Dados de feriados e precisão
         </h2>
         <div class="space-y-4 text-sm leading-relaxed text-body max-w-3xl">
           <p>
-            The working-day count removes weekends and the public holidays for
-            the country you select. Holiday dates are compiled from published
-            government and national sources for the United States, United
-            Kingdom, Canada, Australia, France, Germany, India and Italy.
+            A contagem de dias úteis remove finais de semana e os feriados
+            públicos do país que você selecionar. As datas de feriado são
+            compiladas a partir de fontes governamentais e nacionais publicadas
+            para os Estados Unidos, Reino Unido, Canadá, Austrália, França,
+            Alemanha, Índia e Itália.
           </p>
           <p>
-            Public holidays change. Governments move dates, add substitute days
-            and occasionally rename an occasion, so a calendar can fall out of
-            step. If you spot a holiday that is wrong or missing, please{" "}
+            As datas de feriado mudam. Governos movem datas, adicionam dias
+            substitutos e ocasionalmente renomeiam uma ocasião, então um
+            calendário pode sair de sincronia. Se você perceber um feriado que
+            está errado ou faltando, por favor{" "}
             <a
               href="/contact"
               class="text-link hover:text-link-deep underline underline-offset-2"
             >
-              tell us
-            </a>{" "}
-            and we will correct it. For anything with legal or financial
-            consequences, confirm the date with the official source as well.
+              nos conte
+            </a>
+            e corrigiremos. Para qualquer coisa com consequências legais ou financeiras, confirme a data com a fonte oficial também.
           </p>
         </div>
       </div>
 
       <section class="card-elevated mt-6 text-center">
         <h2 class="text-lg font-bold text-ink tracking-tight font-display mb-2">
-          Questions, corrections or ideas
+          Perguntas, correções ou ideias
         </h2>
         <p class="text-sm leading-relaxed text-body max-w-xl mx-auto mb-5">
-          We read every message. Tell us what is missing, what is confusing, or
-          which country or holiday we should add next.
+          Nós lemos cada mensagem. Conte-nos o que está faltando, o que está
+          confuso, ou qual país ou feriado nós devemos adicionar em seguida.
         </p>
         <div class="flex flex-wrap items-center justify-center gap-2">
-          <a href="/contact" class="btn-primary">Contact us</a>
-          <a href="/" class="btn-secondary">Open the calculator</a>
+          <a href="/contact" class="btn-primary">Fale conosco</a>
+          <a href="/" class="btn-secondary">Abrir a calculadora</a>
         </div>
       </section>
     </main>

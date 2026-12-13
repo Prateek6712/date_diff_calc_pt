@@ -5,61 +5,62 @@ import SiteFooter from "../../components/SiteFooter.astro";
 import Breadcrumbs from "../../components/Breadcrumbs.astro";
 import AddSubtractCalculator from "../../components/AddSubtractCalculator.astro";
 import { DATE_OFFSETS } from "../../data/dateOffsets";
+import { COUNTRIES } from "../../data/countries";
 
 const FAQS = [
   {
-    question: "How does adding months handle the end of the month?",
+    question: "Como os meses finais do mês são tratados?",
     answer:
-      "Months are added with end-of-month clamping. January 31 plus one month becomes February 28, or February 29 in a leap year, instead of spilling into March. Days are applied after the month shift, so January 31 plus one month plus one day gives March 1 in a non-leap year.",
+      "Meses são adicionados com clamping de final de mês. 31 de janeiro mais um mês se torna 28 de fevereiro, ou 29 de fevereiro em ano bissexto, em vez de transbordar para março. Dias são aplicados após o deslocamento de mês, então 31 de janeiro mais um mês mais um dia dá 1º de março em um ano não bissexto.",
   },
   {
-    question: "What happens when I add a year to February 29?",
+    question: "O que acontece quando eu adiciono um ano a 29 de fevereiro?",
     answer:
-      "A leap day is clamped to February 28 in a non-leap year. February 29, 2028 plus one year is February 28, 2029.",
+      "O dia bissexto é clampado para 28 de fevereiro em ano não bissexto. 29 de fevereiro de 2028 mais um ano é 28 de fevereiro de 2029.",
   },
   {
-    question: "Does business-day mode exclude public holidays?",
+    question: "Modo de dias úteis exclui feriados públicos?",
     answer:
-      "Yes, when the exclude holidays option is on. It uses the observed dates for the country you select, so a Saturday holiday observed on the preceding Friday is removed from the working-day count on the Friday.",
+      "Sim, quando a opção de excluir feriados está ligada. Usa as datas observadas para o país que você seleciona, então um feriado de sábado observado na sexta-feira anterior é removido da contagem de dias úteis na sexta-feira.",
   },
   {
-    question: "Are weeks counted as seven calendar days?",
+    question: "Semanas são contadas como sete dias de calendário?",
     answer:
-      "In calendar mode a week is seven days. In business-day mode a week is five business days, so adding one week moves the result forward five working days.",
+      "No modo calendário uma semana são sete dias. No modo de dias úteis uma semana são cinco dias úteis, então adicionar uma semana move o resultado cinco dias úteis adiante.",
   },
   {
-    question: "Is the calculation done on the device?",
+    question: "O cálculo é feito no dispositivo?",
     answer:
-      "Yes. The date arithmetic runs entirely in your browser and nothing is uploaded.",
+      "Sim. A aritmética de data roda totalmente no seu navegador e nada é enviado."
   },
 ];
 ---
 
 <Layout
-  title="Add or Subtract Days From a Date"
-  description="Add or subtract days, weeks, months and years from any date. Correct month-end clamping, leap-year handling, optional business-day mode and public-holiday exclusion."
+  title="Adicionar ou Subtrair Dias de uma Data"
+  description="Adicione ou subtraia dias, semanas, meses e anos de qualquer data. Clamping de fim de mês correto, tratamento de anos bissextos, modo de dias úteis opcional e exclusão de feriados públicos."
   keywords={[
-    "add days to a date",
-    "subtract days from a date",
-    "date calculator",
-    "business days",
-    "add months to date",
-    "add years to date",
+    "adicionar dias a uma data",
+    "subtrair dias de uma data",
+    "calculadora de data",
+    "dias úteis",
+    "adicionar meses a uma data",
+    "adicionar anos a uma data",
   ]}
   faqs={FAQS}
   breadcrumbs={[
-    { name: "Home", url: "/" },
-    { name: "Add / Subtract", url: "/add-subtract/" },
+    { name: "Início", url: "/" },
+    { name: "Adicionar / Subtrair", url: "/add-subtract/" },
   ]}
   webApplication={{
-    name: "Add or Subtract Days Calculator",
+    name: "Calculadora de Adicionar ou Subtrair Dias",
     description:
-      "Shift any date by years, months, weeks and days, with month-end clamping, leap-year handling and optional business-day mode.",
+      "Desloque qualquer data por anos, meses, semanas e dias, com clamping de fim de mês, tratamento de anos bissextos e modo de dias úteis opcional.",
     features: [
-      "Add or subtract days, weeks, months and years",
-      "End-of-month clamping and leap-year handling",
-      "Business-day mode with public holidays excluded",
-      "Result weekday, day of year and ISO week",
+      "Adicionar ou subtrair dias, semanas, meses e anos",
+      "Clamping de fim de mês e tratamento de anos bissextos",
+      "Modo de dias úteis com feriados públicos excluídos",
+      "Dia da semana resultante, dia do ano e semana ISO",
     ],
   }}
 >
@@ -69,51 +70,50 @@ const FAQS = [
     <main class="max-w-5xl mx-auto px-4 py-8 flex-1 w-full">
       <Breadcrumbs
         items={[
-          { name: "Home", href: "/" },
-          { name: "Add / Subtract" },
+          { name: "Início", href: "/" },
+          { name: "Adicionar / Subtrair" },
         ]}
       />
 
       <section class="mb-6">
-        <span class="mono-eyebrow text-mute block mb-2">Date arithmetic</span>
+        <span class="mono-eyebrow text-mute block mb-2">Aritmética de datas</span>
         <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-ink font-display mb-2.5">
-          Add or Subtract Days From a Date
+          Adicionar ou Subtrair Dias de uma Data
         </h1>
         <p class="text-sm sm:text-base text-body leading-relaxed max-w-2xl">
-          Shift any date by years, months, weeks and days. Month lengths and leap
-          years are handled correctly, and business-day mode skips weekends and
-          the public holidays of your selected country.
+          Desloque qualquer data por anos, meses, semanas e dias. Os comprimentos
+          dos meses e os anos bissextos são tratados corretamente, e o modo de dias
+          úteis ignora fins de semana e os feriados públicos do país selecionado.
         </p>
       </section>
 
-      <AddSubtractCalculator amount={30} operation="add" />
+      <AddSubtractCalculator amount={30} operation="add" country={COUNTRIES.BR} />
 
       <section class="mt-10" aria-labelledby="add-subtract-how-to">
         <div class="card">
-          <span class="mono-eyebrow text-mute block mb-2">Guide</span>
+          <span class="mono-eyebrow text-mute block mb-2">Guia</span>
           <h2 id="add-subtract-how-to" class="text-xl sm:text-2xl font-bold text-ink tracking-tight font-display mb-4">
-            How to Use the Add or Subtract Date Calculator
-          </h2>
+            Como Usar a Calculadora de Adicionar ou Subtrair Dias</h2>
           <ol class="space-y-3 text-sm leading-relaxed text-body list-none">
             <li class="flex gap-3">
               <span class="shrink-0 w-5 h-5 rounded-full bg-link-soft text-link font-mono text-[11px] font-semibold flex items-center justify-center mt-0.5">1</span>
-              <span><strong class="text-ink font-semibold">Pick the starting date.</strong> Today is filled in by default, so a +30 day calculation works straight away.</span>
+              <span><strong class="text-ink font-semibold">Selecione a data de início.</strong> Hoje é preenchido por padrão, então um cálculo de +30 dias funciona imediatamente.</span>
             </li>
             <li class="flex gap-3">
               <span class="shrink-0 w-5 h-5 rounded-full bg-link-soft text-link font-mono text-[11px] font-semibold flex items-center justify-center mt-0.5">2</span>
-              <span><strong class="text-ink font-semibold">Choose Add or Subtract.</strong> The operation applies to years, months, weeks and days together.</span>
+              <span><strong class="text-ink font-semibold">Escolha Adicionar ou Subtrair.</strong> A operação se aplica a anos, meses, semanas e dias juntos.</span>
             </li>
             <li class="flex gap-3">
               <span class="shrink-0 w-5 h-5 rounded-full bg-link-soft text-link font-mono text-[11px] font-semibold flex items-center justify-center mt-0.5">3</span>
-              <span><strong class="text-ink font-semibold">Enter the offset.</strong> Use years, months, weeks and days, or jump to a preset such as +7 or +90 days.</span>
+              <span><strong class="text-ink font-semibold">Digite o deslocamento.</strong> Use anos, meses, semanas e dias, ou pule para uma opção rápida como +7 ou +90 dias.</span>
             </li>
             <li class="flex gap-3">
               <span class="shrink-0 w-5 h-5 rounded-full bg-link-soft text-link font-mono text-[11px] font-semibold flex items-center justify-center mt-0.5">4</span>
-              <span><strong class="text-ink font-semibold">Optional: business days only.</strong> Tick it to skip weekends and the public holidays of the selected country.</span>
+              <span><strong class="text-ink font-semibold">Opcional: apenas dias úteis.</strong> Marque para ignorar fins de semana e os feriados públicos do país selecionado.</span>
             </li>
             <li class="flex gap-3">
               <span class="shrink-0 w-5 h-5 rounded-full bg-link-soft text-link font-mono text-[11px] font-semibold flex items-center justify-center mt-0.5">5</span>
-              <span><strong class="text-ink font-semibold">Read the result.</strong> The result date, weekday, day of year, ISO week and days left in the year are shown.</span>
+              <span><strong class="text-ink font-semibold">Leia o resultado.</strong> A data resultante, dia da semana, dia do ano, semana ISO e dias restantes no ano são mostrados.</span>
             </li>
           </ol>
         </div>
@@ -122,11 +122,12 @@ const FAQS = [
       <section class="mt-6" aria-labelledby="popular-offsets">
         <div class="card">
           <h2 id="popular-offsets" class="text-xl sm:text-2xl font-bold text-ink tracking-tight font-display mb-2">
-            Popular Date Offsets
+            Deslocamentos de Data Populares
           </h2>
           <p class="text-sm leading-relaxed text-body max-w-3xl mb-5">
-            Open a dedicated page for the offset you need. Each page shows the
-            exact date, weekday and calendar details for that shift.
+            Abra uma página dedicada para o deslocamento que você precisa. Cada
+            página mostra a data exata, dia da semana e detalhes calendários para
+            esse deslocamento.
           </p>
           <ul class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2">
             {DATE_OFFSETS.map((preset) => (
@@ -147,7 +148,7 @@ const FAQS = [
       <section class="card mt-6" id="faq" aria-labelledby="add-subtract-faq">
         <span class="mono-eyebrow text-mute block mb-2">FAQ</span>
         <h2 id="add-subtract-faq" class="text-xl sm:text-2xl font-bold text-ink tracking-tight font-display mb-5">
-          Frequently Asked Questions
+          Perguntas Frequentes
         </h2>
         <dl class="divide-y divide-hairline">
           {FAQS.map((faq) => (

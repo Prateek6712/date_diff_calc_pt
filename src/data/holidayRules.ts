@@ -75,6 +75,52 @@ function h(
 }
 
 /* ------------------------------------------------------------------ */
+/* Brazil                                                              */
+/* ------------------------------------------------------------------ */
+
+const BR: HolidayRuleDefinition[] = [
+  h(
+    "BR",
+    "new-years-day",
+    "Confraternização Nacional",
+    fixed(1, 1),
+    { type: "Federal" },
+  ),
+  h("BR", "carnaval", "Carnaval", explicit({}), {
+    type: "Federal",
+    observed: false,
+    coverageEnd: 2027,
+  }),
+  h("BR", "tiradentes", "Tiradentes", fixed(4, 21), {
+    type: "Federal",
+  }),
+  h("BR", "dia-do-trabalho", "Dia do Trabalho", fixed(5, 1), {
+    type: "Federal",
+  }),
+  h("BR", "secao-festas-juninas", "Festas Juninas", explicit({}), {
+    type: "Federal",
+    observed: false,
+    coverageEnd: 2027,
+  }),
+  h("BR", "independencia", "Independência do Brasil", fixed(9, 7), {
+    type: "Federal",
+  }),
+  h("BR", "nossa-senhora-aparecida", "Nossa Senhora Aparecida", fixed(10, 12), {
+    type: "Federal",
+  }),
+  h("BR", "finados", "Dia de Finados", fixed(11, 2), {
+    type: "Federal",
+  }),
+  h("BR", "natal", "Natal", fixed(12, 25), {
+    type: "Federal",
+  }),
+  h("BR", "confraternizacao", "Confraternização", fixed(12, 31), {
+    type: "Federal",
+    observed: false,
+  }),
+];
+
+/* ------------------------------------------------------------------ */
 /* United States                                                       */
 /* ------------------------------------------------------------------ */
 
@@ -529,15 +575,6 @@ const IN: HolidayRuleDefinition[] = [
     observed: false,
     coverageEnd: 2027,
   }),
-  h("IN", "guru-nanak-jayanti", "Guru Nanak Jayanti", explicit({
-    2025: "2025-11-05",
-    2026: "2026-11-24",
-    2027: "2027-11-14",
-  }), {
-    type: "Gazetted",
-    observed: false,
-    coverageEnd: 2027,
-  }),
   h("IN", "christmas", "Christmas Day", fixed(12, 25), {
     type: "Gazetted",
     contentId: "christmas",
@@ -546,6 +583,7 @@ const IN: HolidayRuleDefinition[] = [
 ];
 
 export const HOLIDAY_RULES: HolidayRuleDefinition[] = [
+  ...BR,
   ...US,
   ...GB,
   ...CA,

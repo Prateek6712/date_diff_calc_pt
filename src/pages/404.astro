@@ -7,25 +7,49 @@ import PageHero from "../components/PageHero.astro";
 const TOOLS = [
   {
     href: "/",
-    title: "Date Difference Calculator",
-    body: "Count calendar days, business days, weekends and holidays between two dates.",
+    title: "Calculadora de Dias",
+    body: "Contar dias de calendar, dias úteis, finais de semana e feriados entre duas datas.",
   },
   {
     href: "/add-subtract",
-    title: "Add / Subtract Days",
-    body: "Find the date a set number of years, months, weeks or days away.",
+    title: "Adicionar / Subtrair Dias",
+    body: "Encontre a data um determinado número de anos, meses, semanas ou dias afastados.",
   },
   {
     href: "/holidays",
-    title: "National Holidays",
-    body: "Browse public holidays by country and see a live countdown to each one.",
+    title: "Feriados Nacionais",
+    body: "Confira feriados nacionais por país e veja um countdown ao vivo para cada um.",
   },
+];
+
+const KEYWORDS = [
+  "calculadora de dias",
+  "calculadora de datas",
+  "diferença de datas",
+  "contador de dias",
+  "calculadora de horas",
+  "dias desde calculadora",
+  "dias que eu vivi calculadora",
+  "contagem de feriados",
+  "calculadora de dias uteis",
+  "calculadora de dias corridos",
+  "quantos dias tem um ano",
+  "calculadora de dias entre datas",
+  "calculadora de dias trabalhados",
+  "contagem dias",
+  "quantos dias",
+  "quantos dias faltam para o natal",
+  "falta quantos dias para o natal",
+  "contador de datas",
+  "somar dias",
+  "somar dias em datas",
 ];
 ---
 
 <Layout
-  title="Page Not Found (404)"
-  description="The page you were looking for could not be found. Use the days calculator, add/subtract tool or the national holidays list instead."
+  title="Página não encontrada (404)"
+  description="A página que você procurava não foi encontrada. Use a calculadora de dias, a ferramenta de adicionar/subtrair ou a lista de feriados nacionais em vez disso."
+  keywords={KEYWORDS}
   noindex={true}
 >
   <div class="min-h-screen bg-canvas text-ink flex flex-col justify-between transition-colors duration-200 overflow-x-hidden">
@@ -33,9 +57,9 @@ const TOOLS = [
 
     <main class="max-w-5xl mx-auto px-4 py-8 flex-1 w-full">
       <PageHero
-        eyebrow="Error 404"
-        title="We couldn't find that page"
-        description="The address may have been mistyped, or the page may have moved. The calculators below will get you counting again."
+        eyebrow="Erro 404"
+        title="Nós não encontramos essa página"
+        description="O endereço pode ter sido digitado errado, ou a página pode ter mudado. As calculadoras abaixo vão te ajudar a continuar."
       />
 
       <section class="card" aria-labelledby="not-found-help">
@@ -51,18 +75,17 @@ const TOOLS = [
               id="not-found-help"
               class="text-lg font-bold text-ink tracking-tight font-display mb-1.5"
             >
-              Page not found
+              Página não encontrada
             </h2>
             <p class="text-sm leading-relaxed text-body">
-              Nothing lives at this address. Check the URL, or head back to the
-              home page and start from there.
+              Nada vive neste endereço. Verifique a URL, ou volte à página inicial e comece do zero.
             </p>
           </div>
         </div>
 
         <div class="mt-6 pt-5 border-t border-hairline flex flex-wrap gap-2.5">
-          <a href="/" class="btn-primary">Go to the days calculator</a>
-          <a href="/holidays" class="btn-secondary">Browse holidays</a>
+          <a href="/" class="btn-primary">Vá para a calculadora de dias</a>
+          <a href="/holidays" class="btn-secondary">Confira feriados</a>
         </div>
       </section>
 
@@ -71,7 +94,7 @@ const TOOLS = [
           id="not-found-tools"
           class="mono-eyebrow text-mute block mb-3 uppercase"
         >
-          Popular tools
+          Ferramentas populares
         </h2>
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
           {
@@ -91,14 +114,13 @@ const TOOLS = [
       </section>
 
       <p class="mt-6 text-xs text-mute">
-        Think a page should be here?{" "}
+        Acha que uma página deveria estar aqui?{" "}
         <a
           href="/contact"
           class="text-link hover:text-link-deep underline underline-offset-2"
         >
-          Let us know
-        </a>
-        .
+          Nos avise
+        </a>.
       </p>
     </main>
 

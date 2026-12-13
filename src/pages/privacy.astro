@@ -9,16 +9,28 @@ const CONTACT_EMAIL = "hello@onlinedayscalculator.com";
 ---
 
 <Layout
-  title="Privacy Policy"
-  description="How Days Calculator handles your data: calculations run in your browser, dates are never uploaded, and only small preferences are stored locally."
+  title="Política de Privacidade"
+  description="Como a Calculadora de Dias lida com seus dados: cálculos são feitos no navegador, datas nunca são enviadas, e apenas preferências pequenas são armazenadas localmente."
   keywords={[
-    "days calculator privacy policy",
-    "privacy-first date calculator",
-    "local storage preferences",
+    "calculadora de dias política de privacidade",
+    "calculadora de dias privacy-first",
+    "preferencias local storage",
+    "calculadora de dias uteis",
+    "calculadora de dias corridos",
+    "quantos dias tem um ano",
+    "calculadora de dias entre datas",
+    "calculadora de dias trabalhados",
+    "contagem dias",
+    "quantos dias",
+    "quantos dias faltam para o natal",
+    "falta quantos dias para o natal",
+    "contador de datas",
+    "somar dias",
+    "somar dias em datas",
   ]}
   breadcrumbs={[
-    { name: "Home", url: "/" },
-    { name: "Privacy Policy", url: "/privacy" },
+    { name: "Início", url: "/" },
+    { name: "Política de Privacidade", url: "/privacy" },
   ]}
 >
   <div class="min-h-screen bg-canvas text-ink flex flex-col justify-between transition-colors duration-200 overflow-x-hidden">
@@ -26,43 +38,43 @@ const CONTACT_EMAIL = "hello@onlinedayscalculator.com";
 
     <main class="max-w-5xl mx-auto px-4 py-8 flex-1 w-full">
       <PageHero
-        eyebrow="Privacy"
-        title="Privacy Policy"
-        description="This policy explains what information this site handles, what stays on your device, and the choices you have."
-        note={`Last updated: ${LAST_UPDATED}`}
+        eyebrow="Privacidade"
+        title="Política de Privacidade"
+        description="Esta política explica que informações este site lida, o que fica no seu dispositivo, e as opções que você tem."
+        note={`Última atualização: ${LAST_UPDATED}`}
       />
 
       <div class="card">
         <h2 class="text-lg font-bold text-ink tracking-tight font-display mb-3">
-          The short version
+          A versão curta
         </h2>
         <ul class="space-y-2.5 text-sm leading-relaxed text-body">
           <li class="flex gap-2.5">
             <span class="text-link shrink-0 font-semibold">•</span>
             <span>
-              The date calculators run entirely in your browser. The dates you
-              enter are not sent to us or stored on a server.
+              As calculadoras de datas são executadas inteiramente no seu navegador. As datas que você
+              insere não são enviadas para nós nem armazenadas em um servidor.
             </span>
           </li>
           <li class="flex gap-2.5">
             <span class="text-link shrink-0 font-semibold">•</span>
             <span>
-              You do not need an account, and we do not ask for your name,
-              address or payment details.
+              Você não precisa de uma conta, e não pedimos seu nome,
+              endereço ou detalhes de pagamento.
             </span>
           </li>
           <li class="flex gap-2.5">
             <span class="text-link shrink-0 font-semibold">•</span>
             <span>
-              We do not use advertising cookies, and we do not sell or rent
-              personal information.
+              Não usamos cookies de publicidade, e não vendemos ou alugamos
+              informações pessoais.
             </span>
           </li>
           <li class="flex gap-2.5">
             <span class="text-link shrink-0 font-semibold">•</span>
             <span>
-              A few preferences — theme and selected country — are saved in your
-              browser's local storage.
+              Algumas preferências — tema e país selecionado — são salvas no
+              armazenamento local do seu navegador.
             </span>
           </li>
         </ul>
@@ -73,20 +85,20 @@ const CONTACT_EMAIL = "hello@onlinedayscalculator.com";
           id="privacy-dates"
           class="text-lg font-bold text-ink tracking-tight font-display mb-3"
         >
-          Dates you enter
+          Datas que você insere
         </h2>
         <div class="space-y-4 text-sm leading-relaxed text-body max-w-3xl">
           <p>
-            Every calculation — date difference, add or subtract, business day
-            counts and holiday countdowns — is performed locally by JavaScript in
-            your browser. The dates you choose are used to produce the result you
-            see and are discarded when you close or reload the page. They are not
-            transmitted to us, logged by us, or shared with anyone else.
+            Cada cálculo — diferença de datas, adicionar ou subtrair, contagens de dias úteis
+            e contagens regressivas de feriados — é realizado localmente por JavaScript no
+            seu navegador. As datas que você escolhe são usadas para produzir o resultado
+            que vê e são descartadas quando você fecha ou recarrega a página. Elas não são
+            transmitidas para nós, registradas por nós, ou compartilhadas com ninguém.
           </p>
           <p>
-            Because the calculation happens on your device, you can use the tools
-            for sensitive dates such as medical appointments, notice periods or
-            payroll deadlines without those dates reaching a server.
+            Como o cálculo acontece no seu dispositivo, você pode usar as ferramentas
+            para datas sensíveis como consultas médicas, períodos de aviso ou
+            prazos de folga sem que essas datas cheguem a um servidor.
           </p>
         </div>
       </section>
@@ -96,34 +108,33 @@ const CONTACT_EMAIL = "hello@onlinedayscalculator.com";
           id="privacy-storage"
           class="text-lg font-bold text-ink tracking-tight font-display mb-3"
         >
-          Information stored on your device
+          Informações armazenadas no seu dispositivo
         </h2>
         <div class="space-y-4 text-sm leading-relaxed text-body max-w-3xl">
           <p>
-            The site uses your browser's local storage — not tracking cookies —
-            to remember a small number of settings between visits:
+            O site usa o armazenamento local do seu navegador — não cookies de rastreamento —
+            para lembrar um pequeno número de configurações entre visitas:
           </p>
           <ul class="space-y-2 pl-5 list-disc">
             <li>
-              <strong class="text-ink font-semibold">Theme preference</strong> —
-              whether you chose light or dark mode.
+              <strong class="text-ink font-semibold">Preferência de tema</strong> —
+              se você escolheu modo claro ou escuro.
             </li>
             <li>
-              <strong class="text-ink font-semibold">Selected country</strong> —
-              the country whose holidays you last viewed, so the calculators and
-              holiday list open with the same calendar.
+              <strong class="text-ink font-semibold">País selecionado</strong> —
+              o país cujos feriados você últimamente viu, para que as calculadoras e
+              lista de feriados abram com o mesmo calendário.
             </li>
             <li>
-              <strong class="text-ink font-semibold">Holiday target date</strong>{" "}
-              — a date passed from the holiday list to the calculator when you
-              press “Count Days”, so the calculator can pre-fill it.
+              <strong class="text-ink font-semibold">Data-alvo do feriado</strong>{" "}
+              — uma data passada da lista de feriados para a calculadora quando você
+              pressiona "Contar Dias", para que a calculadora preencha-a.
             </li>
           </ul>
           <p>
-            These values stay in your browser and are never sent to us. You can
-            remove them at any time by clearing site data in your browser
-            settings. Clearing them does not affect the calculators, which will
-            simply start with their defaults again.
+            Esses valores ficam no seu navegador e nunca são enviados para nós. Você pode
+            removê-los a qualquer momento limpando os dados do site nas configurações do
+            navegador. Limpar não afeta as calculadoras, que começam com os padrões novamente.
           </p>
         </div>
       </section>
@@ -133,34 +144,33 @@ const CONTACT_EMAIL = "hello@onlinedayscalculator.com";
           id="privacy-collected"
           class="text-lg font-bold text-ink tracking-tight font-display mb-3"
         >
-          Information collected automatically
+          Informações coletadas automaticamente
         </h2>
         <div class="space-y-4 text-sm leading-relaxed text-body max-w-3xl">
           <p>
-            Like any website, the servers that deliver this site may record
-            standard technical information in their logs: your IP address, the
-            browser and operating system you use, the page requested and the time
-            of the request. This information is used to keep the site available
-            and secure, and to diagnose faults. It is not used to build a profile
-            of you or to target advertising.
+            assim como qualquer site, os servidores que entregam este site podem registrar
+            informações técnicas padrão em seus logs: seu endereço IP, o navegador e
+            sistema operacional que você usa, a página solicitada e o horário da solicitação.
+            Essas informações são usadas para manter o site disponível e seguro, e para diagnosticar
+            falhas. Não são usadas para criar um perfil de você ou para segmentar publicidade.
           </p>
           <p>
-            The site loads the Geist and Geist Mono typefaces from Google Fonts.
-            When your browser requests those font files, Google receives your IP
-            address and browser details as part of that request. See{" "}
+            O site carrega as fontes Geist e Geist Mono do Google Fonts.
+            Quando seu navegador solicita esses arquivos de fonte, o Google recebe seu
+            endereço IP e detalhes do navegador como parte dessa solicitação. Veja{" "}
             <a
               href="https://policies.google.com/privacy"
               class="text-link hover:text-link-deep underline underline-offset-2"
               rel="noopener noreferrer"
               target="_blank"
             >
-              Google's privacy policy
-            </a>{" "}
-            for how it handles that data.
+              a política de privacidade do Google
+            </a>
+            para como ele lida com esses dados.
           </p>
           <p>
-            We do not run advertising networks, cross-site trackers or
-            behavioural analytics on this site.
+            Não executamos redes de publicidade, rastreadores cross-site ou
+            analytics comportamentais neste site.
           </p>
         </div>
       </section>
@@ -201,7 +211,7 @@ const CONTACT_EMAIL = "hello@onlinedayscalculator.com";
           id="privacy-rights"
           class="text-lg font-bold text-ink tracking-tight font-display mb-3"
         >
-          Your rights
+          Seus direitos
         </h2>
         <div class="space-y-4 text-sm leading-relaxed text-body max-w-3xl">
           <p>
@@ -220,8 +230,8 @@ const CONTACT_EMAIL = "hello@onlinedayscalculator.com";
               class="text-link hover:text-link-deep underline underline-offset-2"
             >
               {CONTACT_EMAIL}
-            </a>{" "}
-            with the subject “Privacy request”, and we will respond within a
+            </a>
+            with the subject "Privacy request", and we will respond within a
             reasonable period.
           </p>
         </div>
@@ -232,13 +242,13 @@ const CONTACT_EMAIL = "hello@onlinedayscalculator.com";
           id="privacy-children"
           class="text-lg font-bold text-ink tracking-tight font-display mb-3"
         >
-          Children
+          Menores
         </h2>
         <p class="text-sm leading-relaxed text-body max-w-3xl">
-          This site is a general-purpose utility and is not directed at children
-          under 13. We do not knowingly collect personal information from
-          children. If you believe a child has sent us personal information,
-          contact us and we will delete it.
+          Este site é uma ferramenta de utilidade geral e não é direcionado a crianças
+          com menos de 13 anos. Não coletamos intencionalmente informações pessoais de
+          crianças. Se você acredita que uma criança nos enviou informações pessoais,
+          entre em contato e apagaremos.
         </p>
       </section>
 
@@ -263,25 +273,25 @@ const CONTACT_EMAIL = "hello@onlinedayscalculator.com";
           id="privacy-contact"
           class="text-lg font-bold text-ink tracking-tight font-display mb-2"
         >
-          Contact
+          Contato
         </h2>
         <p class="text-sm leading-relaxed text-body max-w-3xl mb-5">
-          Questions about this policy or how your information is handled? Email{" "}
+          Dúvidas sobre esta política ou como suas informações são manipuladas? Envie um e-mail para{" "}
           <a
             href={`mailto:${CONTACT_EMAIL}`}
             class="text-link hover:text-link-deep underline underline-offset-2"
           >
             {CONTACT_EMAIL}
-          </a>{" "}
-          or use the{" "}
+          </a>
+          ou use a{" "}
           <a
             href="/contact"
             class="text-link hover:text-link-deep underline underline-offset-2"
           >
-            contact page
+            página de contato
           </a>.
         </p>
-        <a href="/contact" class="btn-primary">Contact us</a>
+        <a href="/contact" class="btn-primary">Entre em contato</a>
       </section>
     </main>
 

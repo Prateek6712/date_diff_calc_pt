@@ -6,7 +6,7 @@ export interface DateOffsetPreset {
   /** Number of calendar days to shift. */
   amount: number;
   operation: DateOffsetOperation;
-  /** Visible label, e.g. "30 days from today". */
+  /** Visible label, e.g. "30 days from hoje". */
   label: string;
   /** Compact chip label, e.g. "+30 days". */
   shortLabel: string;
@@ -20,76 +20,76 @@ export interface DateOffsetPreset {
 
 export const DATE_OFFSETS: DateOffsetPreset[] = [
   {
-    slug: "7-days-from-today",
+    slug: "7-dias-de-hoje",
     amount: 7,
     operation: "add",
-    label: "7 days from today",
-    shortLabel: "+7 days",
-    title: "7 Days From Today – Date, Weekday and Day of Year",
+    label: "7 dias de hoje",
+    shortLabel: "+7 dias",
+    title: "7 Dias de Hoje – Data, Semana e Dia do Ano",
     description:
-      "What is the date 7 days from today? See the exact date, weekday, day of year and ISO week, then calculate any other date offset.",
+      "Qual a data 7 dias de hoje? Veja a data exata, semana, dia do ano e ISO week, depois calcule qualquer outro deslocamento de data.",
     intro:
-      "Seven days from today is one calendar week ahead. Use this page to see the exact date, its weekday and how many days remain in the year.",
+      "Sete dias de hoje é um calendário semana adiante. Use esta página para ver a data exata, sua semana e quantos dias restam no ano.",
   },
   {
-    slug: "14-days-from-today",
+    slug: "14-dias-de-hoje",
     amount: 14,
     operation: "add",
-    label: "14 days from today",
-    shortLabel: "+14 days",
-    title: "14 Days From Today – Date, Weekday and Day of Year",
+    label: "14 dias de hoje",
+    shortLabel: "+14 dias",
+    title: "14 Dias de Hoje – Data, Semana e Dia do Ano",
     description:
-      "What is the date 14 days from today? See the exact date, weekday, day of year and ISO week, then calculate any other date offset.",
+      "Qual a data 14 dias de hoje? Veja a data exata, semana, dia do ano e ISO week, depois calcule qualquer outro deslocamento de data.",
     intro:
-      "Fourteen days from today is two weeks ahead. Use this page to see the exact date and its calendar details.",
+      "Quatorze dias de hoje são duas semanas adiante. Use esta página para ver a data exata e seus detalhes calendáricos.",
   },
   {
-    slug: "30-days-from-today",
+    slug: "30-dias-de-hoje",
     amount: 30,
     operation: "add",
-    label: "30 days from today",
-    shortLabel: "+30 days",
-    title: "30 Days From Today – Date, Weekday and Day of Year",
+    label: "30 dias de hoje",
+    shortLabel: "+30 dias",
+    title: "30 Dias de Hoje – Data, Semana e Dia do Ano",
     description:
-      "What is the date 30 days from today? See the exact date, weekday, day of year and ISO week, then calculate any other date offset.",
+      "Qual a data 30 dias de hoje? Veja a data exata, semana, dia do ano e ISO week, depois calcule qualquer outro deslocamento de data.",
     intro:
-      "Thirty days from today is roughly one month ahead, though the exact date changes with the length of the month. This page shows the precise result.",
+      "Trinta dias de hoje são aproximadamente um mês adiante, embora a data exata mude com o tamanho do mês. Esta página mostra o resultado preciso.",
   },
   {
-    slug: "60-days-from-today",
+    slug: "60-dias-de-hoje",
     amount: 60,
     operation: "add",
-    label: "60 days from today",
-    shortLabel: "+60 days",
-    title: "60 Days From Today – Date, Weekday and Day of Year",
+    label: "60 dias de hoje",
+    shortLabel: "+60 dias",
+    title: "60 Dias de Hoje – Data, Semana e Dia do Ano",
     description:
-      "What is the date 60 days from today? See the exact date, weekday, day of year and ISO week, then calculate any other date offset.",
+      "Qual a data 60 dias de hoje? Veja a data exata, semana, dia do ano e ISO week, depois calcule qualquer outro deslocamento de data.",
     intro:
-      "Sixty days from today is about two months ahead. This page shows the exact date, weekday and week number.",
+      "60 dias de hoje são aproximadamente dois meses adiante. Esta página mostra a data exata, semana e número da semana.",
   },
   {
-    slug: "90-days-from-today",
+    slug: "90-dias-de-hoje",
     amount: 90,
     operation: "add",
-    label: "90 days from today",
-    shortLabel: "+90 days",
-    title: "90 Days From Today – Date, Weekday and Day of Year",
+    label: "90 dias de hoje",
+    shortLabel: "+90 dias",
+    title: "90 Dias de Hoje – Data, Semana e Dia do Ano",
     description:
-      "What is the date 90 days from today? See the exact date, weekday, day of year and ISO week, then calculate any other date offset.",
+      "Qual a data 90 dias de hoje? Veja a data exata, semana, dia do ano e ISO week, depois calcule qualquer outro deslocamento de data.",
     intro:
-      "Ninety days from today is roughly three months ahead. Use this page to see the exact date and its calendar details.",
+      "90 dias de hoje são aproximadamente três meses adiante. Use esta página para ver a data exata e seus detalhes calendáricos.",
   },
   {
-    slug: "30-days-ago",
+    slug: "30-dias-atras",
     amount: 30,
     operation: "subtract",
-    label: "30 days ago",
-    shortLabel: "30 days ago",
-    title: "30 Days Ago – Date, Weekday and Day of Year",
+    label: "30 dias atrás",
+    shortLabel: "30 dias atrás",
+    title: "30 Dias Atrás – Data, Semana e Dia do Ano",
     description:
-      "What was the date 30 days ago? See the exact date, weekday, day of year and ISO week, then calculate any other date offset.",
+      "Qual a data 30 dias atrás? Veja a data exata, semana, dia do ano e ISO week, depois calcule qualquer outro deslocamento de data.",
     intro:
-      "Thirty days ago is roughly one month in the past, though the exact date depends on the current month. This page shows the precise result.",
+      "30 dias atrás são aproximadamente um mês no passado, embora a data exata dependa do mês atual. Esta página mostra o resultado preciso.",
   },
 ];
 

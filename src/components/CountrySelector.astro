@@ -24,7 +24,7 @@ const initialCountry =
 
 <div class={`relative country-selector-wrapper ${className}`} data-default-country={initialCountry.code}>
   <!-- Hidden native select for accessibility and script compatibility -->
-  <select id={id} class="sr-only" aria-label="Select Country for Holidays">
+  <select id={id} class="sr-only" aria-label="Selecionar país para feriados">
     {Object.values(COUNTRIES).map(c => (
       <option value={c.code} selected={c.code === initialCountry.code}>
         {c.name} ({c.code})
@@ -39,7 +39,7 @@ const initialCountry =
     class="flex items-center gap-1.5 bg-canvas-elevated hover:bg-hairline-soft border border-hairline rounded-md px-2.5 py-1 text-xs transition-colors shadow-2xs cursor-pointer select-none"
     aria-haspopup="listbox"
     aria-expanded="false"
-    title="Select country"
+    title="Selecionar país"
   >
     <img
       id="country-flag-icon"
@@ -60,7 +60,7 @@ const initialCountry =
     id="country-dropdown-menu"
     class="hidden absolute right-0 mt-1.5 w-60 max-h-80 overflow-y-auto bg-canvas-elevated border border-hairline rounded-lg shadow-xl py-1 z-50 transition-all text-xs"
     role="listbox"
-    aria-label="Select Country"
+    aria-label="Selecionar país"
   >
     {Object.values(COUNTRIES).map(c => (
       countryLinks ? (

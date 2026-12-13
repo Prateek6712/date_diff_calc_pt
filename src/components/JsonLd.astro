@@ -30,7 +30,7 @@ const pageUrl = new URL(cleanPath, siteUrl).href;
 const organization = {
   '@type': 'Organization',
   '@id': `${siteUrl}/#organization`,
-  name: 'Days Calculator',
+  name: 'Calculadora de Dias',
   url: siteUrl,
   logo: {
     '@type': 'ImageObject',
@@ -44,11 +44,11 @@ const website = {
   '@type': 'WebSite',
   '@id': `${siteUrl}/#website`,
   url: siteUrl,
-  name: 'Days Calculator',
+  name: 'Calculadora de Dias',
   description:
-    'Free online days calculator for date differences, real days, business days, working days, hours to days, and national holiday countdowns.',
+    'Calculadora online gratuita de dias para diferenca de datas, dias uteis, dias trabalhados, conversao de horas para dias e contagens regressivas de feriados.',
   publisher: { '@id': `${siteUrl}/#organization` },
-  inLanguage: 'en',
+  inLanguage: 'pt_BR',
 };
 
 const app = webApplication
@@ -57,12 +57,12 @@ const app = webApplication
       '@id': `${pageUrl}#app`,
       name: webApplication.name,
       alternateName: [
-        'Online Days Calculator',
-        'Date Difference Calculator',
-        'Business Days Calculator',
-        'How Many Days Calculator',
-        'Days Between Dates Calculator',
-        'Holiday Countdown',
+        'Calculadora de Dias Online',
+        'Calculadora de Diferença de Datas',
+        'Calculadora de Dias Úteis',
+        'Calculadora de Quantos Dias',
+        'Contagem de Dias entre Datas',
+        'Contagem Regressiva de Feriados',
       ],
       url: pageUrl,
       description: webApplication.description,
@@ -78,12 +78,12 @@ const app = webApplication
         availability: 'https://schema.org/InStock',
       },
       featureList: webApplication.features ?? [
-        'Date difference calculator with calendar picker',
-        'Real days and calendar days count between two dates',
-        'Business/working days calculation (excludes weekends)',
-        'International holiday countdowns',
-        'Add/subtract days, weeks, months, years from any date',
-        'Hours to days conversion with minutes and seconds',
+        'Calculadora de diferença de datas com seletor de calendario',
+        'Contagem de dias uteis e calendario entre duas datas',
+        'Calculo de dias trabalhados (exclui fins de semana)',
+        'Contagens regressivas de feriados internacionais',
+        'Adicionar/subtrair dias, semanas, meses, anos de qualquer data',
+        'Conversao de horas para dias com minutos e segundos',
       ],
       screenshot: `${siteUrl}/og-image.png`,
       isPartOf: { '@id': `${siteUrl}/#website` },

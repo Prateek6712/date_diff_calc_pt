@@ -7,13 +7,13 @@ interface Props {
   initialDays?: number;
 }
 
-const { target, label = "Countdown", initialDays = 0 } = Astro.props;
+const { target, label = "Contagem", initialDays = 0 } = Astro.props;
 
 const units = [
-  { key: "days", label: "Days" },
-  { key: "hours", label: "Hours" },
-  { key: "minutes", label: "Minutes" },
-  { key: "seconds", label: "Seconds" },
+  { key: "days", label: "Dias" },
+  { key: "hours", label: "Horas" },
+  { key: "minutes", label: "Minutos" },
+  { key: "seconds", label: "Segundos" },
 ];
 ---
 
@@ -41,7 +41,7 @@ const units = [
     }
   </div>
   <p class="live-countdown-message mt-3 text-center text-xs text-mute" data-cd-message>
-    Counting down to local midnight.
+    Contando até a meia-noite local.
   </p>
 </div>
 
@@ -87,8 +87,8 @@ const units = [
         if (message) {
           message.textContent =
             days === 0
-              ? "Today is the day."
-              : "This year's date has passed. Pick the next occurrence above.";
+              ? "Hoje é o dia."
+              : `A data deste ano passou. Escolha a ocorrência acima.`;
         }
         return;
       }
@@ -118,8 +118,8 @@ const units = [
       if (message) {
         message.textContent =
           days === 1
-            ? "Tomorrow — the countdown ends at local midnight."
-            : `${days} calendar days, with ${pad(hours)}:${pad(minutes)}:${pad(seconds)} until the next local midnight.`;
+            ? "Amanhã — o countdown termina na meia-noite local."
+            : `${days} dias de calendar, com ${pad(hours)}:${pad(minutes)}:${pad(seconds)} até a próxima meia-noite local.`;
       }
     }
 

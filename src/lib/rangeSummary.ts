@@ -208,6 +208,6 @@ export function summarizeBusinessRange(
     holidayDates: breakdown.holidayDates,
     holidayNames,
     rangeText: `${formatDateShort(from)} → ${formatDateShort(to)}`,
-    hoursBadge: `≈ ${(breakdown.businessDays * 8).toLocaleString()} work hours at 8h/day`,
+    hoursBadge: `≈ ${(breakdown.businessDays * 8).toLocaleString()} horas de trabalho (8h/dia)`,
   };
 }

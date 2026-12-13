@@ -8,37 +8,49 @@ const CONTACT_EMAIL = "hello@onlinedayscalculator.com";
 
 const TOPICS = [
   {
-    title: "Report a holiday error",
-    body: "A date is wrong, missing or has changed for your country. Include the country, year and the official source if you have one.",
-    link: { href: "/holidays", label: "Check the holiday list" },
-    subject: "Holiday correction",
+    title: "Reportar um erro de feriado",
+    body: "Uma data está errada, faltando ou mudou para o seu país. Inclua o país, o ano e a fonte oficial se tiver uma.",
+    link: { href: "/holidays", label: "Confira a lista de feriados" },
+    subject: "Correção de feriado",
   },
   {
-    title: "Suggest a feature",
-    body: "A calculation you need that the site does not cover yet — a new unit, a different working week or another country calendar.",
-    link: { href: "/add-subtract", label: "See current tools" },
-    subject: "Feature suggestion",
+    title: "Sugerir um recurso",
+    body: "Um cálculo que você precisa que o site ainda não cobre — um novo unidade, uma semana de trabalho diferente ou outro país de calendário.",
+    link: { href: "/add-subtract", label: "Ver ferramentas atuais" },
+    subject: "Sugestão de recurso",
   },
   {
-    title: "Privacy request",
-    body: "Ask what information we hold about you, request a correction, or ask us to delete an email you have sent.",
-    link: { href: "/privacy", label: "Read the privacy policy" },
-    subject: "Privacy request",
+    title: "Solicitação de privacidade",
+    body: "Pergunte o que informação nós temos sobre você, solicite uma correção, ou nos peça para deletar um e-mail que você enviou.",
+    link: { href: "/privacy", label: "Leia a política de privacidade" },
+    subject: "Solicitação de privacidade",
   },
 ];
 ---
 
 <Layout
-  title="Contact Us"
-  description="Contact Days Calculator to report a holiday error, suggest a feature, ask a question or make a privacy request. Email us and we will reply."
+  title="Fale Conosco"
+  description="Fale com a Calculadora de Dias para reportar um erro de feriado, sugerir um recurso, fazer uma pergunta ou solicitar privacidade. Envie um e-mail e responderemos."
   keywords={[
-    "contact days calculator",
-    "report holiday error",
-    "date calculator support",
+    "contato calculadora de dias",
+    "reportar erro de feriado",
+    "suporte calculadora de dias",
+    "calculadora de dias uteis",
+    "calculadora de dias corridos",
+    "quantos dias tem um ano",
+    "calculadora de dias entre datas",
+    "calculadora de dias trabalhados",
+    "contagem dias",
+    "quantos dias",
+    "quantos dias faltam para o natal",
+    "falta quantos dias para o natal",
+    "contador de datas",
+    "somar dias",
+    "somar dias em datas",
   ]}
   breadcrumbs={[
-    { name: "Home", url: "/" },
-    { name: "Contact", url: "/contact" },
+    { name: "Início", url: "/" },
+    { name: "Fale Conosco", url: "/contact" },
   ]}
 >
   <div class="min-h-screen bg-canvas text-ink flex flex-col justify-between transition-colors duration-200 overflow-x-hidden">
@@ -46,9 +58,9 @@ const TOPICS = [
 
     <main class="max-w-5xl mx-auto px-4 py-8 flex-1 w-full">
       <PageHero
-        eyebrow="Contact"
-        title="Contact Us"
-        description="Corrections, questions and ideas are all welcome. Email is the fastest way to reach us."
+        eyebrow="Fale Conosco"
+        title="Fale Conosco"
+        description="Correções, perguntas e ideias são bem-vindas. Envie um e-mail e responderemos mais rápido."
       />
 
       <div class="grid grid-cols-1 lg:grid-cols-5 gap-6">
@@ -58,15 +70,15 @@ const TOPICS = [
             id="contact-email"
             class="text-xl font-bold text-ink tracking-tight font-display mb-3"
           >
-            Write to us
+            Envie uma mensagem
           </h2>
           <p class="text-sm leading-relaxed text-body mb-5">
-            Send your message to the address below. We read everything that
-            arrives and reply to most messages within a few business days.
+            Envie sua mensagem para o endereço abaixo. Leemos tudo que
+            recebemos e respondemos à maioria das mensagens em alguns dias úteis.
           </p>
 
           <a
-            href={`mailto:${CONTACT_EMAIL}?subject=Days%20Calculator%20enquiry`}
+            href={`mailto:${CONTACT_EMAIL}?subject=Consulta%20Calculadora%20de%20Dias`}
             class="flex items-center justify-between gap-3 p-4 rounded-lg bg-canvas border border-hairline hover:border-link/50 transition-colors group"
           >
             <span class="min-w-0">
@@ -93,51 +105,50 @@ const TOPICS = [
           </a>
 
           <p class="text-xs leading-relaxed text-mute mt-4">
-            We do not use a contact form, so there is nothing to submit and no
-            data collected by this page. Your email is sent from your own mail
-            app and lands in our inbox.
+            Não usamos formulário de contato, então não há nada para enviar e nenhum dado coletado por esta página. Seu e-mail é enviado pelo seu próprio app de e-mail e chega ao nosso inbox.
           </p>
         </section>
 
         <section class="card lg:col-span-2" aria-labelledby="contact-include">
-          <span class="mono-eyebrow text-mute block mb-2">Before you send</span>
+          <span class="mono-eyebrow text-mute block mb-2">Antes de enviar</span>
           <h2
             id="contact-include"
             class="text-lg font-bold text-ink tracking-tight font-display mb-4"
           >
-            What to include
+            O que incluir
           </h2>
           <ul class="space-y-3 text-sm leading-relaxed text-body">
             <li class="flex gap-2.5">
               <span class="text-link shrink-0 font-semibold">1</span>
-              <span>The page or tool you were using.</span>
+              <span>A página ou ferramenta que você estava usando.</span>
             </li>
             <li class="flex gap-2.5">
               <span class="text-link shrink-0 font-semibold">2</span>
-              <span>The dates and country involved, if the question is about a calculation.</span>
+              <span>
+                As datas e o país envolvidos, se a pergunta for sobre um cálculo.
+              </span>
             </li>
             <li class="flex gap-2.5">
               <span class="text-link shrink-0 font-semibold">3</span>
-              <span>What you expected and what you saw instead.</span>
+              <span>O que você esperava e o que viu ao invés.</span>
             </li>
             <li class="flex gap-2.5">
               <span class="text-link shrink-0 font-semibold">4</span>
-              <span>A screenshot, if the problem is visual.</span>
+              <span>Uma captura de tela, se o problema for visual.</span>
             </li>
           </ul>
           <p class="text-xs leading-relaxed text-mute mt-4 pt-4 border-t border-hairline">
-            Please do not send passwords, payment details or other sensitive
-            information in an email.
+            Por favor, não envie senhas, detalhes de pagamento ou outras informações sensíveis em um e-mail.
           </p>
         </section>
       </div>
 
-      <section class="mt-6" aria-labelledby="contact-topics">
+      <section class="mt-6" aria-labelledby="contact-topicos">
         <h2
-          id="contact-topics"
+          id="contact-topicos"
           class="text-lg font-bold text-ink tracking-tight font-display mb-4"
         >
-          Common reasons to get in touch
+          Motivos comuns para entrar em contato
         </h2>
         <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
           {
@@ -152,7 +163,7 @@ const TOPICS = [
                     href={`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(topic.subject)}`}
                     class="text-xs font-semibold text-link hover:text-link-deep underline underline-offset-2"
                   >
-                    Email us
+                    Enviar e-mail
                   </a>
                   <a
                     href={topic.link.href}
@@ -172,16 +183,16 @@ const TOPICS = [
           id="contact-faster"
           class="text-lg font-bold text-ink tracking-tight font-display mb-3"
         >
-          Maybe the answer is already here
+          Talvez a resposta já esteja aqui
         </h2>
         <p class="text-sm leading-relaxed text-body max-w-3xl mb-4">
-          Most questions are about how calendar days, business days and holidays
-          are counted. The FAQ on the calculator page covers those in detail, and
-          the guides explain the method behind every result.
+          A maioria das perguntas é sobre como dias de calendar, dias úteis e
+          feriados são contados. A FAQ na página da calculadora cobre aqueles
+          em detalhes, e os guias explicam a trás de cada resultado.
         </p>
         <div class="flex flex-wrap gap-2">
-          <a href="/#faq" class="btn-secondary">Read the FAQ</a>
-          <a href="/" class="btn-ghost-sm">Open the calculator</a>
+          <a href="/#faq" class="btn-secondary">Ler as Perguntas Frequentes</a>
+          <a href="/" class="btn-ghost-sm">Abrir a calculadora</a>
         </div>
       </section>
     </main>

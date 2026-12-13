@@ -5,584 +5,588 @@ import { SHARED_HOLIDAY_CONTENT } from "./sharedHolidayContent";
 export const HOLIDAY_CONTENT: Record<string, HolidayContent> = {
   "new-years-day": {
     summary:
-      "New Year's Day marks the start of the Gregorian calendar year and is a public holiday in all eight countries covered here.",
+      "O Dia de Ano Novo marca o início do ano civil do calendário gregoriano e é um feriado público em todos os oito países cobertos aqui.",
     about:
-      "New Year's Day is the first day of the civil year in the Gregorian calendar. It is a public holiday in the United States, United Kingdom, Canada, Australia, France, Germany, Italy and India, although local customs vary widely.",
+      "O Dia de Ano Novo é o primeiro dia do ano civil no calendário Gregoriano. É um feriado público nos Estados Unidos, Reino Unido, Canadá, Austrália, França, Alemanha, Itália e Índia, embora os costumes locais variem amplamente.",
     history:
-      "The January 1 date comes from the Roman calendar; much of Europe adopted it as the start of the year during the medieval and early modern periods.",
+      "A data 1 de janeiro vem do calendário romano; grande parte da Europa adotou-a como início do ano durante os períodos medievais e iniciais do período moderno.",
     planning:
-      "Banks, government offices and many businesses close, and transport often runs a reduced timetable. Book travel and appointments early if you need something on or around January 1.",
+      "Bancos, escritórios governamentais e muitas empresas fecham, e o transporte costuma operar com um horário reduzido. Reserve viagens e consultas com antecedência se precisar de algo em torno ou em 1º de janeiro.",
   },
   "mlk-day": {
     summary:
-      "Martin Luther King Jr. Day honours the civil rights leader and falls on the third Monday in January.",
+      "O Dia de Martin Luther King Jr. homenageia o líder dos direitos civis e cai na terceira segunda-feira de janeiro.",
     about:
-      "Martin Luther King Jr. Day is a US federal holiday that remembers the life and work of the civil rights leader. It is observed on the third Monday in January, close to his birthday on January 15.",
+      "O Dia de Martin Luther King Jr. é um feriado federal dos EUA que homenageia a vida e a obra do líder dos direitos civis. É observado na terceira segunda-feira de janeiro, próximo ao seu aniversário em 15 de janeiro.",
     history:
-      "The holiday was signed into federal law in 1983 and was first observed in 1986; it became a national day of service in 1994.",
+      "O feriado foi sancionado em lei federal em 1983 e foi observado pela primeira vez em 1986; tornou-se um dia nacional de serviço em 1994.",
     planning:
-      "Federal offices, schools and many banks close. It is a good date to check before scheduling government business or a US delivery.",
+      "Oficinas federais, escolas e muitos bancos fecham. É uma boa data para verificar antes de marcar negócios governamentais ou uma entrega nos EUA.",
   },
   "presidents-day": {
     summary:
-      "Presidents' Day falls on the third Monday in February and honours US presidents, especially George Washington and Abraham Lincoln.",
+      "O Presidents' Day cai na terceira segunda-feira de fevereiro e homenageia os presidentes dos EUA, especialmente George Washington e Abraham Lincoln.",
     about:
-      "Presidents' Day is a US federal holiday observed on the third Monday in February. It began as a celebration of George Washington's birthday and now honours the office of the presidency more broadly.",
+      "O Presidents' Day é um feriado federal dos EUA observado na terceira segunda-feira de fevereiro. Começou como uma celebração do aniversário de George Washington e agora homenageia mais amplamente o escritório da presidência.",
     history:
-      "The Uniform Monday Holiday Act moved the observance to a Monday in 1971, and many states also use the date to honour Abraham Lincoln.",
+      "O Uniform Monday Holiday Act moved the observance to a Monday in 1971, and many states also use the date to honour Abraham Lincoln.",
     planning:
-      "Expect federal offices, post offices and many schools to be closed. Retailers often run long weekend sales, so travel and delivery times can be busier than usual.",
+      "Espere que escritórios federais, correios e muitas escolas estejam fechados. Varejistas costumam promover liquidações de fim de semana longo, então tempos de entrega e viagem podem ser mais movimentados do que o usual.",
   },
   "memorial-day": {
     summary:
-      "Memorial Day is the US day of remembrance for military personnel who died in service, observed on the last Monday in May.",
+      "O Memorial Day é o dia de memória dos militares dos EUA que morreram em serviço, observado na última segunda-feira de maio.",
     about:
-      "Memorial Day honours members of the US armed forces who died while serving. It is observed on the last Monday in May and is often treated as the unofficial start of summer.",
+      "O Memorial Day homenageia os membros das forças armadas dos EUA que morreram enquanto serviram. É observado na última segunda-feira de maio e é frequentemente tratado como o início não oficial do verão.",
     history:
-      "The holiday grew out of Decoration Day ceremonies held after the American Civil War and became a federal holiday in 1971.",
+      "O feriado cresceu a partir das cerimônias de Decoration Day realizadas após a Guerra Civil Americana e tornou-se um feriado federal em 1971.",
     planning:
-      "Government offices and many businesses close. Roads and airports are usually busy, and some services run on a holiday schedule.",
+      "Oficinas governamentais e muitas empresas fecham. Estradas e aeroportos costumam ficar movimentados, e alguns serviços operam em horário de feriado.",
   },
   juneteenth: {
     summary:
-      "Juneteenth marks the end of slavery in the United States and is observed on June 19.",
+      "O Juneteenth marca o fim da escravidão nos Estados Unidos e é observado em 19 de junho.",
     about:
-      "Juneteenth National Independence Day commemorates the announcement of emancipation in Galveston, Texas, on June 19, 1865. It became a US federal holiday in 2021.",
+      "O Juneteenth National Independence Day comemora o anúncio da emancipation em Galveston, Texas, em 19 de junho de 1865. Tornou-se um feriado federal dos EUA em 2021.",
     history:
-      "The date had been celebrated in Texas and other states for more than a century before it was recognised nationally.",
+      "A data havia sido celebrada em Texas e outros estados mais de um século antes de ser reconhecida nacionalmente.",
     planning:
-      "Federal offices and many banks close. Community events and parades are common, so check local listings if you plan to attend.",
+      "Oficinas federais e muitos bancos fecham. Eventos comunitários e desfiles são comuns, então verifique a programação local se planejar assistir.",
   },
   "independence-day-us": {
     summary:
-      "Independence Day celebrates the adoption of the US Declaration of Independence on July 4, 1776.",
+      "O Dia da Independência celebra a adoção da Declaração de Independência dos EUA em 4 de julho de 1776.",
     about:
-      "Independence Day is the national day of the United States. It marks the adoption of the Declaration of Independence and is celebrated with fireworks, parades and family gatherings.",
+      "O Dia da Independência é o dia nacional dos Estados Unidos. Marca a adoção da Declaração de Independência e é celebrado com fogos de artifício, desfiles e encontros familiares.",
     history:
-      "The Continental Congress adopted the Declaration on July 4, 1776, and the date became a federal holiday in 1870.",
+      "O Congresso Continental adotou a Declaração em 4 de julho de 1776, e a data tornou-se um feriado federal em 1870.",
     planning:
-      "Federal offices and many businesses close. When July 4 falls on a weekend, the observed federal holiday moves to the nearest weekday.",
+      "Oficinas federais e muitas empresas fecham. Quando 4 de julho cai em fim de semana, o feriado federal observado muda para o dia útil mais próximo.",
   },
   "labor-day-us": {
     summary:
-      "Labor Day honours workers and is observed on the first Monday in September in the United States.",
+      "O Labor Day homenageia os trabalhadores e é observado na primeira segunda-feira de setembro nos Estados Unidos.",
     about:
-      "Labor Day is a US federal holiday dedicated to the social and economic achievements of workers. It falls on the first Monday in September and is often seen as the end of the summer season.",
+      "O Labor Day é um feriado federal dos EUA dedicado às conquistas sociais e econômicas dos trabalhadores. Cai na primeira segunda-feira de setembro e é frequentemente visto como o fim da estação do verão.",
     history:
-      "The first Labor Day parade was held in New York in 1882, and the holiday became federal law in 1894.",
+      "O primeiro desfile do Labor Day foi realizado em Nova York em 1882, e o feriado tornou-se lei federal em 1894.",
     planning:
-      "Many offices, schools and banks close, and long weekend travel is common. Check opening hours before planning errands.",
+      "Muitas escritórios, escolas e bancos fecham, e viagens de fim de semana longo são comuns. Verifique o horário de funcionamento antes de planejar suas tarefas.",
   },
   "columbus-day": {
     summary:
-      "Columbus Day is a US federal holiday observed on the second Monday in October.",
+      "O Columbus Day é um feriado federal dos EUA observado na segunda-feira do segundo mês de outubro.",
     about:
-      "Columbus Day commemorates Christopher Columbus's arrival in the Americas in 1492. It is observed on the second Monday in October and is known by different names in some states and cities.",
+      "O Columbus Day comemora a chegada de Cristóvão Colombo nas Américas em 1492. É observado na segunda-feira do segundo mês de outubro e é conhecido por nomes diferentes em alguns estados e cidades.",
     history:
-      "It became a federal holiday in 1937 and was moved to a Monday by the Uniform Monday Holiday Act in 1971.",
+      "Tornou-se um feriado federal em 1937 e foi movido para uma segunda-feira pelo Uniform Monday Holiday Act em 1971.",
     planning:
-      "Federal offices and some banks close, but state and local observances vary. Confirm locally before relying on a closure.",
+      "Oficinas federais e alguns bancos fecham, mas as observâncias estaduais e locais variam. Confirme localmente antes de confiar em um fechamento.",
   },
   "veterans-day": {
     summary:
-      "Veterans Day honours all who served in the US armed forces and is observed on November 11.",
+      "O Veterans Day homenageia todos que serviram nas forças armadas dos EUA e é observado em 11 de novembro.",
     about:
-      "Veterans Day pays tribute to everyone who has served in the US military, in wartime or peacetime. It is observed on November 11, the anniversary of the armistice that ended World War I.",
+      "O Veterans Day presta homenagem a todos que serviram na força militar dos EUA, em tempo de guerra ou paz. É observado em 11 de novembro, o aniversário do armistício que encerrou a Primeira Guerra Mundial.",
     history:
-      "It began as Armistice Day in 1919 and was renamed Veterans Day in 1954.",
+      "Começou como Armistice Day em 1919 e foi renomeado Veterans Day em 1954.",
     planning:
-      "Federal offices and many schools close. When November 11 falls on a weekend, the observed federal holiday moves to a nearby weekday.",
+      "Oficinas federais e muitas escolas fecham. Quando 11 de novembro cai em fim de semana, o feriado federal observado muda para um dia útil próximo.",
   },
   "thanksgiving-us": {
     summary:
-      "Thanksgiving Day is a US federal holiday celebrated on the fourth Thursday in November.",
+      "O Thanksgiving Day é um feriado federal dos EUA celebrado na quarta-feira do quarto mês de novembro.",
     about:
-      "Thanksgiving Day is a national holiday centred on gratitude and shared meals. It falls on the fourth Thursday in November and is followed by Black Friday.",
+      "O Thanksgiving Day é um feriado nacional centrado em gratidão e refeições compartilhadas. Cai na quarta-feira do quarto mês de novembro e é seguido pelo Black Friday.",
     history:
-      "The modern date was fixed by Congress in 1941, building on earlier harvest festivals and presidential proclamations.",
+      "A data moderna foi fixada pelo Congresso em 1941, baseando-se em colheitas anteriores e proclamas presidenciais.",
     planning:
-      "Most offices, schools and banks close, and travel is heavy in the days before and after. Grocery and delivery schedules can change.",
+      "A maioria dos escritórios, escolas e bancos fecham, e as viagens são intensas nos dias antes e depois. Programações de supermercado e entrega podem mudar.",
   },
   christmas: {
     summary:
-      "Christmas Day is celebrated on December 25 and is a public holiday in all eight countries covered here.",
+      "O Natal é celebrado em 25 de dezembro e é um feriado público em todos os oito países cobertos aqui.",
     about:
-      "Christmas Day marks the Christian celebration of the birth of Jesus and is a public holiday in the United States, United Kingdom, Canada, Australia, France, Germany, Italy and India. Many people also treat it as a secular family holiday.",
+      "O Natal marca a celebração cristã do nascimento de Jesus e é um feriado público nos Estados Unidos, Reino Unido, Canadá, Austrália, França, Alemanha, Itália e Índia. Muitas pessoas também o tratam como um feriado familiar secular.",
     history:
-      "December 25 has been associated with Christmas since at least the fourth century, and the date became a fixed part of the Western calendar.",
+      "25 de dezembro tem sido associado ao Natal desde pelo menos o quarto século, e a data tornou-se parte fixa do calendário ocidental.",
     planning:
-      "Most offices, banks and many shops close or run reduced hours. Travel and delivery networks are especially busy in the week before Christmas.",
+      "A maioria dos escritórios, bancos e muitas lojas fecham ou operam com horário reduzido. Redes de viagem e entrega ficam especialmente movimentadas na semana antes do Natal.",
   },
   "good-friday": {
     summary:
-      "Good Friday is the Friday before Easter Sunday and a public holiday in several of the countries covered here.",
+      "Sexta-feira Santa é a sexta-feira anterior ao Domingo de Páscoa e um feriado público em vários dos países cobertos aqui.",
     about:
-      "Good Friday commemorates the crucifixion of Jesus and falls two days before Easter Sunday. It is a public holiday in the United Kingdom, Canada, Australia, Germany and India.",
+      "Sexta-feira Santa comemora a crucificação de Jesus e cai dois dias antes do Domingo de Páscoa. É um feriado público no Reino Unido, Canadá, Alemanha e Índia.",
     history:
-      "The date is tied to the movable Easter calendar, so it falls between late March and late April.",
+      "A data está ligada ao calendário móvel da Páscoa, então cai entre o final de março e o final de abril.",
     planning:
-      "Many offices, banks and schools close. In some countries shops and restaurants remain open but run Sunday or holiday hours.",
+      "Muitos escritórios, bancos e escolas fecham. Em alguns países, lojas e restaurantes permanecem abertos, mas funcionam com horário de domingo ou feriado.",
   },
   "easter-monday": {
     summary:
-      "Easter Monday is the day after Easter Sunday and a public holiday in the UK, Canada, France, Germany and Italy.",
+      "O Lundi de Páscoa é o segunda-feira após o Domingo de Páscoa e um feriado público no Reino Unido, Canadá, França, Alemanha e Itália.",
     about:
-      "Easter Monday is the Monday after Easter Sunday and part of the Easter holiday period. It is a public holiday in several European countries and in parts of Canada.",
+      "O Lundi de Páscoa é a segunda-feira após o Domingo de Páscoa e faz parte do período de Páscoa. É um feriado público em vários países europeus e em partes do Canadá.",
     history:
-      "The date follows the Western Easter calculation, which is based on the first full moon after the spring equinox.",
+      "A data segue o cálculo ocidental da Páscoa, que se baseia na primeira lua cheia após o equinoxial da primavera.",
     planning:
-      "Banks and government offices usually close. In some countries it is a popular day for family outings and short trips.",
+      "Bancos e escritórios geralmente fecham. Em alguns países, é um dia popular para passeios familiares e viagens curtas.",
   },
   "early-may-bank-holiday": {
     summary:
-      "The Early May Bank Holiday is the first Monday in May in the United Kingdom.",
+      "O Early May Bank Holiday é a primeira segunda-feira de maio no Reino Unido.",
     about:
-      "The Early May Bank Holiday is a UK public holiday observed on the first Monday in May. It opens the spring bank holiday season.",
+      "O Early May Bank Holiday é um feriado público do Reino Unido observado na primeira segunda-feira de maio. Abre a temporada de feriados da primavera.",
     history:
-      "It was introduced in 1978 as a fixed Monday holiday, replacing the movable Whit Monday in England and Wales.",
+      "Foi introduzido em 1978 como um feriado Monday fixo, substituindo o Whit Monday movimentável na Inglaterra e País de Gales.",
     planning:
-      "Banks and many offices close, and long weekend travel is common. Check local event schedules if you plan a trip.",
+      "Bancos e muitas escritórios fecham, e viagens de fim de semana longo são comuns. Verifique a programação de eventos locais se planejar uma viagem.",
   },
   "spring-bank-holiday": {
     summary:
-      "The Spring Bank Holiday is the last Monday in May in the United Kingdom.",
+      "O Spring Bank Holiday é a última segunda-feira de maio no Reino Unido.",
     about:
-      "The Spring Bank Holiday is a UK public holiday observed on the last Monday in May. It is sometimes called the late May bank holiday.",
+      "O Spring Bank Holiday é um feriado público do Reino Unido observado na última segunda-feira de maio. Às vezes é chamado de bank holiday de final de maio.",
     history:
-      "It was introduced in 1971 as part of the move to fixed Monday bank holidays.",
+      "Foi introduzido em 1971 como parte do movimento para feriados Monday fixos.",
     planning:
-      "Expect closures at banks and government offices, plus busy roads and airports over the long weekend.",
+      "Espere fechamentos em bancos e escritórios governamentais, além de vias e aeroportos movimentados ao longo do fim de semana longo.",
   },
   "summer-bank-holiday": {
     summary:
-      "The Summer Bank Holiday is the last Monday in August in England and Wales.",
+      "O Summer Bank Holiday é a última segunda-feira de agosto na Inglaterra e País de Gales.",
     about:
-      "The Summer Bank Holiday is a public holiday in England and Wales, observed on the last Monday in August. Scotland uses a different date earlier in the month.",
+      "O Summer Bank Holiday é um feriado público na Inglaterra e País de Gales, observado na última segunda-feira de agosto. A Escócia usa uma data diferente mais cedo no mês.",
     history:
-      "The holiday dates from the Bank Holidays Act of 1871 and was fixed to the last Monday in August in 1971.",
+      "A data remonta ao Bank Holidays Act de 1871 e foi fixada na última segunda-feira de agosto em 1971.",
     planning:
-      "Many offices close and travel is busy. Some attractions keep extended hours for the long weekend.",
+      "Muitos escritórios fecham e as viagens estão movimentadas. Alguns atrativos mantêm horário estendido para o fim de semana longo.",
   },
   "boxing-day": {
     summary:
-      "Boxing Day is celebrated on December 26 in the UK, Canada, Australia and other Commonwealth countries.",
+      "O Boxing Day é celebrado em 26 de dezembro no Reino Unido, Canadá e países do Commonwealth.",
     about:
-      "Boxing Day is the day after Christmas and a public holiday in the United Kingdom, Canada and Australia. Its origins are linked to charitable giving and to servants receiving boxes of gifts.",
+      "O Boxing Day é o dia após o Natal e um feriado público no Reino Unido, Canadá e Austrália. Suas origens estão ligadas à doação caridosa e a servidores recebendo caixas de presentes.",
     history:
-      "The name has been used since the 18th century, and the date became a bank holiday in the UK in 1871.",
+      "O nome tem sido usado desde o século 18, e a data tornou-se um feriado bancário no Reino Unido em 1871.",
     planning:
-      "Many shops open with sales, while banks and government offices close. When December 26 falls on a weekend, the observed holiday moves to the next weekday.",
+      "Muitas lojas abrem com promoções, enquanto bancos e escritórios governamentais fecham. Quando 26 de dezembro cai em fim de semana, o feriado observado muda para o próximo dia útil.",
   },
   "family-day": {
     summary:
-      "Family Day is a statutory holiday in several Canadian provinces, usually on the third Monday in February.",
+      "O Family Day é um feriado statutory em várias províncias canadenses, geralmente na terceira segunda-feira de fevereiro.",
     about:
-      "Family Day is a public holiday in several Canadian provinces, including Ontario, Alberta and British Columbia. It falls on the third Monday in February in most participating provinces.",
+      "O Family Day é um feriado público em várias províncias canadenses, incluindo Ontario, Alberta e Colúmbia Britânica. Cai na terceira segunda-feira de fevereiro na maioria das províncias participantes.",
     history:
-      "Alberta introduced the holiday in 1990, and other provinces adopted their own versions over the following decades.",
+      "Alberta introduziu o feriado em 1990, e outras províncias adotaram suas próprias versões nas décadas seguintes.",
     planning:
-      "Provincial offices, schools and many businesses close. The date varies by province, so confirm locally.",
+      "Oficinas provinciais, escolas e muitas empresas fecham. A data varia por província, então confirme localmente.",
   },
   "victoria-day": {
     summary:
-      "Victoria Day is a Canadian holiday celebrated on the Monday before May 25.",
+      "O Victoria Day é uma festa canadense celebrada na segunda-feira antes de 25 de maio.",
     about:
-      "Victoria Day honours Queen Victoria's birthday and is celebrated in Canada on the Monday before May 25. It also marks the unofficial start of summer in many communities.",
+      "O Victoria Day homenageia o aniversário da Rainha Victoria e é celebrado no Canadá na segunda-feira antes de 25 de maio. Também marca o início não oficial do verão em muitas comunidades.",
     history:
-      "The holiday has been observed since 1845 and was fixed to the Monday before May 25 in 1952.",
+      "O feriado tem sido observado desde 1845 e foi fixado na segunda-feira antes de 25 de maio em 1952.",
     planning:
-      "Many offices and schools close, and fireworks are common in some cities. Travel can be busy over the long weekend.",
+      "Muitas escritórios e escolas fecham, e fogos de artifício são comuns em algumas cidades. As viagens podem ficar movimentadas ao longo do fim de semana longo.",
   },
   "canada-day": {
-    summary: "Canada Day celebrates Canadian Confederation on July 1.",
+    summary: "O Canada Day celebra a Confederação Canadense em 1º de julho.",
     about:
-      "Canada Day marks the anniversary of the confederation of Canada on July 1, 1867. It is a statutory holiday across the country.",
+      "O Canada Day marca o aniversário da confederação do Canadá em 1º de julho de 1867. É um feriado statutory em todo o país.",
     history:
-      "It was originally called Dominion Day and was renamed Canada Day in 1982.",
+      "Era originalmente chamado de Dominion Day e foi renomeado Canada Day em 1982.",
     planning:
-      "Government offices and many businesses close. When July 1 falls on a weekend, the observed holiday moves to the next weekday.",
+      "Oficinas governamentais e muitas empresas fecham. Quando 1º de julho cai em fim de semana, o feriado observado muda para o próximo dia útil.",
   },
   "labour-day-ca": {
     summary:
-      "Labour Day in Canada honours workers and falls on the first Monday in September.",
+      "O Labour Day no Canadá homenageia os trabalhadores e cai na primeira segunda-feira de setembro.",
     about:
-      "Labour Day is a Canadian statutory holiday dedicated to workers and the labour movement. It is observed on the first Monday in September.",
+      "O Labour Day é um feriado statutory dos trabalhadores no Canadá. É observado na primeira segunda-feira de setembro.",
     history:
-      "Canada's labour movement helped establish the holiday in the late 19th century, and it became a national observance in 1894.",
+      "O movimento trabalhista do Canadá ajudou a estabelecer o feriado no final do século 19, e tornou-se um observância nacional em 1894.",
     planning:
-      "Schools and many offices close, and it is the last long weekend of the summer for many families.",
+      "Escolas e muitas empresas fecham, e é o último fim de semana longo do verão para muitas famílias.",
   },
   "truth-and-reconciliation": {
     summary:
-      "The National Day for Truth and Reconciliation is observed on September 30 in Canada.",
+      "O National Day for Truth and Reconciliation é observado em 30 de setembro no Canadá.",
     about:
-      "The National Day for Truth and Reconciliation honours the survivors of Canada's residential school system and the children who did not return home. It is observed on September 30.",
+      "O National Day for Truth and Reconciliation homenageia os sobreviventes do sistema de escolas residenciais do Canadá e as crianças que não retornaram em casa. É observado em 30 de setembro.",
     history:
-      "The date was established as a federal statutory holiday in 2021, following the Truth and Reconciliation Commission's calls to action.",
+      "A data foi estabelecida como feriado statutory federal em 2021, seguindo as chamados à ação da Comissão da Verdade e Reconciliação.",
     planning:
-      "Federal offices and some provincial and territorial offices close. Community events and educational activities are common.",
+      "Oficinas federais e algumas províncias e territoriais fecham. Eventos comunitários e atividades educativas são comuns.",
   },
   "thanksgiving-ca": {
     summary:
-      "Thanksgiving Day in Canada falls on the second Monday in October.",
+      "O Thanksgiving Day no Canadá cai na segunda-feira do segundo mês de outubro.",
     about:
-      "Thanksgiving Day is a Canadian statutory holiday centred on gratitude and the harvest. It is observed on the second Monday in October.",
+      "O Thanksgiving Day é um feriado statutory centrado em gratidão e colheita no Canadá. É observado na segunda-feira do segundo mês de outubro.",
     history:
-      "The modern date was fixed in 1957, building on earlier harvest celebrations and parliamentary proclamations.",
+      "A data moderna foi fixada em 1957, baseando-se em colheitas anteriores e proclamas parlamentares.",
     planning:
-      "Many offices, schools and banks close. Travel and family gatherings are common over the long weekend.",
+      "Muitos escritórios, escolas e bancos fecham. Reuniões familiares e viagens são comuns ao longo do fim de semana longo.",
   },
   "remembrance-day": {
     summary:
-      "Remembrance Day honours military personnel who died in service and is observed on November 11 in Canada.",
+      "O Remembrance Day homenageia militares que morreram em serviço e é observado em 11 de novembro no Canadá.",
     about:
-      "Remembrance Day commemorates members of the armed forces who died in the line of duty. It is observed on November 11, the anniversary of the armistice that ended World War I.",
+      "O Remembrance Day comemora os membros das forças armadas que morreram na linha de dever. É observado em 11 de novembro, o aniversário do armistício que encerrou a Primeira Guerra Mundial.",
     history:
-      "The date has been observed in Canada since 1919 and is a federal statutory holiday.",
+      "A data tem sido observada no Canadá desde 1919 e é um feriado statutory federal.",
     planning:
-      "Ceremonies are held across the country, and many offices and schools observe a moment of silence at 11 a.m.",
+      "Cerimônias são realizadas em todo o país, e muitas empresas e escolas observam um momento de silêncio às 11h.",
   },
   "australia-day": {
     summary:
-      "Australia Day is celebrated on January 26 and marks the arrival of the First Fleet in 1788.",
+      "O Australia Day é celebrado em 26 de janeiro e marca a chegada da First Fleet em 1788.",
     about:
-      "Australia Day is the national day of Australia, observed on January 26. It commemorates the arrival of the First Fleet at Sydney Cove in 1788 and has become a focus of debate about national identity.",
+      "O Australia Day é o dia nacional da Austrália, observado em 26 de janeiro. Comemora a chegada da First Fleet a Sydney Cove em 1788 e tornou-se um foco de debate sobre identidade nacional.",
     history:
-      "The date has been marked since the early 19th century and became a national public holiday in 1994.",
+      "A data tem sido marcada desde o início do século 19 e tornou-se um feriado público nacional em 1994.",
     planning:
-      "Government offices and many businesses close. When January 26 falls on a weekend, the observed holiday moves to the following Monday.",
+      "Oficinas governamentais e muitas empresas fecham. Quando 26 de janeiro cai em fim de semana, o feriado observado muda para o segunda-feira seguinte.",
   },
   "anzac-day": {
     summary:
-      "ANZAC Day honours Australian and New Zealand military personnel and is observed on April 25.",
+      "O ANZAC Day homenageia militares australianos e neozelandeses e é observado em 25 de abril.",
     about:
-      "ANZAC Day commemorates the Australian and New Zealand Army Corps landing at Gallipoli in 1915 and honours all who served in later conflicts. It is observed on April 25.",
+      "O ANZAC Day comemora o pouso do Australian and New Zealand Army Corps em Gallipoli em 1915 e homenageia todos que serviram em conflitos posteriores. É observado em 25 de abril.",
     history:
-      "The first ANZAC Day was held in 1916, one year after the Gallipoli landing.",
+      "O primeiro ANZAC Day foi realizado em 1916, um ano após o pouso em Gallipoli.",
     planning:
-      "Many businesses close or open later, and dawn services are held across the country. Most states do not substitute a Monday when April 25 falls on a weekend.",
+      "Muitas empresas fecham ou abrem mais tarde, e serviços ao amanhecer são realizados em todo o país. A maioria dos estados não substitui uma segunda-feira quando 25 de abril cai em fim de semana.",
   },
   "kings-birthday": {
     summary:
-      "The King's Birthday is a public holiday in Australia, observed on the second Monday in June in most states.",
+      "O Aniversário do Rei é um feriado público na Austrália, observado na segunda-feira do segundo mês de junho nos estados.",
     about:
-      "The King's Birthday honours the reigning British monarch and is a public holiday in Australia. Most states observe it on the second Monday in June, while Western Australia and Queensland use different dates.",
+      "O Aniversário do Rei homenageia o monarca britânico reinante e é um feriado público na Austrália. A maioria dos estados o observa na segunda-feira do segundo mês de junho, enquanto a Austrália Ocidental e o Queensland usam datas diferentes.",
     history:
-      "The holiday was previously known as the Queen's Birthday and was renamed after King Charles III acceded to the throne in 2022.",
+      "O feriado era anteriormente conhecido como Aniversário da Rainha e foi renomeado após o Rei Carlos III ascender ao trono em 2022.",
     planning:
-      "Many offices and schools close. The date varies by state, so check your local public holiday calendar.",
+      "Muitas escritórios e escolas fecham. A data varia por estado, então verifique seu calendário público de feriados local.",
   },
   "labor-day-fr": {
     summary:
-      "Labour Day in France is observed on May 1 and is also known as Fête du Travail.",
+      "O Labour Day na França é observado em 1º de maio e também conhecido como Fête du Travail.",
     about:
-      "Labour Day in France is a public holiday on May 1. It is associated with workers' rights and is also the day when lily of the valley is traditionally exchanged.",
+      "O Labour Day na França é um feriado público em 1º de maio. Está associado aos direitos dos trabalhadores e também é o dia em que o lírio-do-vale é tradicionalmente trocado.",
     history:
-      "May 1 became an official paid holiday in France in 1947, building on earlier international labour movement traditions.",
+      "1º de maio tornou-se um feriado oficial remunerado na França em 1947, construindo sobre tradições anteriores do movimento trabalhista internacional.",
     planning:
-      "Many businesses, banks and government offices close. Some shops open with reduced hours, and public transport may run a Sunday schedule.",
+      "Muitas empresas, bancos e escritórios governamentais fecham. Algumas lojas abrem com horário reduzido, e o transporte público pode operar com horário de domingo.",
   },
   "victory-day-fr": {
     summary:
-      "Victory in Europe Day is observed on May 8 in France and marks the end of World War II in Europe.",
+      "O Victory Day na França é observado em 8 de maio e marca o fim da Segunda Guerra Mundial na Europa.",
     about:
-      "Victory Day in France commemorates the Allied victory in Europe on May 8, 1945. It is a national public holiday.",
+      "O Victory Day na França comemora a vitória dos Aliados na Europa em 8 de maio de 1945. É um feriado público nacional.",
     history:
-      "The date has been observed since 1945, with a brief interruption in the late 1950s and 1960s.",
+      "A data tem sido observada desde 1945, com uma breve interrupção no final da década de 1950 e 1960.",
     planning:
-      "Government offices and many businesses close. Ceremonies are held in Paris and other cities.",
+      "Oficinas governamentais e muitas empresas fecham. Cerimônias são realizadas em Paris e outras cidades.",
   },
   "ascension-day": {
     summary:
-      "Ascension Day is a Christian holiday observed 39 days after Easter Sunday and a public holiday in France and Germany.",
+      "A Ascensão é um feriado cristão observado 39 dias após o Domingo de Páscoa e um feriado público em França e Alemanha.",
     about:
-      "Ascension Day commemorates the Christian belief that Jesus ascended into heaven forty days after his resurrection. It is a public holiday in France and Germany.",
+      "A Ascensão comemora a crença cristã de que Jesus ascendeu ao céu quarenta dias após sua ressurreição. É um feriado público em França e Alemanha.",
     history:
-      "The date is tied to the movable Easter calendar and always falls on a Thursday.",
+      "A data está ligada ao calendário móvel da Páscoa e sempre cai em uma quinta-feira.",
     planning:
-      "Banks and many offices close. In France and Germany it is a common day for short breaks and family visits.",
+      "Bancos e muitas escritórios fecham. Em França e Alemanha, é um dia comum para short breaks e visitas familiares.",
   },
   "whit-monday": {
     summary:
-      "Whit Monday is the Monday after Pentecost and a public holiday in France and Germany.",
+      "O Whit Monday é a segunda-feira após a Pentecostes e um feriado público em França e Alemanha.",
     about:
-      "Whit Monday follows Pentecost, which falls 49 days after Easter Sunday. It is a public holiday in France and Germany.",
+      "O Whit Monday segue a Pentecostes, que cai 49 dias após o Domingo de Páscoa. É um feriado público em França e Alemanha.",
     history:
-      "The date is part of the movable Easter cycle and has been observed since the early Christian church.",
+      "A data faz parte do ciclo móvel da Páscoa e tem sido observada desde a igreja cristã primitiva.",
     planning:
-      "Many offices and banks close. In some regions it is a popular long weekend for travel.",
+      "Muitas escritórios e bancos fecham. Em algumas regiões, é um fim de semana longo popular para viagens.",
   },
   "bastille-day": {
-    summary: "Bastille Day is the French national day, celebrated on July 14.",
+    summary: "O Bastille Day é o dia nacional da França, celebrado em 14 de julho.",
     about:
-      "Bastille Day commemorates the storming of the Bastille in 1789 and the beginning of the French Revolution. It is the national day of France.",
+      "O Bastille Day comemora a tomada da Bastilha em 1789 e o início da Revolução Francesa. É o dia nacional da França.",
     history:
-      "The date became a national holiday in 1880, nearly a century after the event it commemorates.",
+      "A data tornou-se um feriado nacional em 1880, quase um século após o evento que comemora.",
     planning:
-      "Government offices and many businesses close. Military parades and fireworks are held across the country.",
+      "Oficinas governamentais e muitas empresas fecham. Desfiles militares e fogos de artifício são realizados em todo o país.",
   },
   "assumption-day": {
     summary:
-      "Assumption Day is a Christian holiday observed on August 15 and a public holiday in France and Italy.",
+      "A Assunção é um feriado cristão observado em 15 de agosto e um feriado público em França e Itália.",
     about:
-      "Assumption Day commemorates the Christian belief that Mary was taken into heaven. It is a public holiday in France and Italy, where it is also a major summer holiday.",
+      "A Assunção comemora a crença católica de que Maria foi levada ao céu. É um feriado público em França e Itália, onde também é um grande feriado de verão.",
     history:
-      "The date has been observed since the early Christian era and was fixed to August 15 in the seventh century.",
+      "A data tem sido observada desde a era cristã antiga e foi fixada em 15 de agosto no século sete.",
     planning:
-      "Many businesses close, especially in Italy, where the date falls in the middle of the summer holiday season.",
+      "Muitas empresas fecham, especialmente na Itália, onde a data cai no meio da estação de férias de verão.",
   },
   "all-saints-day": {
     summary:
-      "All Saints' Day is observed on November 1 and is a public holiday in France and Italy.",
+      "O Dia de Todos os Santos é observado em 1º de novembro e é um feriado público em França e Itália.",
     about:
-      "All Saints' Day honours all Christian saints and is a public holiday in France and Italy. Families often visit cemeteries to remember relatives.",
+      "O Dia de Todos os Santos homenageia todos os santos cristãos e é um feriado público em França e Itália. Famílias frequentemente visitam cemitérios para lembrar parentes.",
     history:
-      "The date was established in the Western church in the eighth century.",
+      "A data foi estabelecida na igreja ocidental no século oito.",
     planning:
-      "Government offices and many businesses close. Cemeteries and churches are busy, and public transport may run a holiday schedule.",
+      "Oficinas governamentais e muitas empresas fecham. Cemitérios e igrejas ficam movimentados, e o transporte público pode operar com horário de feriado.",
   },
   "armistice-day": {
     summary:
-      "Armistice Day is observed on November 11 in France and marks the end of World War I.",
+      "O Armistice Day é observado em 11 de novembro na França e marca o fim da Primeira Guerra Mundial.",
     about:
-      "Armistice Day commemorates the armistice that ended fighting in World War I on November 11, 1918. It is a national public holiday in France.",
+      "O Armistice Day comemora o armistício que encerrou os combates na Primeira Guerra Mundial em 11 de novembro de 1918. É um feriado público nacional na França.",
     history:
-      "The date has been observed since 1918 and became a public holiday in France in 1922.",
+      "A data tem sido observada desde 1918 e tornou-se um feriado público na França em 1922.",
     planning:
-      "Ceremonies are held across France, and many offices and schools close or observe a moment of silence.",
+      "Cerimônias são realizadas em toda a França, e muitas escritórios e escolas fecham ou observam um momento de silêncio.",
   },
   "labor-day-de": {
     summary:
-      "Labour Day in Germany is observed on May 1 and is a federal public holiday.",
+      "O Labour Day na Alemanha é observado em 1º de maio e é um feriado público federal.",
     about:
-      "Labour Day, or Tag der Arbeit, is a public holiday in Germany on May 1. It celebrates workers and the labour movement.",
+      "O Labour Day, ou Tag der Arbeit, é um feriado público na Alemanha em 1º de maio. Celebra os trabalhadores e o movimento trabalhista.",
     history:
-      "May 1 was declared a public holiday in Germany in 1933 and remained a holiday after reunification.",
+      "1º de maio foi declarado um feriado público na Alemanha em 1933 e permaneceu um feriado após a reunificação.",
     planning:
-      "Banks and many offices close. Large demonstrations and street festivals are common in German cities.",
+      "Bancos e muitas escritórios fecham. Grandes manifestações e festivais de rua são comuns nas cidades alemãs.",
   },
   "german-unity-day": {
     summary:
-      "German Unity Day is the national day of Germany, celebrated on October 3.",
+      "O German Unity Day é o dia nacional da Alemanha, celebrado em 3 de outubro.",
     about:
-      "German Unity Day commemorates the reunification of Germany in 1990. It is a federal public holiday and the country's national day.",
+      "O German Unity Day comemora a reunificação da Alemanha em 1990. É um feriado federal do país e o seu dia nacional.",
     history:
-      "The date was chosen to mark the formal accession of the German Democratic Republic to the Federal Republic of Germany.",
+      "A data foi escolhida para marcar a adesão formal da República Democrática Alemã à República Federal da Alemanha.",
     planning:
-      "Government offices and many businesses close. Celebrations are held in a different German city each year.",
+      "Oficinas governamentais e muitas empresas fecham. Celebrações são realizadas em uma cidade diferente da Alemanha a cada ano.",
   },
   "st-stephens-day": {
     summary:
-      "St. Stephen's Day is observed on December 26 and is a public holiday in Germany and Italy.",
+      "O St. Stephen's Day é observado em 26 de dezembro e é um feriado público em Alemanha e Itália.",
     about:
-      "St. Stephen's Day honours the first Christian martyr and is a public holiday in Germany and Italy. It is the second day of the Christmas period in both countries.",
+      "O St. Stephen's Day homenageia o primeiro mártir cristão e é um feriado público em Alemanha e Itália. É o segundo dia do período natalino em ambos os países.",
     history:
-      "The date has been observed since the early Christian church and is a legal holiday in both countries.",
+      "A data tem sido observada desde a igreja cristã primitiva e é um feriado legal em ambos os países.",
     planning:
-      "Most offices and banks close, and many shops operate reduced hours. Travel can be busy during the Christmas period.",
+      "Muitas escritórios e bancos fecham, e muitas lojas operam com horário reduzido. As viagens podem ficar movimentadas durante o período natalino.",
   },
   epiphany: {
     summary:
-      "Epiphany is celebrated on January 6 and is a public holiday in Italy.",
+      "A Epifania é celebrada em 6 de janeiro e é um feriado público em Itália.",
     about:
-      "Epiphany commemorates the visit of the Magi to the infant Jesus. In Italy it is a national public holiday and is associated with the Befana tradition.",
+      "A Epifania comemora a visita dos Magos ao menino Jesus. Na Itália é um feriado público nacional e está associada à tradição da Befana.",
     history:
-      "The date has been celebrated since the early Christian church and remains a major holiday in Italy and other countries.",
+      "A data tem sido celebrada desde a igreja cristã primitiva e permanece um feriado majoritário na Itália e outros países.",
     planning:
-      "Government offices and many businesses close. Children often receive small gifts, and public transport may run a holiday schedule.",
+      "Oficinas governamentais e muitas empresas fecham. Crianças frequentemente recebem pequenos presentes, e o transporte público pode operar com horário de feriado.",
   },
   "liberation-day": {
     summary:
-      "Liberation Day in Italy is observed on April 25 and marks the end of the Nazi occupation.",
+      "O Liberation Day na Itália é observado em 25 de abril e marca o fim da ocupação nazista.",
     about:
-      "Liberation Day commemorates the Italian resistance and the end of the Nazi occupation in 1945. It is a national public holiday in Italy.",
+      "O Liberation Day comemora a resistência italiana e o fim da ocupação nazista em 1945. É um feriado público nacional na Itália.",
     history:
-      "The date was established in 1946 and has been a national holiday since then.",
+      "A data foi estabelecida em 1946 e tem sido um feriado nacional desde então.",
     planning:
-      "Government offices and many businesses close. Ceremonies and parades are held across the country.",
+      "Oficinas governamentais e muitas empresas fecham. Cerimônias e desfiles são realizados em todo o país.",
   },
   "labor-day-it": {
     summary:
-      "Labour Day in Italy is observed on May 1 and is a national public holiday.",
+      "O Labour Day na Itália é observado em 1º de maio e é um feriado público nacional.",
     about:
-      "Labour Day, or Festa del Lavoro, is a public holiday in Italy on May 1. It celebrates workers and the labour movement.",
+      "O Labour Day, ou Festa do Lavoro, é um feriado público na Itália em 1º de maio. Celebra os trabalhadores e o movimento trabalhista.",
     history:
-      "May 1 has been observed in Italy since the late 19th century and became a public holiday after World War II.",
+      "1º de maio tem sido observado na Itália desde o final do século 19 e tornou-se um feriado público após a Segunda Guerra Mundial.",
     planning:
-      "Many offices, banks and shops close. Concerts and political events are common in Italian cities.",
+      "Muitas escritórios, bancos e lojas fecham. Concertos e eventos políticos são comuns nas cidades italianas.",
   },
   "republic-day": {
     summary:
-      "Republic Day in Italy is celebrated on June 2 and marks the birth of the Italian Republic.",
+      "O Republic Day na Itália é celebrado em 2 de junho e marca o nascimento da República Italiana.",
     about:
-      "Republic Day commemorates the 1946 referendum in which Italians voted to replace the monarchy with a republic. It is a national public holiday.",
+      "O Republic Day comemora o referendo de 1946 no qual os italianos votaram para substituir a monarquia por uma república. É um feriado público nacional.",
     history:
-      "The date was established in 1948 and is celebrated with a military parade in Rome.",
+      "A data foi estabelecida em 1948 e é celebrada com desfile militar em Roma.",
     planning:
-      "Government offices and many businesses close. The main celebrations take place in Rome along Via dei Fori Imperiali.",
+      "Oficinas governamentais e muitas empresas fecham. Os principais eventos ocorrem em Roma ao longo da Via dei Fori Imperiali.",
   },
   ferragosto: {
     summary:
-      "Ferragosto is celebrated on August 15 in Italy and coincides with Assumption Day.",
+      "O Ferragosto é celebrado em 15 de agosto na Itália e coincide com a Assunção.",
     about:
-      "Ferragosto is a major Italian summer holiday that coincides with the Catholic feast of the Assumption. Many businesses close and families head to the coast or mountains.",
+      "O Ferragosto é um grande feriado de verão italiano que coincide com a festa católica da Assunção. Muitas empresas fecham e as famílias dirigem para a costa ou montanhas.",
     history:
-      "The holiday dates back to the Roman festival of Augustus and was later adopted by the Christian church.",
+      "A data remontou ao festival romano de Augusto e foi posteriormente adotada pela igreja cristã.",
     planning:
-      "Expect widespread closures, especially in cities, and busy beaches and transport. Some restaurants and shops remain open for tourists.",
+      "Espere fechamentos generalizados, especialmente nas cidades, e praias e transportes movimentados. Alguns restaurantes e lojas permanecem abertos para turistas.",
   },
   "immaculate-conception": {
     summary:
-      "The Immaculate Conception is observed on December 8 and is a public holiday in Italy.",
+      "A Imaculada Conceição é observada em 8 de dezembro e é um feriado público em Itália.",
     about:
-      "The Feast of the Immaculate Conception celebrates the Catholic belief that Mary was conceived without original sin. It is a national public holiday in Italy.",
+      "A Festa da Imaculada Conceição celebra a crença católica de que Maria foi concebida sem pecado original. É um feriado público nacional na Itália.",
     history:
-      "The doctrine was defined in 1854, and the date has been a public holiday in Italy since the 19th century.",
+      "A doutrina foi definida em 1854, e a data tem sido um feriado público na Itália desde o século 19.",
     planning:
-      "Many offices and shops close, and the date marks the beginning of the Christmas season in Italy.",
+      "Muitas escritórios e lojas fecham, e a data marca o início da estação do Natal na Itália.",
   },
   "maha-shivratri": {
     summary:
-      "Maha Shivratri is a Hindu festival dedicated to Lord Shiva, observed on a date that changes each year.",
+      "Maha Shivratri é um festival hindu dedicado a Lord Shiva, observado em uma data que muda cada ano.",
     about:
-      "Maha Shivratri is a Hindu festival celebrated in honour of Lord Shiva. It is a gazetted public holiday in many Indian states and falls on the fourteenth night of the waning moon in the Hindu month of Phalguna.",
+      "Maha Shivratri é um festival hindu celebrado em homenagem a Lord Shiva. É um feriado público gazetted em muitos estados indianos e cai na noite catorze da lua minguante no mês hindu de Phalguna.",
     history:
-      "The festival has ancient roots and is observed with fasting, night-long vigils and temple visits.",
+      "O festival tem raízes antigas e é observado com jejum, vigílias noturnas e visitas a templos.",
     planning:
-      "Government offices and many businesses close in states where it is a gazetted holiday. Temple crowds are heavy, especially in the evening.",
+      "Oficinas governamentais e muitas empresas fecham em estados onde é um feriado gazetted. Multidões de templos são pesadas, especialmente na parte da tarde.",
   },
   holi: {
     summary:
-      "Holi is the Hindu festival of colours, celebrated in March on a date that changes each year.",
+      "Holi é o festival hindu de cores, celebrado em março em uma data que muda cada ano.",
     about:
-      "Holi is a major Hindu festival that celebrates the arrival of spring and the victory of good over evil. It is a gazetted public holiday in many Indian states.",
+      "Holi é um festival hindu majoritário que celebra a chegada da primavera e a vitória do bem sobre o mal. É um feriado público gazetted em muitos estados indianos.",
     history:
-      "The festival has been celebrated for centuries and is linked to the legend of Holika and Prahlad.",
+      "O festival tem sido celebrado por séculos e está ligado ao lenda de Holika e Prahlad.",
     planning:
-      "Many offices and schools close. Expect colourful street celebrations and reduced business hours in some areas.",
+      "Muitas escritórios e escolas fecham. Espere celebrações de rua coloridas e horários reduzidos de negócios em algumas áreas.",
   },
   "eid-ul-fitr": {
     summary:
-      "Eid-ul-Fitr marks the end of Ramadan and is a gazetted holiday in India.",
+      "Eid-ul-Fitr marca o fim do Ramadã e é um feriado gazetted na Índia.",
     about:
-      "Eid-ul-Fitr is the Islamic festival that marks the end of the month of Ramadan. In India it is a gazetted public holiday, and the exact date depends on the sighting of the new moon.",
+      "Eid-ul-Fitr é o festival islâmico que marca o fim do mês de Ramadã. Na Índia é um feriado público gazetted, e a data exata depende da visão da nova lua.",
     history:
-      "The festival has been celebrated since the time of the Prophet Muhammad and is one of the two major Islamic holidays.",
+      "O festival tem sido celebrado desde o tempo do Profeta Muhammad e é uma das duas grandes festas islâmicas.",
     planning:
-      "Government offices and many businesses close. The date can be confirmed only shortly before the holiday because it depends on moon sighting.",
+      "Oficinas governamentais e muitas empresas fecham. A data pode ser confirmada apenas pouco antes do feriado, pois depende da visão da lua.",
   },
   "mahavir-jayanti": {
     summary:
-      "Mahavir Jayanti celebrates the birth of Lord Mahavir and is a gazetted holiday in India.",
+      "Mahavir Jayanti celebra o nascimento de Lord Mahavir e é um feriado gazetted na Índia.",
     about:
-      "Mahavir Jayanti honours the birth of Lord Mahavir, the 24th Tirthankara of Jainism. It is a gazetted public holiday in India and is observed by Jain communities across the country.",
+      "Mahavir Jayanti homenageia o nascimento de Lord Mahavir, o 24º Tirthankara do Jainismo. É um feriado público gazetted na Índia e é observado por comunidades jainas em todo o país.",
     history:
-      "The date falls in the Hindu month of Chaitra and has been celebrated for centuries.",
+      "A data cai no mês hindu de Chaitra e tem sido celebrada por séculos.",
     planning:
-      "Many offices and businesses close. Jain temples hold special ceremonies and processions.",
+      "Muitas escritórios e empresas fecham. Templos jainas realizam cerimônias e procissões especiais.",
   },
   "buddha-purnima": {
     summary:
-      "Buddha Purnima celebrates the birth, enlightenment and death of Gautama Buddha.",
+      "Buddha Purnima celebra o nascimento, iluminação e morte de Gautama Buddha.",
     about:
-      "Buddha Purnima, also called Vesak, commemorates the birth, enlightenment and passing of Gautama Buddha. It is a gazetted holiday in India and falls on the full moon in April or May.",
+      "Buddha Purnima, também chamado Vesak, comemora o nascimento, iluminação e passagem de Gautama Buddha. É um feriado gazetted na Índia e cai na lua cheia de abril ou maio.",
     history:
-      "The festival has been observed by Buddhist communities for more than two millennia.",
+      "O festival tem sido observado por comunidades budistas há mais de dois milênios.",
     planning:
-      "Government offices and many businesses close. Buddhist temples and monasteries hold special services.",
+      "Oficinas governamentais e muitas empresas fecham. Templos e mosteiros budistas realizam serviços especiais.",
   },
   bakrid: {
     summary:
-      "Bakrid, or Eid-ul-Adha, is the Islamic Festival of Sacrifice and a gazetted holiday in India.",
+      "Bakrid, ou Eid-ul-Adha, é o Festival do Sacrifício Islâmico e um feriado gazetted na Índia.",
     about:
-      "Bakrid, also known as Eid-ul-Adha, commemorates the willingness of Ibrahim to sacrifice his son as an act of obedience to God. It is a gazetted public holiday in India, and the date depends on the Islamic calendar.",
+      "Bakrid, também conhecido como Eid-ul-Adha, comemora a disposição de Ibrahim em sacrificar seu filho como ato de obediência a Deus. É um feriado público gazetted na Índia, e a data depende do calendário islâmico.",
     history:
-      "The festival is one of the two major Islamic holidays and is celebrated with prayers, charity and shared meals.",
+      "O festival é um dos dois grandes feriados islâmicos e é celebrado com orações, caridade e refeições compartilhadas.",
     planning:
-      "Government offices and many businesses close. The date is confirmed by moon sighting and can vary by region.",
+      "Oficinas governamentais e muitas empresas fecham. A data é confirmada pela visão da lua e pode variar por região.",
   },
   muharram: {
     summary:
-      "Muharram is the first month of the Islamic calendar and a gazetted holiday in India.",
+      "Muharram é o primeiro mês do calendário islâmico e um feriado gazetted na Índia.",
     about:
-      "Muharram marks the beginning of the Islamic year and includes Ashura, a day of mourning for Shia Muslims. It is a gazetted public holiday in India, and the date depends on the Islamic calendar.",
+      "Muharram marca o início do ano islâmico e inclui Ashura, um dia de luto para muçulmanos shiitas. É um feriado público gazetted na Índia, e a data depende do calendário islâmico.",
     history:
-      "The observance commemorates the Battle of Karbala and has been marked for centuries.",
+      "A observância comemora a Batalha de Karbala e tem sido marcada por séculos.",
     planning:
-      "Government offices and many businesses close. Processions and mourning gatherings are common in some communities.",
+      "Oficinas governamentais e muitas empresas fecham. Procissões e reuniões de luto são comuns em algumas comunidades.",
   },
   "independence-day-in": {
     summary:
-      "Independence Day in India is celebrated on August 15 and marks the end of British rule.",
+      "O Independence Day na Índia é celebrado em 15 de agosto e marca o fim do domínio britânico.",
     about:
-      "Independence Day commemorates India's independence from British rule on August 15, 1947. It is a national public holiday.",
+      "O Independence Day comemora a independência da Índia do domínio britânico em 15 de agosto de 1947. É um feriado público nacional.",
     history:
-      "The date was marked by Jawaharlal Nehru's 'Tryst with Destiny' speech and has been celebrated annually since 1947.",
+      "A data foi marcada pelo discurso 'Tryst with Destiny' de Jawaharlal Nehru e tem sido celebrada anualmente desde 1947.",
     planning:
-      "Government offices, schools and many businesses close. The prime minister addresses the nation from the Red Fort in Delhi.",
+      "Oficinas governamentais, escolas e muitas empresas fecham. O primeiro-ministro da Índia aborda a nação do Forte Vermelho em Nova Délhi.",
   },
   janmashtami: {
     summary:
-      "Janmashtami celebrates the birth of Lord Krishna and is a gazetted holiday in India.",
+      "Janmashtami celebra o nascimento de Lord Krishna e é um feriado gazetted na Índia.",
     about:
-      "Janmashtami marks the birth of Lord Krishna, one of the most important Hindu deities. It is a gazetted public holiday in many Indian states and falls in August or September.",
+      "Janmashtami marca o nascimento de Lord Krishna, um dos hinduístas mais importantes. É um feriado público gazetted em muitos estados indianos e cai em agosto ou setembro.",
     history:
-      "The festival has been celebrated for centuries and is especially popular in Mathura and Vrindavan.",
+      "O festival tem sido celebrado por séculos e é especialmente popular em Mathura e Vrindavan.",
     planning:
-      "Many offices and schools close. Temples hold night-long celebrations and dramatic re-enactments of Krishna's life.",
+      "Muitas escritórios e escolas fecham. Templos realizam celebrações noturnas e reencenações dramáticas da vida de Krishna.",
   },
   "milad-un-nabi": {
     summary:
-      "Milad-un-Nabi celebrates the birth of the Prophet Muhammad and is a gazetted holiday in India.",
+      "Milad-un-Nabi celebra o nascimento do Profeta Muhammad e é um feriado gazetted na Índia.",
     about:
-      "Milad-un-Nabi, also called Id-e-Milad, commemorates the birth of the Prophet Muhammad. It is a gazetted public holiday in India and falls in the Islamic month of Rabi' al-awwal.",
+      "Milad-un-Nabi, também chamado Id-e-Milad, comemora o nascimento do Profeta Muhammad. É um feriado público gazetted na Índia e cai no mês islâmico de Rabi' al-awwal.",
     history:
-      "The observance has been part of Islamic tradition for centuries and is marked with prayers and processions.",
+      "A observância tem sido parte da tradição islâmica por séculos e é marcada com orações e procissões.",
     planning:
-      "Government offices and many businesses close. The date depends on the Islamic calendar and moon sighting.",
+      "Oficinas governamentais e muitas empresas fecham. A data depende do calendário islâmico e da visão da lua.",
   },
   "gandhi-jayanti": {
     summary:
-      "Gandhi Jayanti celebrates the birth of Mahatma Gandhi on October 2.",
+      "Gandhi Jayanti celebra o nascimento de Mahatma Gandhi em 2 de outubro.",
     about:
-      "Gandhi Jayanti honours the birth of Mahatma Gandhi, a leader of India's independence movement. It is a national public holiday and is also observed as the International Day of Non-Violence.",
+      "Gandhi Jayanti homenageia o nascimento de Mahatma Gandhi, líder do movimento de independência da Índia. É um feriado público nacional e também é observado como o Internacional Day of Non-Violence.",
     history:
-      "The date has been observed since 1948, the year after India's independence.",
+      "A data tem sido observada desde 1948, o ano após a independência da Índia.",
     planning:
-      "Government offices, schools and many businesses close. Prayer meetings and commemorative events are held across the country.",
+      "Oficinas governamentais, escolas e muitas empresas fecham. Reuniões de oração e eventos commemorativos são realizados em todo o país.",
   },
   dussehra: {
     summary:
-      "Dussehra, or Vijayadashami, celebrates the victory of good over evil and is a gazetted holiday in India.",
+      "Dussehra, ou Vijayadashami, celebra a vitória do bem sobre o mal e é um feriado gazetted na Índia.",
     about:
-      "Dussehra marks the defeat of the demon king Ravana by Lord Rama and the victory of goddess Durga over Mahishasura. It is a gazetted public holiday in many Indian states.",
+      "Dussehra marca a derrota do rei demônio Ravana por Lord Rama e a vitória da deusa Durga sobre Mahishasura. É um feriado público gazetted em muitos estados indianos.",
     history:
-      "The festival follows the nine nights of Navaratri and has been celebrated for centuries.",
+      "O festival segue os nove nights de Navaratri e tem sido celebrado por séculos.",
     planning:
-      "Many offices and schools close. Effigy burnings and Ramlila performances are common in northern India.",
+      "Muitas escritórios e escolas fecham. Queima de efígies e apresentações de Ramlila são comuns no norte da Índia.",
   },
   diwali: {
     summary:
-      "Diwali, or Deepavali, is the Hindu festival of lights and a gazetted holiday in India.",
+      "Diwali, ou Deepavali, é o festival hindu das luzes e um feriado gazetted na Índia.",
     about:
-      "Diwali celebrates the victory of light over darkness and is one of the most widely observed festivals in India. It is a gazetted public holiday in many states and falls in October or November.",
+      "Diwali celebra a vitória da luz sobre a escuridão e é um dos festivais mais amplamente observados na Índia. É um feriado público gazetted em muitos estados e cai em outubro ou novembro.",
     history:
-      "The festival is linked to the return of Lord Rama to Ayodhya and has been celebrated for centuries.",
+      "O festival está ligado ao retorno de Lord Rama a Ayodhya e tem sido celebrado por séculos.",
     planning:
-      "Many offices and businesses close. Expect fireworks, lamps and busy markets in the days before the festival.",
+      "Muitas escritórios e empresas fecham. Espere fogos de artifício, lâmpadas e mercados movimentados nos dias antes do festival.",
   },
   "guru-nanak-jayanti": {
     summary:
-      "Guru Nanak Jayanti celebrates the birth of Guru Nanak and is a gazetted holiday in India.",
+      "Guru Nanak Jayanti celebra o nascimento de Guru Nanak e é um feriado gazetted na Índia.",
     about:
-      "Guru Nanak Jayanti, also called Gurpurab, honours the birth of Guru Nanak, the founder of Sikhism. It is a gazetted public holiday in India and falls in October or November.",
+      "Guru Nanak Jayanti, também chamado Gurpurab, homenageia o nascimento de Guru Nanak, o fundador do Sikhismo. É um feriado público gazetted na Índia e cai em outubro ou novembro.",
     history:
-      "The date follows the lunar calendar and has been observed by Sikh communities for centuries.",
+      "A data segue o calendário lunar e tem sido observada por comunidades sikistas por séculos.",
     planning:
-      "Many offices and businesses close. Gurdwaras hold processions and community meals.",
+      "Muitas escritórios e empresas fecham. Gurdwaras realizam procissões e refeições comunitárias.",
   },
 };
 
+/**
+ * Retrieves holiday content based on a rule definition.
+ * First checks shared content, then specific rule content, then generates default content.
+ */
 export function getHolidayContent(rule: HolidayRuleDefinition): HolidayContent {
   const countryKey = `${rule.country.toLowerCase()}:${rule.slug}`;
   if (SHARED_HOLIDAY_CONTENT[countryKey]) {

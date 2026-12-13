@@ -5,16 +5,40 @@ import SiteFooter from "../components/SiteFooter.astro";
 import PageHero from "../components/PageHero.astro";
 
 const LINKS = [
-  { href: "/", label: "Date Difference" },
-  { href: "/add-subtract", label: "Add / Subtract Days" },
-  { href: "/holidays", label: "National Holidays" },
-  { href: "/contact", label: "Contact" },
+  { href: "/", label: "Diferença de Datas" },
+  { href: "/add-subtract", label: "Adicionar / Subtrair Dias" },
+  { href: "/holidays", label: "Feriados" },
+  { href: "/contact", label: "Contato" },
+];
+
+const KEYWORDS = [
+  "calculadora de dias",
+  "calculadora de datas",
+  "diferença de datas",
+  "contador de dias",
+  "calculadora de horas",
+  "dias desde calculadora",
+  "dias que eu vivi calculadora",
+  "contagem de feriados",
+  "calculadora de dias uteis",
+  "calculadora de dias corridos",
+  "quantos dias tem um ano",
+  "calculadora de dias entre datas",
+  "calculadora de dias trabalhados",
+  "contagem dias",
+  "quantos dias",
+  "quantos dias faltam para o natal",
+  "falta quantos dias para o natal",
+  "contador de datas",
+  "somar dias",
+  "somar dias em dados",
 ];
 ---
 
 <Layout
-  title="Something Went Wrong (500)"
-  description="An unexpected error occurred while loading this page. Try again in a moment, or use the days calculator, add/subtract tool or holidays list directly."
+  title="Algo deu errado (500)"
+  description="Ocorreu um erro inesperado ao carregar esta página. Tente novamente em um momento, ou use a calculadora de dias, a ferramenta de adicionar/subtrair ou a lista de feriados diretamente."
+  keywords={KEYWORDS}
   noindex={true}
 >
   <div class="min-h-screen bg-canvas text-ink flex flex-col justify-between transition-colors duration-200 overflow-x-hidden">
@@ -22,9 +46,9 @@ const LINKS = [
 
     <main class="max-w-5xl mx-auto px-4 py-8 flex-1 w-full">
       <PageHero
-        eyebrow="Error 500"
-        title="Something went wrong on our side"
-        description="This page failed to load. Nothing you entered was affected — the calculators run in your browser and send nothing to a server."
+        eyebrow="Erro 500"
+        title="Algo deu errado do nosso lado"
+        description="Esta página falhou para carregar. Nada que você inseriu foi afetado — as calculadoras rodam no seu navegador e enviam nada para um servidor."
       />
 
       <section class="card" aria-labelledby="server-error-help">
@@ -40,12 +64,12 @@ const LINKS = [
               id="server-error-help"
               class="text-lg font-bold text-ink tracking-tight font-display mb-1.5"
             >
-              Temporary problem
+              Problema temporário
             </h2>
             <p class="text-sm leading-relaxed text-body">
-              The server hit an unexpected error. Reload the page in a moment to
-              try again — if it keeps happening, let us know and we'll look into
-              it.
+              O servidor atingiu um erro inesperado. Recarregue a página em um
+              momento para tentar novamente — se persistir, avise-nos e vamos
+              investigar.
             </p>
           </div>
         </div>
@@ -56,9 +80,9 @@ const LINKS = [
             class="btn-primary"
             onclick="window.location.reload()"
           >
-            Reload this page
+            Recarregar esta página
           </button>
-          <a href="/" class="btn-secondary">Go to the homepage</a>
+          <a href="/" class="btn-secondary">Ir para a página inicial</a>
         </div>
       </section>
 
@@ -67,7 +91,7 @@ const LINKS = [
           id="server-error-links"
           class="mono-eyebrow text-mute block mb-3 uppercase"
         >
-          Try one of these instead
+          Tente uma destas alternativas
         </h2>
         <ul class="flex flex-wrap gap-2">
           {
@@ -86,14 +110,14 @@ const LINKS = [
       </section>
 
       <p class="mt-6 text-xs text-mute">
-        Still stuck?{" "}
+        Ainda com problema?{" "}
         <a
           href="/contact"
           class="text-link hover:text-link-deep underline underline-offset-2"
         >
-          Contact us
-        </a>{" "}
-        and describe what you were doing when the error appeared.
+          Entre em contato
+        </a>
+        e descreva o que você estava fazendo quando o erro apareceu.
       </p>
     </main>
 

@@ -8,33 +8,45 @@ const LAST_UPDATED = "29 November 2026";
 const CONTACT_EMAIL = "hello@onlinedayscalculator.com";
 
 const SECTIONS = [
-  { id: "acceptance", title: "1. Acceptance of these terms" },
-  { id: "service", title: "2. The service" },
-  { id: "no-advice", title: "3. Not professional advice" },
-  { id: "accuracy", title: "4. Accuracy and holiday data" },
-  { id: "acceptable-use", title: "5. Acceptable use" },
-  { id: "intellectual-property", title: "6. Intellectual property" },
-  { id: "third-party", title: "7. Third-party links and services" },
-  { id: "availability", title: "8. Availability and changes" },
-  { id: "disclaimer", title: "9. Disclaimer of warranties" },
-  { id: "liability", title: "10. Limitation of liability" },
-  { id: "governing-law", title: "11. Governing law" },
-  { id: "changes", title: "12. Changes to these terms" },
-  { id: "contact", title: "13. Contact" },
+  { id: "acceptance", title: "1. Aceite destes termos" },
+  { id: "service", title: "2. O serviço" },
+  { id: "no-advice", title: "3. Não é aconselhamento profissional" },
+  { id: "accuracy", title: "4. Precisão e dados de feriados" },
+  { id: "acceptable-use", title: "5. Uso aceitável" },
+  { id: "intellectual-property", title: "6. Propriedade intelectual" },
+  { id: "third-party", title: "7. Links e serviços de terceiros" },
+  { id: "availability", title: "8. Disponibilidade e alterações" },
+  { id: "disclaimer", title: "9. Isenção de garantias" },
+  { id: "liability", title: "10. Limitação de responsabilidade" },
+  { id: "governing-law", title: "11. Lei aplicável" },
+  { id: "changes", title: "12. Alterações aos termos" },
+  { id: "contact", title: "13. Contato" },
 ];
 ---
 
 <Layout
-  title="Terms & Conditions"
-  description="The terms that govern use of Days Calculator, including acceptable use, accuracy of holiday data, and the limits of our liability."
+  title="Termos & Condições"
+  description="Os termos que regem o uso da Calculadora de Dias, incluindo uso aceitável, precisão de dados de feriados e os limites de nossa responsabilidade."
   keywords={[
-    "days calculator terms and conditions",
-    "terms of use",
-    "date calculator disclaimer",
+    "calculadora de dias termos e condições",
+    "termos de uso",
+    "descclaimer de calculadora de data",
+    "calculadora de dias uteis",
+    "calculadora de dias corridos",
+    "quantos dias tem um ano",
+    "calculadora de dias entre datas",
+    "calculadora de dias trabalhados",
+    "contagem dias",
+    "quantos dias",
+    "quantos dias faltam para o natal",
+    "falta quantos dias para o natal",
+    "contador de datas",
+    "somar dias",
+    "somar dias em datas",
   ]}
   breadcrumbs={[
-    { name: "Home", url: "/" },
-    { name: "Terms & Conditions", url: "/terms" },
+    { name: "Início", url: "/" },
+    { name: "Termos & Condições", url: "/terms" },
   ]}
 >
   <div class="min-h-screen bg-canvas text-ink flex flex-col justify-between transition-colors duration-200 overflow-x-hidden">
@@ -42,10 +54,10 @@ const SECTIONS = [
 
     <main class="max-w-5xl mx-auto px-4 py-8 flex-1 w-full">
       <PageHero
-        eyebrow="Terms"
-        title="Terms & Conditions"
-        description="These terms govern your use of Days Calculator. By using the site, you agree to them."
-        note={`Last updated: ${LAST_UPDATED}`}
+        eyebrow="Termos"
+        title="Termos &amp; Condições"
+        description="Estes termos regem o uso da Calculadora de Dias. Ao usar o site, você concorda com eles."
+        note={`Última atualização: ${LAST_UPDATED}`}
       />
 
       <div class="card">
@@ -73,19 +85,19 @@ const SECTIONS = [
           id="acceptance-title"
           class="text-lg font-bold text-ink tracking-tight font-display mb-3"
         >
-          1. Acceptance of these terms
+          1. Aceite destes termos
         </h2>
         <div class="space-y-4 text-sm leading-relaxed text-body max-w-3xl">
           <p>
-            These Terms & Conditions apply to your access to and use of Days
-            Calculator (the “site”). By browsing the site or using any of its
-            calculators, you confirm that you accept these terms and agree to
-            follow them. If you do not agree, please do not use the site.
+            Estes Termos & Condições se aplicam ao seu acesso e uso da Calculadora
+            de Dias (o "site"). Ao navegar no site ou usar qualquer uma de suas
+            calculadoras, você confirma que aceita estes termos e concorda em
+            segui-los. Se não concordar, por favor não use o site.
           </p>
           <p>
-            If you use the site on behalf of a business or other organisation,
-            you confirm that you have authority to bind that organisation to
-            these terms.
+            Se você usa o site em nome de uma empresa ou outra organização,
+            você confirma que tem autoridade para vincular essa organização a
+            estes termos.
           </p>
         </div>
       </section>
@@ -95,20 +107,20 @@ const SECTIONS = [
           id="service-title"
           class="text-lg font-bold text-ink tracking-tight font-display mb-3"
         >
-          2. The service
+          2. O serviço
         </h2>
         <div class="space-y-4 text-sm leading-relaxed text-body max-w-3xl">
           <p>
-            The site provides free date and time tools: a date difference
-            calculator, an add or subtract date calculator, business and working
-            day counts, and a national holiday countdown. The calculations are
-            performed in your browser and are provided for general
-            informational purposes.
+            O site fornece ferramentas gratuitas de data e hora: uma calculadora de
+            diferença de datas, uma calculadora de adicionar ou subtrair datas, contagens
+            de dias úteis e trabalhados, e uma contagem regressiva de feriados nacionais.
+            Os cálculos são realizados no seu navegador e são fornecidos para fins
+            informativos gerais.
           </p>
           <p>
-            The service is free and does not require an account. We may add,
-            change or remove features at any time, and we do not guarantee that
-            any particular feature will remain available.
+            O serviço é gratuito e não requer conta. Podemos adicionar,
+            alterar ou remover recursos a qualquer momento, e não garantimos que
+            qualquer recurso específico permanecerá disponível.
           </p>
         </div>
       </section>
@@ -118,20 +130,20 @@ const SECTIONS = [
           id="no-advice-title"
           class="text-lg font-bold text-ink tracking-tight font-display mb-3"
         >
-          3. Not professional advice
+          3. Não é aconselhamento profissional
         </h2>
         <div class="space-y-4 text-sm leading-relaxed text-body max-w-3xl">
           <p>
-            The calculators are general-purpose tools. Their output is not legal,
-            financial, tax, payroll, medical, immigration or travel advice, and
-            it should not be treated as a substitute for advice from a qualified
-            professional or from the relevant authority.
+            As calculadoras são ferramentas de propósito geral. Seu resultado não é
+            aconselhamento legal, financeiro, fiscal, trabalhista, médico, de imigração
+            ou de viagem, e não deve ser tratado como substituto para aconselhamento
+            de um profissional qualificado ou da autoridade relevante.
           </p>
           <p>
-            Before relying on a calculated date for a contract deadline,
-            statutory notice period, leave entitlement, visa application or
-            similar obligation, check the date against the applicable rules and
-            the official calendar.
+            Antes de confiar em uma data calculada para um prazo contratual,
+            período de aviso estatutário, direito a licença, aplicação de visto ou
+            obrigação similar, verifique a data contra as regras aplicáveis e
+            o calendário oficial.
           </p>
         </div>
       </section>
@@ -141,28 +153,28 @@ const SECTIONS = [
           id="accuracy-title"
           class="text-lg font-bold text-ink tracking-tight font-display mb-3"
         >
-          4. Accuracy and holiday data
+          4. Precisão e dados de feriados
         </h2>
         <div class="space-y-4 text-sm leading-relaxed text-body max-w-3xl">
           <p>
-            We take care to keep the calculators and the holiday calendars
-            correct, but public holidays are set by governments and can change at
-            short notice. Substitute days, regional holidays, one-off national
-            days and religious observances may not be included. Working day
-            results therefore depend on the country you select and on the
-            accuracy of the underlying calendar.
+            Temos o cuidado de manter as calculadoras e os calendários de feriados
+            corretos, mas feriados públicos são definidos por governos e podem mudar
+            com aviso curto. Dias substitutos, feriados regionais, dias nacionais
+            pontuais e observâncias religiosas podem não estar incluídos. Resultados
+            de dias úteis dependem, portanto, do país que você selecionar e da
+            precisão do calendário subjacente.
           </p>
           <p>
-            The site and its content are provided “as is”. While we aim for
-            accuracy, we do not warrant that every date, count or holiday is
-            complete or error free. If you notice a mistake, please{" "}
+            O site e seu conteúdo são fornecidos "como estão". Embora visemos
+            precisão, não garantimos que toda data, contagem ou feriado esteja
+            completo ou livre de erros. Se notar um erro, por favor{" "}
             <a
               href="/contact"
               class="text-link hover:text-link-deep underline underline-offset-2"
             >
-              report it
+              nos reporte
             </a>
-            ; we appreciate corrections and will review them.
+            ; apreciamos correções e as revisaremos.
           </p>
         </div>
       </section>
@@ -172,32 +184,32 @@ const SECTIONS = [
           id="acceptable-use-title"
           class="text-lg font-bold text-ink tracking-tight font-display mb-3"
         >
-          5. Acceptable use
+          5. Uso aceitável
         </h2>
         <div class="space-y-4 text-sm leading-relaxed text-body max-w-3xl">
-          <p>You agree not to:</p>
+          <p>Você concorda em não:</p>
           <ul class="space-y-2 pl-5 list-disc">
-            <li>use the site for any unlawful purpose or in breach of any regulation;</li>
+            <li>usar o site para qualquer propósito ilegal ou em violação de qualquer regulamento;</li>
             <li>
-              attempt to gain unauthorised access to the site, its servers or any
-              related systems;
+              tentar obter acesso não autorizado ao site, seus servidores ou qualquer
+              sistema relacionado;
             </li>
             <li>
-              interfere with the operation of the site, including by introducing
-              malware or making unreasonably heavy automated requests;
+              interferir com a operação do site, incluindo introduzindo
+              malware ou fazendo requisições automatizadas irrazoavelmente pesadas;
             </li>
             <li>
-              scrape, copy or republish the site's content in bulk without our
-              permission; or
+              raspar, copiar ou republicar o conteúdo do site em massa sem nossa
+              permissão; ou
             </li>
             <li>
-              misrepresent the site's output as professional advice or as an
-              official government source.
+              representar erroneamente o resultado do site como aconselhamento
+              profissional ou como fonte oficial do governo.
             </li>
           </ul>
           <p>
-            We may restrict or block access where we reasonably believe these
-            rules have been broken.
+            Podemos restringir ou bloquear acesso onde razoavelmente acreditarmos
+            que estas regras foram violadas.
           </p>
         </div>
       </section>
@@ -207,20 +219,20 @@ const SECTIONS = [
           id="ip-title"
           class="text-lg font-bold text-ink tracking-tight font-display mb-3"
         >
-          6. Intellectual property
+          6. Propriedade intelectual
         </h2>
         <div class="space-y-4 text-sm leading-relaxed text-body max-w-3xl">
           <p>
-            The site's design, text, code and original content are owned by or
-            licensed to Days Calculator and are protected by applicable
-            intellectual property laws. You may view the pages and use the
-            calculators for personal or internal business purposes.
+            O design, texto, código e conteúdo original do site pertencem a ou
+            são licenciados à Calculadora de Dias e são protegidos pelas leis
+            de propriedade intelectual aplicáveis. Você pode visualizar as páginas
+            e usar as calculadoras para fins pessoais ou internos de negócios.
           </p>
           <p>
-            You may not reproduce, distribute, modify or create derivative works
-            from substantial parts of the site without prior written permission,
-            except where the law allows it. Short quotations with a link back to
-            the source are welcome.
+            Você não pode reproduzir, distribuir, modificar ou criar obras derivadas
+            de partes substanciais do site sem permissão prévia por escrito,
+            exceto onde a lei permitir. Citações curtas com link de volta à
+            fonte são bem-vindas.
           </p>
         </div>
       </section>
@@ -230,14 +242,14 @@ const SECTIONS = [
           id="third-party-title"
           class="text-lg font-bold text-ink tracking-tight font-display mb-3"
         >
-          7. Third-party links and services
+          7. Links e serviços de terceiros
         </h2>
         <p class="text-sm leading-relaxed text-body max-w-3xl">
-          The site may link to external websites and loads web fonts from a
-          third-party provider. Those services are governed by their own terms
-          and privacy policies. We are not responsible for the content,
-          availability or practices of external sites, and a link does not imply
-          endorsement.
+          O site pode linkar para sites externos e carrega fontes web de um
+          provedor terceirizado. Esses serviços são regidos por seus próprios
+          termos e políticas de privacidade. Não somos responsáveis pelo conteúdo,
+          disponibilidade ou práticas de sites externos, e um link não implica
+          endosso.
         </p>
       </section>
 
@@ -246,14 +258,14 @@ const SECTIONS = [
           id="availability-title"
           class="text-lg font-bold text-ink tracking-tight font-display mb-3"
         >
-          8. Availability and changes
+          8. Disponibilidade e alterações
         </h2>
         <p class="text-sm leading-relaxed text-body max-w-3xl">
-          We aim to keep the site available, but access is provided on an “as
-          available” basis. The site may be unavailable during maintenance,
-          updates or events outside our control. We may suspend, withdraw or
-          change all or part of the site without notice, and we are not liable
-          for any loss caused by unavailability.
+          Visamos manter o site disponível, mas o acesso é fornecido em uma base
+          "como está disponível". O site pode estar indisponível durante
+          manutenção, atualizações ou eventos fora de nosso controle. Podemos
+          suspender, retirar ou alterar todo ou parte do site sem aviso, e não
+          somos responsáveis por qualquer perda causada por indisponibilidade.
         </p>
       </section>
 
@@ -262,16 +274,16 @@ const SECTIONS = [
           id="disclaimer-title"
           class="text-lg font-bold text-ink tracking-tight font-display mb-3"
         >
-          9. Disclaimer of warranties
+          9. Isenção de garantias
         </h2>
         <p class="text-sm leading-relaxed text-body max-w-3xl">
-          To the fullest extent permitted by law, the site is provided without
-          warranties of any kind, whether express or implied, including implied
-          warranties of merchantability, fitness for a particular purpose and
-          non-infringement. We do not warrant that the site will be
-          uninterrupted, secure or free from errors, or that the results obtained
-          from it will be accurate for your particular purpose. Nothing in these
-          terms excludes warranties that cannot lawfully be excluded.
+          Em grau máximo permitido por lei, o site é fornecido sem garantias
+          de qualquer tipo, quer expressas ou implícitas, incluindo garantias
+          implícitas de comerciabilidade, adequação a um propósito particular e
+          não violação. Não garantimos que o site esteja livre de interrupções,
+          segurança ou erros, ou que os resultados obtidos dele sejam precisos
+          para seu propósito particular. Nada nestes termos exclui garantias que
+          não podem ser excluídas por lei.
         </p>
       </section>
 
@@ -280,11 +292,11 @@ const SECTIONS = [
           id="liability-title"
           class="text-lg font-bold text-ink tracking-tight font-display mb-3"
         >
-          10. Limitation of liability
+          10. Limitação de responsabilidade
         </h2>
         <div class="space-y-4 text-sm leading-relaxed text-body max-w-3xl">
           <p>
-            To the fullest extent permitted by law, Days Calculator and the
+            To the fullest extent permitted by law, Calculadora de Dias and the
             people who operate it will not be liable for any indirect,
             incidental, special, consequential or punitive loss, or for any loss
             of profits, revenue, data, goodwill or business opportunity, arising
@@ -311,15 +323,15 @@ const SECTIONS = [
           id="law-title"
           class="text-lg font-bold text-ink tracking-tight font-display mb-3"
         >
-          11. Governing law
+          11. Lei aplicável
         </h2>
         <p class="text-sm leading-relaxed text-body max-w-3xl">
-          These terms are governed by the laws applicable at the place where the
-          site is operated, without regard to conflict of law rules. If you
-          access the site from another country, you do so on your own initiative
-          and are responsible for complying with local law. Nothing here removes
-          any mandatory consumer protection rights you have in your country of
-          residence.
+          Estes termos são regidos pelas leis aplicáveis no local onde o
+          site é operado, sem consideração a regras de conflito de leis. Se
+          acessar o site de outro país, o faça por sua iniciativa e é
+          responsável por cumprir a lei local. Nada aqui remove quaisquer
+          direitos obrigatórios de proteção ao consumidor que você tenha em
+          seu país de residência.
         </p>
       </section>
 
@@ -328,13 +340,13 @@ const SECTIONS = [
           id="changes-title"
           class="text-lg font-bold text-ink tracking-tight font-display mb-3"
         >
-          12. Changes to these terms
+          12. Alterações aos termos
         </h2>
         <p class="text-sm leading-relaxed text-body max-w-3xl">
-          We may revise these terms from time to time. The date at the top of
-          this page shows when they were last updated. The version in force is
-          the one published here, and your continued use of the site after a
-          change means you accept the revised terms.
+          Podemos revisar estes termos periodicamente. A data no topo desta
+          página mostra quando foram atualizados. A versão vigente é a
+          publicada aqui, e seu uso contínuo do site após uma alteração
+          significa que você aceita os termos revisados.
         </p>
       </section>
 
@@ -343,27 +355,27 @@ const SECTIONS = [
           id="contact-title"
           class="text-lg font-bold text-ink tracking-tight font-display mb-2"
         >
-          13. Contact
+          13. Contato
         </h2>
         <p class="text-sm leading-relaxed text-body max-w-3xl mb-5">
-          Questions about these terms? Email{" "}
+          Dúvidas sobre estes termos? Envie um e-mail para{" "}
           <a
             href={`mailto:${CONTACT_EMAIL}`}
             class="text-link hover:text-link-deep underline underline-offset-2"
           >
             {CONTACT_EMAIL}
-          </a>{" "}
-          or use the{" "}
+          </a>
+          ou use a{" "}
           <a
             href="/contact"
             class="text-link hover:text-link-deep underline underline-offset-2"
           >
-            contact page
+            página de contato
           </a>.
         </p>
         <div class="flex flex-wrap gap-2">
-          <a href="/contact" class="btn-primary">Contact us</a>
-          <a href="/privacy" class="btn-secondary">Privacy policy</a>
+          <a href="/contact" class="btn-primary">Entre em contato</a>
+          <a href="/privacy" class="btn-secondary">Política de privacidade</a>
         </div>
       </section>
     </main>

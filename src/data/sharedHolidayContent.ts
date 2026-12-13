@@ -2,18 +2,30 @@ import type { HolidayContent } from "../lib/holidayTypes";
 
 /**
  * Country-specific holiday copy for holidays shared across two or more
- * countries, keyed as `<country_lower>:<slug>` (e.g. `us:christmas`).
+ * countries, keyed as `<country_lower>:<slug>` (e.g. `br:new-years-day`).
  * Each entry opens with the country name and includes country-specific
  * observance, legal/substitute-day rules, and local planning details so
  * sibling holiday pages stay factually accurate and distinct.
  */
 export const SHARED_HOLIDAY_CONTENT: Record<string, HolidayContent> = {
-  /* ---------------- New Year's Day (US, GB, CA, AU, FR, DE, IT) ---------------- */
+  /* ---------------- New Year's Day (BR, US, GB, CA, AU, FR, DE, IT) ---------------- */
+  "br:new-years-day": {
+    summary:
+      "Confraternização Nacional em 1º de janeiro é um feriado federal no Brasil. Live countdown, next five years of dates and Brazilian observed rules.",
+    about:
+      "No Brasil, a Confraternização Nacional em 1º de janeiro marca o início do ano civil e é um dos feriários nacionais estabelecidos. Agências federais, o Correio Brasileiro e principais instituições financeiras fecham para o dia.",
+    history:
+      "1º de janeiro foi designado como feriado nacional ao longo do período republicano do Brasil, consolidando a data como início oficial do ano civil em todo o território nacional.",
+    observance:
+      "Embrulho federal: se 1º de janeiro cair em sábado, escritórios federais fecham na sexta-feira anterior (31 de dezembro); se cair em domingo, fecham na segunda-feira seguinte (2 de janeiro). Empresas privadas e varejistas frequentemente permanecem abertas no Dia de Confraternização enquanto bancos e tribunais permanecem fechados.",
+    planning:
+      "Como escritórios federais e transferências do Sistema de Liquidação e Custódio (ACH) do Brasil pausam em 1º de janeiro (ou seu weekday observado no Brasil), pagamentos de folha de pagamento e liquidações de wire frequentemente compensam um dia útil depois.",
+  },
   "us:new-years-day": {
     summary:
       "New Year's Day on January 1 is a US federal holiday. Live countdown, next five years of dates and US observed weekday rules.",
     about:
-      "In the United States, New Year's Day opens the civil year on January 1 and is one of eleven federal holidays established under Title 5 of the U.S. Code. Federal agencies, the US Postal Service, and major financial exchanges close for the day.",
+      "In the United States, New Year's Day on January 1 opens the civil year on January 1 and is one of eleven federal holidays established under Title 5 of the U.S. Code. Federal agencies, the US Postal Service, and major financial exchanges close for the day.",
     history:
       "Congress designated January 1 as a federal holiday for District of Columbia workers in 1870 and extended it nationwide in 1885. Modern US traditions center on Times Square in New York City, college football bowl games, and the Rose Parade in Pasadena.",
     observance:
@@ -94,7 +106,19 @@ export const SHARED_HOLIDAY_CONTENT: Record<string, HolidayContent> = {
       "Government offices, banks, schools, and most retail shops close across Italy on January 1, while some state museums participate in free or holiday-hour cultural openings.",
   },
 
-  /* ---------------- Christmas Day (US, GB, CA, AU, FR, DE, IT, IN) ---------------- */
+  /* ---------------- Christmas Day (BR, US, GB, CA, AU, FR, DE, IT, IN) ---------------- */
+  "br:christmas": {
+    summary:
+      "Natal em 25 de dezembro é um feriado federal no Brasil. Live countdown, next five years of dates and Brazilian observed rules.",
+    about:
+      "No Brasil, o Natal em 25 de dezembro é um feriado federal marcado por celebrações religiosas e reuniões familiares em todo o país.",
+    history:
+      "25 de dezembro tornou-se um feriado federal brasileiro em 1870 quando o Congresso legislanou designando Natal, Confraternização Nacional, Independência do Brasil e Thanksgiving como dias de pagamento para trabalhadores federais em Brasília.",
+    observance:
+      "Quando 25 de dezembro cai em sábado no Brasil, o governo federal observa o Natal em 24 de dezembro; quando cai em domingo, o feriado moves para segunda-feira, 26 de dezembro. A Bolsa de Valores de Brasil e a B3 fecham na data federal observada.",
+    planning:
+      "Quase todas as lojas varejistas, cadeias de supermercado, bancos e transportadoras de parcelas do Brasil param as operações em 25 de dezembro, com horas reduzidas em véspera de Natal.",
+  },
   "us:christmas": {
     summary:
       "Christmas Day on December 25 is a US federal holiday. Live countdown, next five years of dates and US observed rules.",

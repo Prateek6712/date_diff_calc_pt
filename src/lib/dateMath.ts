@@ -260,11 +260,11 @@ export function relativeDayLabel(
   fromISO: ISODate = todayISO(),
 ): string {
   const diff = diffCalendarDays(fromISO, targetISO);
-  if (diff === 0) return "Today";
-  if (diff === 1) return "Tomorrow";
-  if (diff === -1) return "Yesterday";
-  if (diff > 1) return `In ${diff} days`;
-  return `${Math.abs(diff)} days ago`;
+  if (diff === 0) return "Hoje";
+  if (diff === 1) return "Amanhã";
+  if (diff === -1) return "Ontem";
+  if (diff > 1) return `Em ${diff} dias`;
+  return `${Math.abs(diff)} dias atrás`;
 }
 
 export interface DurationBreakdown {

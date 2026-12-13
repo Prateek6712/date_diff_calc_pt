@@ -28,7 +28,7 @@ const {
   amount = 30,
   operation = "add",
   presetLabel,
-  country = COUNTRIES.US,
+  country = COUNTRIES.BR,
 } = Astro.props;
 
 const sign = operation === "add" ? 1 : -1;
@@ -52,14 +52,14 @@ const summary = presetLabel ?? `${operation === "add" ? "+" : "−"}${amount} ${
         for="start-date"
         class="text-xs font-medium text-body uppercase tracking-wider font-mono block mb-2"
       >
-        Starting Date
+        Data Inicial
       </label>
       <input type="date" id="start-date" class="text-input font-sans" value={initialDate} />
     </div>
 
     <div>
       <span class="text-xs font-medium text-body uppercase tracking-wider font-mono block mb-2">
-        Operation
+        Operação
       </span>
       <div class="flex items-center gap-1 bg-hairline-soft p-1 rounded-md border border-hairline w-fit">
         <button
@@ -68,7 +68,7 @@ const summary = presetLabel ?? `${operation === "add" ? "+" : "−"}${amount} ${
           data-op="add"
           aria-pressed={operation === "add" ? "true" : "false"}
         >
-          Add (+)
+          Adicionar (+)
         </button>
         <button
           type="button"
@@ -76,7 +76,7 @@ const summary = presetLabel ?? `${operation === "add" ? "+" : "−"}${amount} ${
           data-op="subtract"
           aria-pressed={operation === "subtract" ? "true" : "false"}
         >
-          Subtract (−)
+          Subtrair (−)
         </button>
       </div>
     </div>
@@ -84,36 +84,36 @@ const summary = presetLabel ?? `${operation === "add" ? "+" : "−"}${amount} ${
 
   <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-5">
     <div>
-      <label for="as-years" class="text-xs text-mute block mb-1">Years</label>
+      <label for="as-years" class="text-xs text-mute block mb-1">Anos</label>
       <input type="number" id="as-years" class="text-input text-center" min="0" value="0" inputmode="numeric" />
     </div>
     <div>
-      <label for="as-months" class="text-xs text-mute block mb-1">Months</label>
+      <label for="as-months" class="text-xs text-mute block mb-1">Meses</label>
       <input type="number" id="as-months" class="text-input text-center" min="0" value="0" inputmode="numeric" />
     </div>
     <div>
-      <label for="as-weeks" class="text-xs text-mute block mb-1">Weeks</label>
+      <label for="as-weeks" class="text-xs text-mute block mb-1">Semanas</label>
       <input type="number" id="as-weeks" class="text-input text-center" min="0" value="0" inputmode="numeric" />
     </div>
     <div>
-      <label for="as-days" class="text-input-label text-xs text-mute block mb-1">Days</label>
+      <label for="as-days" class="text-input-label text-xs text-mute block mb-1">Dias</label>
       <input type="number" id="as-days" class="text-input text-center" min="0" value={amount} inputmode="numeric" />
     </div>
   </div>
 
   <div class="flex flex-wrap items-center gap-2 mb-5">
-    <span class="text-xs text-mute font-mono uppercase mr-1">Quick offsets:</span>
-    <a href="/add-subtract/7-days-from-today/" class="btn-ghost-sm">+7 days</a>
-    <a href="/add-subtract/14-days-from-today/" class="btn-ghost-sm">+14 days</a>
-    <a href="/add-subtract/30-days-from-today/" class="btn-ghost-sm">+30 days</a>
-    <a href="/add-subtract/60-days-from-today/" class="btn-ghost-sm">+60 days</a>
-    <a href="/add-subtract/90-days-from-today/" class="btn-ghost-sm">+90 days</a>
-    <a href="/add-subtract/30-days-ago/" class="btn-ghost-sm">30 days ago</a>
+    <span class="text-xs text-mute font-mono uppercase mr-1">Atalhos rápidos:</span>
+    <a href="/add-subtract/7-days-from-today/" class="btn-ghost-sm">+7 dias</a>
+    <a href="/add-subtract/14-days-from-today/" class="btn-ghost-sm">+14 dias</a>
+    <a href="/add-subtract/30-days-from-today/" class="btn-ghost-sm">+30 dias</a>
+    <a href="/add-subtract/60-days-from-today/" class="btn-ghost-sm">+60 dias</a>
+    <a href="/add-subtract/90-days-from-today/" class="btn-ghost-sm">+90 dias</a>
+    <a href="/add-subtract/30-days-ago/" class="btn-ghost-sm">30 dias atrás</a>
     <button type="button" class="quick-offset-btn btn-ghost-sm" data-target="end-of-month">
-      End of Month
+      Fim do Mês
     </button>
     <button type="button" class="quick-offset-btn btn-ghost-sm" data-target="end-of-year">
-      End of Year
+      Fim do Ano
     </button>
   </div>
 
@@ -124,7 +124,7 @@ const summary = presetLabel ?? `${operation === "add" ? "+" : "−"}${amount} ${
         id="business-mode"
         class="rounded border-hairline text-link focus:ring-link w-4 h-4 cursor-pointer"
       />
-      <span>Business days only</span>
+      <span>Apenas dias úteis</span>
     </label>
     <label class="flex items-center gap-2 cursor-pointer text-sm text-body select-none">
       <input
@@ -133,14 +133,14 @@ const summary = presetLabel ?? `${operation === "add" ? "+" : "−"}${amount} ${
         class="rounded border-hairline text-link focus:ring-link w-4 h-4 cursor-pointer"
         checked
       />
-      <span id="exclude-holidays-label">Exclude {country.adjective} holidays</span>
+      <span id="exclude-holidays-label">Excluir feriados nacionais</span>
     </label>
   </div>
 
   <div class="flex items-center justify-between gap-3">
-    <button id="reset-btn" type="button" class="btn-secondary">Reset</button>
+    <button id="reset-btn" type="button" class="btn-secondary">Limpar</button>
     <button id="calculate-btn" type="button" class="btn-primary">
-      Calculate Date
+      Calcular Data
     </button>
   </div>
 </div>
@@ -148,7 +148,7 @@ const summary = presetLabel ?? `${operation === "add" ? "+" : "−"}${amount} ${
 <section id="result" class="card" aria-live="polite">
   <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-5 mb-5 border-b border-hairline">
     <div>
-      <span class="mono-eyebrow text-mute block mb-1">Result date</span>
+      <span class="mono-eyebrow text-mute block mb-1">Data resultante</span>
       <p id="res-date" class="text-3xl sm:text-4xl font-extrabold text-ink tracking-tight font-display">
         {formatDateLong(result)}
       </p>
@@ -159,37 +159,37 @@ const summary = presetLabel ?? `${operation === "add" ? "+" : "−"}${amount} ${
         <span id="res-input-summary">{summary}</span>
       </div>
       <button id="copy-btn" type="button" class="btn-ghost-sm text-xs">
-        <span id="copy-text">Copy result</span>
+        <span id="copy-text">Copiar resultado</span>
       </button>
     </div>
   </div>
 
   <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-5">
     <div class="p-3.5 bg-canvas rounded-lg border border-hairline/70">
-      <span class="text-[11px] font-mono text-mute uppercase block mb-1">Relative</span>
+      <span class="text-[11px] font-mono text-mute uppercase block mb-1">Relativo</span>
       <div id="res-relative" class="text-lg font-bold text-ink font-display">{relativeDayLabel(result)}</div>
-      <span class="text-[11px] text-mute">From today</span>
+      <span class="text-[11px] text-mute">A partir de hoje</span>
     </div>
     <div class="p-3.5 bg-canvas rounded-lg border border-hairline/70">
-      <span class="text-[11px] font-mono text-mute uppercase block mb-1">Day of Year</span>
+      <span class="text-[11px] font-mono text-mute uppercase block mb-1">Dia do Ano</span>
       <div id="res-doy" class="text-lg font-bold text-ink font-display">{doy} / {yearLength}</div>
-      <span id="res-doy-sub" class="text-[11px] text-mute">of {yearLength} days</span>
+      <span id="res-doy-sub" class="text-[11px] text-mute">de {yearLength} dias</span>
     </div>
     <div class="p-3.5 bg-canvas rounded-lg border border-hairline/70">
-      <span class="text-[11px] font-mono text-mute uppercase block mb-1">ISO Week</span>
+      <span class="text-[11px] font-mono text-mute uppercase block mb-1">Semana ISO</span>
       <div id="res-week" class="text-lg font-bold text-ink font-display">W{String(isoWeekNumber(result)).padStart(2, "0")}</div>
-      <span class="text-[11px] text-mute">Week number</span>
+      <span class="text-[11px] text-mute">Número da semana</span>
     </div>
     <div class="p-3.5 bg-canvas rounded-lg border border-hairline/70">
-      <span class="text-[11px] font-mono text-mute uppercase block mb-1">Days Left in Year</span>
+      <span class="text-[11px] font-mono text-mute uppercase block mb-1">Dias Restantes no Ano</span>
       <div id="res-remaining" class="text-lg font-bold text-ink font-display">{remaining}</div>
-      <span class="text-[11px] text-mute">After this date</span>
+      <span class="text-[11px] text-mute">Após esta data</span>
     </div>
   </div>
 
   <div id="skipped-holidays-wrap" class="hidden pt-4 border-t border-hairline">
     <span class="text-xs font-mono text-mute uppercase tracking-wider block mb-2">
-      Public holidays skipped
+      Feriados públicos ignorados
     </span>
     <div id="skipped-holidays" class="flex flex-wrap gap-1.5"></div>
   </div>
@@ -341,7 +341,7 @@ const summary = presetLabel ?? `${operation === "add" ? "+" : "−"}${amount} ${
       const doyEl = document.getElementById("res-doy");
       if (doyEl) doyEl.textContent = `${doy} / ${yearLength}`;
       const doySub = document.getElementById("res-doy-sub");
-      if (doySub) doySub.textContent = `of ${yearLength} days`;
+      if (doySub) doySub.textContent = `de ${yearLength} dias`;
       const weekEl = document.getElementById("res-week");
       if (weekEl) weekEl.textContent = `W${String(isoWeekNumber(cursor)).padStart(2, "0")}`;
       const remainingEl = document.getElementById("res-remaining");
@@ -381,7 +381,7 @@ const summary = presetLabel ?? `${operation === "add" ? "+" : "−"}${amount} ${
       if (businessNote) {
         if (businessMode?.checked) {
           businessNote.classList.remove("hidden");
-          businessNote.textContent = `Business-day mode: ${weeks} week${weeks === 1 ? "" : "s"} counted as ${weeks * 5} business days, plus ${days} business day${days === 1 ? "" : "s"}. Weekends${excludeHolidays?.checked ? ` and ${country.name} public holidays` : ""} were skipped.`;
+          businessNote.textContent = `Modo dias úteis: ${weeks} semana${weeks === 1 ? "" : "s"} contada como ${weeks * 5} dias úteis, mais ${days} dia${days === 1 ? "" : "s"} útil. Fim de semana${excludeHolidays?.checked ? ` e feriados nacionais` : ""} foram ignorados.`;
         } else {
           businessNote.classList.add("hidden");
           businessNote.textContent = "";
@@ -477,15 +477,15 @@ const summary = presetLabel ?? `${operation === "add" ? "+" : "−"}${amount} ${
     copyBtn?.addEventListener("click", () => {
       const date = document.getElementById("res-date")?.textContent ?? "";
       navigator.clipboard
-        .writeText(`Result date: ${date} (${operation} from ${startInput?.value}) — onlinedayscalculator.com`)
+        .writeText(`Data resultante: ${date} (${operation} a partir de ${startInput?.value}) — calculadoradedias.com`)
         .then(() => {
-          if (copyText) copyText.textContent = "Copied!";
+          if (copyText) copyText.textContent = "Copiado!";
           setTimeout(() => {
-            if (copyText) copyText.textContent = "Copy result";
+            if (copyText) copyText.textContent = "Copiar resultado";
           }, 1800);
         })
         .catch(() => {
-          if (copyText) copyText.textContent = "Copy failed";
+          if (copyText) copyText.textContent = "Falha ao copiar";
         });
     });
 

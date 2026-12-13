@@ -1,11 +1,34 @@
 import type { CountryCode, CountryInfo } from "../lib/holidayTypes";
 
 export const COUNTRIES: Record<CountryCode, CountryInfo> = {
+  BR: {
+    code: "BR",
+    slug: "br",
+    businessSlug: "br",
+    name: "Brasil",
+    shortName: "BR",
+    flag: "🇧🇷",
+    flagUrl: "/flags/br.svg",
+    adjective: "Brasileira",
+    observedRule: "none",
+    businessSeoTitle: "Calculadora de Dias Úteis e Feriados no Brasil",
+    businessSeoDescription: (year: number) =>
+      `Contar dias úteis no Brasil entre duas datas, excluindo finais de semana e feriados brasileiros usando datas observadas. Veja dias de trabalho restantes em ${year}.`,
+    businessGuide: {
+      heading: "Como os feriados brasileiros afetam a contagem",
+      intro:
+        "O calendário de feriados nacionais do Brasil inclui feriários nacionais e regionais ao longo do ano, como o Carnaval, Tiradentes, Dia do Trabalho e Natal.",
+      rules:
+        "Segundo regras federais, se um feriado cair em sábado, é observado na sexta-feira anterior. Se cair em domingo, é observado na segunda-feira seguinte. Os feriados estaduais e municipais variam por região e podem não ser incluídos automaticamente.",
+      scheduleNote:
+        "Agências federais, o Correio Brasileiro e os mercados financeiros fecham nos feriados nacionais. Empresas privadas e bancos também podem seguir o calendário do Banco Central, mas feriados estaduais e locais não são padronizados nacionalmente.",
+    },
+  },
   US: {
     code: "US",
     slug: "us",
     businessSlug: "us",
-    name: "United States",
+    name: "Estados Unidos",
     shortName: "US",
     flag: "🇺🇸",
     flagUrl: "/flags/us.svg",
@@ -28,7 +51,7 @@ export const COUNTRIES: Record<CountryCode, CountryInfo> = {
     code: "GB",
     slug: "gb",
     businessSlug: "uk",
-    name: "United Kingdom",
+    name: "Reino Unido",
     shortName: "UK",
     flag: "🇬🇧",
     flagUrl: "/flags/gb.svg",
@@ -51,7 +74,7 @@ export const COUNTRIES: Record<CountryCode, CountryInfo> = {
     code: "CA",
     slug: "ca",
     businessSlug: "canada",
-    name: "Canada",
+    name: "Canadá",
     shortName: "Canada",
     flag: "🇨🇦",
     flagUrl: "/flags/ca.svg",
@@ -74,7 +97,7 @@ export const COUNTRIES: Record<CountryCode, CountryInfo> = {
     code: "AU",
     slug: "au",
     businessSlug: "australia",
-    name: "Australia",
+    name: "Austrália",
     shortName: "Australia",
     flag: "🇦🇺",
     flagUrl: "/flags/au.svg",
@@ -97,7 +120,7 @@ export const COUNTRIES: Record<CountryCode, CountryInfo> = {
     code: "FR",
     slug: "fr",
     businessSlug: "france",
-    name: "France",
+    name: "França",
     shortName: "France",
     flag: "🇫🇷",
     flagUrl: "/flags/fr.svg",
@@ -120,7 +143,7 @@ export const COUNTRIES: Record<CountryCode, CountryInfo> = {
     code: "DE",
     slug: "de",
     businessSlug: "germany",
-    name: "Germany",
+    name: "Alemanha",
     shortName: "Germany",
     flag: "🇩🇪",
     flagUrl: "/flags/de.svg",
@@ -143,7 +166,7 @@ export const COUNTRIES: Record<CountryCode, CountryInfo> = {
     code: "IT",
     slug: "it",
     businessSlug: "italy",
-    name: "Italy",
+    name: "Itália",
     shortName: "Italy",
     flag: "🇮🇹",
     flagUrl: "/flags/it.svg",
@@ -155,7 +178,7 @@ export const COUNTRIES: Record<CountryCode, CountryInfo> = {
     businessGuide: {
       heading: "How Italian national holidays affect the count",
       intro:
-        "Italy observes twelve national public holidays across civil milestones—Liberation Day, Labour Day, and Festa della Repubblica—and Catholic feast days such as Epiphany, Ferragosto, All Saints' Day, Immaculate Conception, Christmas, and St. Stephen's Day.",
+        "Italy observes twelve national public holidays across civil milestones—Liberation Day, Labour Day, and Festa della República—and Catholic feast days such as Epiphany, Ferragosto, All Saints' Day, Immaculate Conception, Christmas, and St. Stephen's Day.",
       rules:
         "Italian statutory holidays are not shifted to a nearby weekday when they fall on a weekend, so only holidays landing between Monday and Friday reduce the working-day count.",
       scheduleNote:
@@ -166,7 +189,7 @@ export const COUNTRIES: Record<CountryCode, CountryInfo> = {
     code: "IN",
     slug: "in",
     businessSlug: "india",
-    name: "India",
+    name: "Índia",
     shortName: "India",
     flag: "🇮🇳",
     flagUrl: "/flags/in.svg",
@@ -185,6 +208,29 @@ export const COUNTRIES: Record<CountryCode, CountryInfo> = {
         "While central government offices follow the main gazetted list, Indian banks follow state-specific Negotiable Instruments Act calendars and private businesses often combine Saturday half-days or alternate Saturdays with state festival holidays.",
     },
   },
+  PT: {
+    code: "PT",
+    slug: "pt",
+    businessSlug: "pt",
+    name: "Portugal",
+    shortName: "PT",
+    flag: "🇵🇹",
+    flagUrl: "/flags/pt.svg",
+    adjective: "Portuguesa",
+    observedRule: "none",
+    businessSeoTitle: "Calculadora de Dias úteis em Portugal",
+    businessSeoDescription: (year: number) =>
+      `Contar dias úteis em Portugal entre duas datas, excluindo fins de semana e feriados portugueses usando datas observadas. Veja dias de trabalho restantes em ${year}.`,
+    businessGuide: {
+      heading: "Como os feriados portugueses afetam a contagem",
+      intro:
+        "O calendário de feriados nacionais de Portugal inclui feriados nacionais ao longo do ano, como o Dia de Ano Novo, o Dia do Trabalho, o Dia de Portugal e o Natal.",
+      rules:
+        "Segundo regras gerais, se um feriado cair em sábado, é observado na sexta-feira anterior. Se cair em domingo, é observado na segunda-feira seguinte. Os feriados regionais e municipais variam por distrito e podem não ser incluídos automaticamente.",
+      scheduleNote:
+        "Agências federais, os Correios e os mercados financeiros fecham nos feriados nacionais. Empresas privadas e bancos também podem seguir o calendário do Banco de Portugal, mas feriados regionais e locais não são padronizados nacionalmente.",
+    },
+  },
 };
 
 export const COUNTRY_LIST = Object.values(COUNTRIES);
@@ -198,8 +244,8 @@ export const COUNTRY_BY_BUSINESS_SLUG: Record<string, CountryInfo> = Object.from
 );
 
 /**
- * Resolve a country from any URL-friendly value. Accepts the ISO code (`GB`),
- * the holiday slug (`gb`) and the business-days slug (`uk`), so old links and
+ * Resolve a country from any URL-friendly value. Accepts the ISO code (`BR`),
+ * the holiday slug (`br`) and the business-days slug (`br`), so old links and
  * parameterized deep links keep working.
  */
 export function resolveCountryParam(

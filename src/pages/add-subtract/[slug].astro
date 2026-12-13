@@ -41,34 +41,35 @@ const weeks = Math.floor(preset.amount / 7);
 const remainder = preset.amount % 7;
 
 const isAdd = preset.operation === "add";
-const directionWord = isAdd ? "from today" : "ago";
+const directionWord = isAdd ? "de hoje" : "atrás";
 const heading = isAdd
-  ? `${preset.amount} Days From Today`
-  : `${preset.amount} Days Ago`;
+  ? `${preset.amount} Dias de Hoje`
+  : `${preset.amount} Dias Atrás`;
 const relativePhrase = isAdd
-  ? `${preset.amount} days after today`
-  : `${preset.amount} days before today`;
+  ? `${preset.amount} dias após hoje`
+  : `${preset.amount} dias antes de hoje`;
+const signWord = isAdd ? "adicionar" : "subtrair";
 
 const FAQS = [
   {
-    question: `What is the date ${preset.amount} days ${directionWord}?`,
-    answer: `At the time this page was generated, ${preset.amount} days ${directionWord} is ${longDate}. Open the calculator above to recalculate from the current date in your own timezone.`,
+    question: `Qual a data ${preset.amount} dias ${directionWord}?`,
+    answer: `Nesta página, ${preset.amount} dias ${directionWord} é ${longDate}. Abra a calculadora acima para recalcular a partir da data atual no seu fuso horário.`,
   },
   {
-    question: `What day of the week is ${preset.amount} days ${directionWord}?`,
-    answer: `The date ${preset.amount} days ${directionWord} falls on a ${weekday}.`,
+    question: `Qual o dia da semana ${preset.amount} dias ${directionWord}?`,
+    answer: `A data ${preset.amount} dias ${directionWord} cai em um ${weekday}.`,
   },
   {
-    question: `How many weeks is ${preset.amount} days?`,
-    answer: `${preset.amount} days is ${weeks} full ${weeks === 1 ? "week" : "weeks"}${remainder > 0 ? ` and ${remainder} ${remainder === 1 ? "day" : "days"}` : ""}.`,
+    question: `Quantas semanas são ${preset.amount} dias?`,
+    answer: `${preset.amount} dias são ${weeks} semana${weeks !== 1 ? "s" : ""}${remainder > 0 ? ` e ${remainder} ${remainder === 1 ? "dia" : "dias"}` : ""}.`,
   },
   {
-    question: `How many months is ${preset.amount} days?`,
-    answer: `${preset.amount} days is roughly ${(preset.amount / 30.44).toFixed(1)} months on average. The exact calendar date can differ by a day or two because months have 28 to 31 days, which is why the calculator shifts by days rather than by a rounded month.`,
+    question: `Quantos meses são ${preset.amount} dias?`,
+    answer: `${preset.amount} dias são aproximadamente ${(preset.amount / 30.44).toFixed(1)} meses em média. A data exata pode diferir por um ou dois dias porque os meses têm de 28 a 31 dias, por isso a calculadora desloca por dias em vez de um número fixo de meses.`,
   },
   {
-    question: `Does the ${preset.amount}-day count include today?`,
-    answer: `No. The result is ${relativePhrase}, so today is day zero. Tick the include-end option on the business-days calculator if you need both the start and end dates counted.`,
+    question: `O ${preset.amount}-day count inclui hoje?`,
+    answer: `Não. O resultado é ${relativePhrase}, então hoje é o dia zero. Marque a opção include-end na calculadora de dias úteis se precisar que ambas as datas inicio e fim sejam contadas.`,
   },
 ];
 ---
@@ -77,25 +78,25 @@ const FAQS = [
   title={preset.title}
   description={preset.description}
   keywords={[
-    `${preset.amount} days ${directionWord}`,
-    `what date is ${preset.amount} days ${directionWord}`,
-    "date calculator",
-    "add days to a date",
+    `${preset.amount} dias ${directionWord}`,
+    `qual data e ${preset.amount} dias ${directionWord}`,
+    "calculadora de data",
+    "adiar dias em uma data",
   ]}
   faqs={FAQS}
   breadcrumbs={[
-    { name: "Home", url: "/" },
-    { name: "Add / Subtract", url: "/add-subtract/" },
+    { name: "Início", url: "/" },
+    { name: "Adicionar / Subtrair", url: "/add-subtract/" },
     { name: heading, url: `/add-subtract/${preset.slug}/` },
   ]}
   webApplication={{
-    name: `${heading} Calculator`,
-    description: `Find the exact date ${preset.amount} days ${directionWord}, then adjust the offset, operation, business-day mode and country.`,
+    name: `${heading} Calculadora`,
+    description: `Encontre a data exata ${preset.amount} dias ${directionWord}, depois ajuste o deslocamento, operacao, modo de dias úteis e pais.`,
     features: [
-      `Show the date ${preset.amount} days ${directionWord}`,
-      "Weekday, day of year and ISO week",
-      "Business-day mode with public holidays",
-      "Any other day, week, month or year offset",
+      `Mostrar a data ${preset.amount} dias ${directionWord}`,
+      "Dia da semana, dia do ano e semana ISO",
+      "Modo de dias úteis com feriados públicos",
+      "Qualquer outro deslocamento de dia, semana, mes ou ano",
     ],
   }}
 >
@@ -105,20 +106,20 @@ const FAQS = [
     <main class="max-w-5xl mx-auto px-4 py-8 flex-1 w-full">
       <Breadcrumbs
         items={[
-          { name: "Home", href: "/" },
-          { name: "Add / Subtract", href: "/add-subtract/" },
+          { name: "Início", href: "/" },
+          { name: "Adicionar / Subtrair", href: "/add-subtract/" },
           { name: heading },
         ]}
       />
 
       <section class="mb-6">
-        <span class="mono-eyebrow text-mute block mb-2">Date offset</span>
+        <span class="mono-eyebrow text-mute block mb-2">Deslocamento de data</span>
         <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-ink font-display mb-2.5">
           {heading}
         </h1>
         <p class="text-sm sm:text-base text-body leading-relaxed max-w-2xl">
-          {preset.intro} At the time this page was generated, the result is{" "}
-          <strong class="text-ink font-semibold">{longDate}</strong>, a {weekday}.
+          {preset.intro} Na data de geração desta página, o resultado é{" "}
+          <strong class="text-ink font-semibold">{longDate}</strong>, um {weekday}.
         </p>
       </section>
 
@@ -130,28 +131,27 @@ const FAQS = [
 
       <section class="mt-10" aria-labelledby="offset-details">
         <div class="card">
-          <span class="mono-eyebrow text-mute block mb-2">Result details</span>
+          <span class="mono-eyebrow text-mute block mb-2">Detalhes do resultado</span>
           <h2 id="offset-details" class="text-xl sm:text-2xl font-bold text-ink tracking-tight font-display mb-4">
-            What Date Is {preset.amount} Days {isAdd ? "From Today" : "Ago"}?
+            Qual Data e ${preset.amount} Dias {isAdd ? "De Hoje" : "Atrás"}?
           </h2>
           <div class="max-w-3xl space-y-4 text-sm leading-relaxed text-body">
             <p>
-              Counting {relativePhrase} gives{" "}
-              <strong class="text-ink font-semibold">{longDate}</strong>. That is a{" "}
-              {weekday}, day {doy} of {yearLength} in the year, in ISO week {week}.
+              Contando ${relativePhrase} dá{" "}
+              <strong class="text-ink font-semibold">{longDate}</strong>. Isso é um{" "}
+              {weekday}, dia {doy} de {yearLength} no ano, na semana ISO {week}.
             </p>
             <p>
               {isAdd
-                ? `To find this date by hand, add ${preset.amount} calendar days to today. Because months have different lengths, the month changes as you cross a boundary, so a ${preset.amount}-day offset is not always the same as adding a fixed number of months.`
-                : `To find this date by hand, subtract ${preset.amount} calendar days from today. Because months have different lengths, the month changes as you cross a boundary, so a ${preset.amount}-day offset is not always the same as subtracting a fixed number of months.`}
+                ? `Para encontrar esta data por conta, adicione ${preset.amount} dias de calendar a hoje. Como os meses têm tamanhos diferentes, o mês muda ao cruzar um limite, então um deslocamento de ${preset.amount} dias não é sempre o mesmo que adicionar um número fixo de meses.`
+                : `Para encontrar esta data por conta, subtraia ${preset.amount} dias de calendar de hoje. Como os meses têm tamanhos diferentes, o mês muda ao cruzar um limite, então um deslocamento de ${preset.amount} dias não é sempre o mesmo que subtrair um número fixo de meses.`}
             </p>
             <p>
-              Need the same offset in working days instead? Open the{" "}
-              <a href="/business-days/" class="text-link hover:text-link-deep underline underline-offset-2">
-                business days calculator
-              </a>{" "}
-              and keep the exclude holidays option on so weekends and public
-              holidays are skipped.
+              Precisa do mesmo deslocamento em dias trabalhados? Abra a{" "}
+              <a href="/business-dias/" class="text-link hover:text-link-deep underline underline-offset-2">
+                calculadora de dias úteis
+              </a>
+              e mantenha a opção de excluir feriados ativada para que fins de semana e feriados públicos sejam ignorados.
             </p>
           </div>
         </div>
@@ -160,7 +160,7 @@ const FAQS = [
       <section class="mt-6" aria-labelledby="other-offsets">
         <div class="card">
           <h2 id="other-offsets" class="text-lg font-bold text-ink tracking-tight font-display mb-3">
-            Other Date Offsets
+            Outros Deslocamentos de Data
           </h2>
           <ul class="flex flex-wrap gap-2">
             {DATE_OFFSETS.filter((item) => item.slug !== preset.slug).map((item) => (
@@ -178,9 +178,9 @@ const FAQS = [
       </section>
 
       <section class="card mt-6" id="faq" aria-labelledby="offset-faq">
-        <span class="mono-eyebrow text-mute block mb-2">FAQ</span>
+        <span class="mono-eyebrow text-mute block mb-2">Perguntas Frequentes</span>
         <h2 id="offset-faq" class="text-xl sm:text-2xl font-bold text-ink tracking-tight font-display mb-5">
-          {preset.amount} Days {isAdd ? "From Today" : "Ago"} FAQ
+          FAQ de ${preset.amount} Dias {isAdd ? "De Hoje" : "Atrás"}
         </h2>
         <dl class="divide-y divide-hairline">
           {FAQS.map((faq) => (

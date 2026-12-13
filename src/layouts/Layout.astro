@@ -23,14 +23,14 @@ interface Props {
   };
 }
 
-const SITE_URL = 'https://onlinedayscalculator.com';
-const SITE_NAME = 'Days Calculator';
+const SITE_URL = 'https://calculadoradediasonline.com';
+const SITE_NAME = 'Calculadora de Dias';
 
 const {
-  title = 'Days Calculator – Date Difference & Business Days Calculator',
-  description = 'Free days calculator to count the number of days between two dates. Get calendar days, business days, weekends, weeks, and hours instantly in your browser.',
+  title,
+  description,
   image = '/og-image.png',
-  imageAlt = 'Days Calculator – count days between two dates, business days and hours',
+  imageAlt = 'Calculadora de dias – contar dias entre duas datas, dias uteis e horas',
   canonical,
   type = 'website',
   noindex = false,
@@ -68,7 +68,7 @@ const metaDescription =
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang="pt-BR">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -100,7 +100,7 @@ const metaDescription =
     <!-- Open Graph -->
     <meta property="og:type" content={type} />
     <meta property="og:site_name" content={SITE_NAME} />
-    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale" content="pt_BR" />
     <meta property="og:url" content={canonicalURL} />
     <meta property="og:title" content={pageTitle} />
     <meta property="og:description" content={metaDescription} />
@@ -110,6 +110,10 @@ const metaDescription =
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content={imageAlt} />
+
+    <!-- Hreflang markup for Portuguese -->
+    <link rel="alternate" hreflang="pt-BR" href={canonicalURL} />
+    <link rel="alternate" hreflang="pt-PT" href={new URL('/', SITE_URL).href} />{/* Portugal Portuguese */}
 
     <!-- Twitter / X -->
     <meta name="twitter:card" content="summary_large_image" />

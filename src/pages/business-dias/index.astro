@@ -4,61 +4,61 @@ import SiteHeader from "../../components/SiteHeader.astro";
 import SiteFooter from "../../components/SiteFooter.astro";
 import Breadcrumbs from "../../components/Breadcrumbs.astro";
 import BusinessDaysCalculator from "../../components/BusinessDaysCalculator.astro";
-import { COUNTRY_LIST } from "../../data/countries";
+import { COUNTRY_LIST, COUNTRIES } from "../../data/countries";
 
 const FAQS = [
   {
-    question: "How are business days counted?",
+    question: "Como são contados os dias úteis?",
     answer:
-      "Every calendar day in the range is checked. Saturdays and Sundays are removed, and public holidays for the selected country are removed using their observed dates. The remaining days are business days.",
+      "Cada dia do calendário no intervalo é verificado. Sábados e Domingos são removidos, e feriados públicos para o país selecionado são removidos usando suas datas observadas. Os dias restantes são dias úteis.",
   },
   {
-    question: "Does the end date count?",
+    question: "A data de término conta?",
     answer:
-      "By default both the start and end dates count. Uncheck include end date to count the interval between the dates instead, which is the usual choice for hotel nights and project durations.",
+      "Por padrão ambas as datas de início e de término contam. Desmarque 'incluir data final' para contar o intervalo entre as datas, que é a escolha usual para noites de hotel e durações de projetos.",
   },
   {
-    question: "How are weekend holidays handled?",
+    question: "Como são tratados feriados de final de semana?",
     answer:
-      "Observed dates are used. In the United States a Saturday holiday is observed on the preceding Friday and a Sunday holiday on the following Monday. The UK, Canada and Australia move weekend holidays to the next available weekday.",
+      "Usamos datas observadas. Nos Estados Unidos um feriado de sábado é observado na sexta-feira anterior e um de domingo na segunda-feira seguinte. O Reino Unido, Canadá e Austrália movem feriados de final de semana para o próximo dia útil disponível.",
   },
   {
-    question: "Can I count working days for a different weekend?",
+    question: "Posso contar dias úteis para um fim de de semana diferente?",
     answer:
-      "Yes. Untick the weekend days that are working days in your country or company, and tick any additional non-working days such as Friday and Saturday.",
+      "Sim. Desmarque os dias de final de semana que são dias de trabalho no seu país ou empresa, e marque quaisquer dias adicionais não trabalhantes como sexta-feira e sábado.",
   },
   {
-    question: "How many business days are in a year?",
+    question: "Quantos dias úteis tem um ano?",
     answer:
-      "A normal year has 260 or 261 Monday-to-Friday days. After public holidays the total is usually between 250 and 257, depending on the country and which holidays fall on weekdays.",
+      "Um ano normal tem 260 ou 261 dias de segunda-feira a sexta-feira. Após feriados o total usualmente fica entre 250 e 257, dependendo do país e quais feriados caem em dias úteis.",
   },
 ];
 ---
 
 <Layout
-  title="Business Days Calculator"
-  description="Count business days, working days and weekends between two dates. Exclude public holidays using observed dates for the US, UK, Canada, Australia, France, Germany, Italy and India."
+  title="Calculadora de Dias Úteis"
+  description="Contar dias úteis, dias trabalhados e finais de semana entre duas datas. Exclua feriados usando datas observadas para o Brasil, EUA, UK, Canadá, Austrália, França, Alemanha, Itália e Índia."
   keywords={[
-    "business days calculator",
-    "working days calculator",
-    "business day counter",
-    "workdays between dates",
-    "public holidays",
+    "calculadora de dias úteis",
+    "calculadora de dias trabalhados",
+    "contador de dias úteis",
+    "dias úteis entre datas",
+    "feriados públicos",
   ]}
   faqs={FAQS}
   breadcrumbs={[
-    { name: "Home", url: "/" },
-    { name: "Business Days", url: "/business-days/" },
+    { name: "Início", url: "/" },
+    { name: "Dias Úteis", url: "/business-dias/" },
   ]}
   webApplication={{
-    name: "Business Days Calculator",
+    name: "Calculadora de Dias Úteis",
     description:
-      "Count business days and working days between two dates, excluding weekends and public holidays for eight countries.",
+      "Contar dias úteis e dias trabalhados entre duas datas, excluindo fins de semana e feriados públicos para nove países.",
     features: [
-      "Business day count between two dates",
-      "Weekend selection for different working weeks",
-      "Public holiday exclusion using observed dates",
-      "Country-specific holiday calendars",
+      "Contagem de dias úteis entre duas datas",
+      "Seleção de finais de semana para diferentes semanas de trabalho",
+      "Exclusão de feriados públicos usando datas observadas",
+      "Calendários de feriados específicos por país",
     ],
   }}
 >
@@ -68,51 +68,49 @@ const FAQS = [
     <main class="max-w-5xl mx-auto px-4 py-8 flex-1 w-full">
       <Breadcrumbs
         items={[
-          { name: "Home", href: "/" },
-          { name: "Business Days" },
+          { name: "Início", href: "/" },
+          { name: "Dias Úteis" },
         ]}
       />
 
       <section class="mb-6">
-        <span class="mono-eyebrow text-mute block mb-2">Working days</span>
+        <span class="mono-eyebrow text-mute block mb-2">Dias úteis</span>
         <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-ink font-display mb-2.5">
-          Business Days Calculator
+          Calculadora de Dias Úteis
         </h1>
-        <p class="text-sm sm:text-base text-body leading-relaxed max-w-2xl">
-          Count the working days between two dates. Weekends and public holidays
-          are removed, and holiday dates use the observed weekday for the country
-          you select.
+        <p class="text-sm sm:text:base text-body leading-relaxed max-w-2xl">
+          Contar dias úteis entre duas datas. Finais de semana e feriados são removidos, e as datas de feriado usam o dia da semana observado para o país que você seleciona.
         </p>
       </section>
 
-      <BusinessDaysCalculator />
+      <BusinessDaysCalculator country={COUNTRIES.BR} />
 
       <section class="mt-10" aria-labelledby="business-days-how-to">
         <div class="card">
-          <span class="mono-eyebrow text-mute block mb-2">Guide</span>
+          <span class="mono-eyebrow text-mute block mb-2">Guia</span>
           <h2 id="business-days-how-to" class="text-xl sm:text-2xl font-bold text-ink tracking-tight font-display mb-4">
-            How to Use the Business Days Calculator
+            Como Usar a Calculadora de Dias Úteis
           </h2>
           <ol class="space-y-3 text-sm leading-relaxed text-body list-none">
             <li class="flex gap-3">
               <span class="shrink-0 w-5 h-5 rounded-full bg-link-soft text-link font-mono text-[11px] font-semibold flex items-center justify-center mt-0.5">1</span>
-              <span><strong class="text-ink font-semibold">Choose the start date.</strong> Type it or use the date picker; the default is today.</span>
+              <span><strong class="text-ink font-semibold">Defina a data de início.</strong> Digite-a ou use o seletor de data; o padrão é hoje.</span>
             </li>
             <li class="flex gap-3">
               <span class="shrink-0 w-5 h-5 rounded-full bg-link-soft text-link font-mono text-[11px] font-semibold flex items-center justify-center mt-0.5">2</span>
-              <span><strong class="text-ink font-semibold">Choose the end date.</strong> Use the second picker or a quick range: this month, next 30 days or this year.</span>
+              <span><strong class="text-ink font-semibold">Defina a data de fim.</strong> Use o segundo seletor ou um intervalo rápido: este mês, próximos 30 dias ou este ano.</span>
             </li>
             <li class="flex gap-3">
               <span class="shrink-0 w-5 h-5 rounded-full bg-link-soft text-link font-mono text-[11px] font-semibold flex items-center justify-center mt-0.5">3</span>
-              <span><strong class="text-ink font-semibold">Set your weekend.</strong> Saturday and Sunday are non-working by default. Change the ticks for a different working week.</span>
+              <span><strong class="text-ink font-semibold">Defina seu fim de semana.</strong> Sábado e domingo são não-trabalhantes por padrão. Alterar os ticks para uma semana de trabalho diferente.</span>
             </li>
             <li class="flex gap-3">
               <span class="shrink-0 w-5 h-5 rounded-full bg-link-soft text-link font-mono text-[11px] font-semibold flex items-center justify-center mt-0.5">4</span>
-              <span><strong class="text-ink font-semibold">Select the country.</strong> Its public holidays are removed using observed dates, so weekend holidays move to the weekday the office closes.</span>
+              <span><strong class="text-ink font-semibold">Selecione o país.</strong> Seus feriados públicos são removidos usando datas observadas, então feriados de fim de semana movem para o dia da semana em que o escritório fecha.</span>
             </li>
             <li class="flex gap-3">
               <span class="shrink-0 w-5 h-5 rounded-full bg-link-soft text-link font-mono text-[11px] font-semibold flex items-center justify-center mt-0.5">5</span>
-              <span><strong class="text-ink font-semibold">Read the result.</strong> Business days, calendar days, weekend days and excluded public holidays are shown together.</span>
+              <span><strong class="text-ink font-semibold">Leia o resultado.</strong> Dias úteis, dias calendário, dias de fim de semana e feriados públicos excluídos são mostrados juntos.</span>
             </li>
           </ol>
         </div>
@@ -121,17 +119,16 @@ const FAQS = [
       <section class="mt-6" aria-labelledby="business-days-by-country">
         <div class="card">
           <h2 id="business-days-by-country" class="text-xl sm:text-2xl font-bold text-ink tracking-tight font-display mb-2">
-            Business Days by Country
+            Dias Úteis por País
           </h2>
           <p class="text-sm leading-relaxed text-body max-w-3xl mb-5">
-            Open a country page to see the calculator preloaded with that
-            country's holiday calendar and its observed weekend rules.
+            Abra uma página de país para ver a calculadora pré-carregada com o calendário de feriados desse país e suas regras de fim de semana observadas.
           </p>
           <ul class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2">
             {COUNTRY_LIST.map((country) => (
               <li>
                 <a
-                  href={`/business-days/${country.businessSlug}/`}
+                  href={`/business-dias/${country.businessSlug}/`}
                   class="flex items-center gap-2 px-3 py-2 rounded-md border border-hairline bg-canvas hover:bg-hairline-soft text-sm text-body hover:text-ink transition-colors"
                 >
                   <img
@@ -149,9 +146,9 @@ const FAQS = [
       </section>
 
       <section class="card mt-6" id="faq" aria-labelledby="business-days-faq">
-        <span class="mono-eyebrow text-mute block mb-2">FAQ</span>
+        <span class="mono-eyebrow text-mute block mb-2">Perguntas Frequentes</span>
         <h2 id="business-days-faq" class="text-xl sm:text-2xl font-bold text-ink tracking-tight font-display mb-5">
-          Frequently Asked Questions
+          Perguntas Frequentes
         </h2>
         <dl class="divide-y divide-hairline">
           {FAQS.map((faq) => (

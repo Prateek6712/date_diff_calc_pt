@@ -30,40 +30,44 @@ const countries = COUNTRY_LIST.map((country) => {
 });
 
 const popular = [
-  { country: "us", slug: "christmas", label: "Christmas (US)" },
-  { country: "gb", slug: "christmas", label: "Christmas (UK)" },
-  { country: "us", slug: "thanksgiving", label: "Thanksgiving (US)" },
-  { country: "ca", slug: "thanksgiving", label: "Thanksgiving (Canada)" },
-  { country: "us", slug: "independence-day", label: "4th of July (US)" },
-  { country: "gb", slug: "boxing-day", label: "Boxing Day (UK)" },
-  { country: "fr", slug: "bastille-day", label: "Bastille Day (France)" },
-  { country: "in", slug: "diwali", label: "Diwali (India)" },
-  { country: "in", slug: "holi", label: "Holi (India)" },
-  { country: "au", slug: "anzac-day", label: "ANZAC Day (Australia)" },
-  { country: "de", slug: "german-unity-day", label: "German Unity Day" },
-  { country: "it", slug: "republic-day", label: "Republic Day (Italy)" },
+  { country: "br", slug: "christmas", label: "Natal (BR)" },
+  { country: "br", slug: "nossa-senhora-aparecida", label: "Nossa Senhora Aparecida (BR)" },
+  { country: "br", slug: "finados", label: "Dia de Todos os Santos (BR)" },
+  { country: "br", slug: "natal", label: "Natal (BR)" },
+  { country: "us", slug: "christmas", label: "Natal (US)" },
+  { country: "gb", slug: "christmas", label: "Natal (UK)" },
+  { country: "us", slug: "thanksgiving", label: "Dia de Ação de Graças (US)" },
+  { country: "ca", slug: "thanksgiving", label: "Dia de Ação de Graças (Canadá)" },
+  { country: "us", slug: "independence-day", label: "Independência (US)" },
+  { country: "gb", slug: "boxing-day", label: "Dia de Boxing (UK)" },
+  { country: "fr", slug: "bastille-day", label: "Dia da Batalha de Versalhes (FR)" },
+  { country: "in", slug: "diwali", label: "Diwali (Índia)" },
+  { country: "in", slug: "holi", label: "Holi (Índia)" },
+  { country: "au", slug: "anzac-day", label: "Dia ANZAC (Austrália)" },
+  { country: "de", slug: "german-unity-day", label: "Dia da Unidade Alemã" },
+  { country: "it", slug: "republic-day", label: "Dia da República (Itália)" },
 ];
 
 const FAQS = [
   {
-    question: "How are the holiday countdowns calculated?",
+    question: "Como são calculadas as contagens de countdown de feriados?",
     answer:
-      "Each holiday is generated from its calendar rule: a fixed date, the nth weekday of a month, or an offset from Easter. The countdown ends at midnight at the start of the holiday in your local timezone, and the number of days is the number of calendar days remaining.",
+      "Cada feriado é gerado a partir de sua regra de calendário: uma data fixa, o nth weekday de um mês, ou um offset da Páscoa. A contagem termina à meia-noite no início do feriado no seu fuso horário local, e o número de dias é o número de dias de calendar restantes.",
   },
   {
-    question: "Why does a holiday have an observed date?",
+    question: "Por que um feriado tem uma data observada?",
     answer:
-      "When a public holiday falls on a weekend, many countries move the day off to a nearby weekday. The United States observes Saturday holidays on the preceding Friday and Sunday holidays on the following Monday. The UK, Canada and Australia usually move the holiday to the next available weekday.",
+      "Quando um feriado público cai em fim de semana, muitos países movem o dia de folga para um dia útil próximo. Nos Estados Unidos feriados de sábado são observados na sexta-feira anterior e feriados de domingo são observados na segunda-feira seguinte. O Reino Unido, Canadá e Austrália normalmente movem o feriado para o próximo dia útil disponível.",
   },
   {
-    question: "Do the countdowns include today?",
+    question: "As contagens de countdown incluem hoje?",
     answer:
-      "If the holiday is today, the page shows a today state and counts down to next year's occurrence. Otherwise the day total is the number of calendar days from today until the holiday's midnight.",
+      "Se o feriado é hoje, a página mostra um estado 'today' e conta para a ocorrência do próximo ano. Caso contrário o total de dias é o número de dias de calendar de hoje até a meia-noite do feriado.",
   },
   {
-    question: "Are the dates available for every year?",
+    question: "As datas estão disponíveis para todos os anos?",
     answer:
-      "Fixed-date and rule-based holidays are generated through 2035. Lunar and religious holidays that depend on local moon sightings use verified tables, and a date is shown as to be confirmed when it has not been published.",
+      "Feriados de data fixa e baseados em regra são gerados até 2035. Feriados lunares e religiosos que dependem da visão da lua local usam tabelas verificadas, e uma data é mostrada como a ser confirmada quando ainda não foi publicada.",
   },
 ];
 
@@ -71,19 +75,19 @@ const COUNTRY_NAMES = Object.fromEntries(COUNTRY_LIST.map((c) => [c.code, c.name
 ---
 
 <Layout
-  title="Holiday Countdowns – Days Until Every Public Holiday"
-  description="Live countdowns to Christmas, Thanksgiving, New Year, Diwali, Easter and more. Browse public holidays for the US, UK, Canada, Australia, France, Germany, Italy and India."
+  title="Contagens Regressivas de Feriados – Dias Até Cada Feriado Público"
+  description="Contagens regressivas em tempo real para Natal, Dia de Ação de Graças, Ano Novo, Diwali, Páscoa e mais. Navegue pelos feriados públicos dos países BR, US, UK, Canadá, França, Alemanha, Itália e Índia."
   keywords={[
-    "holiday countdown",
-    "days until christmas",
-    "days until thanksgiving",
-    "public holidays",
-    "holiday calculator",
+    "contagem de feriados",
+    "dias até christmas",
+    "dias até thanksgiving",
+    "feriados públicos",
+    "calculadora de feriados",
   ]}
   faqs={FAQS}
   breadcrumbs={[
-    { name: "Home", url: "/" },
-    { name: "Holiday Countdowns", url: "/holidays" },
+    { name: "Início", url: "/" },
+    { name: "Contagens Regressivas de Feriados", url: "/holidays" },
   ]}
 >
   <div class="min-h-screen bg-canvas text-ink flex flex-col justify-between transition-colors duration-200">
@@ -92,26 +96,24 @@ const COUNTRY_NAMES = Object.fromEntries(COUNTRY_LIST.map((c) => [c.code, c.name
     <main class="max-w-5xl mx-auto px-4 py-8 flex-1 w-full">
       <Breadcrumbs
         items={[
-          { name: "Home", href: "/" },
-          { name: "Holiday Countdowns" },
+          { name: "Início", href: "/" },
+          { name: "Contagens Regressivas de Feriados" },
         ]}
       />
 
       <section class="mb-6">
-        <span class="mono-eyebrow text-mute block mb-2">Live countdowns</span>
+        <span class="mono-eyebrow text-mute block mb-2">Contagens regressivas em tempo real</span>
         <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-ink font-display mb-2.5">
-          Holiday Countdowns
+          Contagens Regressivas de Feriados
         </h1>
         <p class="text-sm sm:text-base text-body leading-relaxed max-w-2xl">
-          See exactly how many days remain until each public holiday. Every holiday
-          has its own page with a live countdown to local midnight, the next five
-          years of dates, and the observed weekday when the date falls on a weekend.
+          Veja exatamente quantos dias faltam para cada feriado público. Cada feriado tem sua própria página com uma contagem regressiva em tempo real até a meia-noite local, os próximos cinco anos de datas, e o dia da semana observado quando a data cai em fim de semana.
         </p>
       </section>
 
       <section aria-labelledby="countries-heading" class="mb-10">
         <h2 id="countries-heading" class="text-lg font-bold text-ink font-display tracking-tight mb-4">
-          Choose a country
+          Escolha um país
         </h2>
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
           {
@@ -134,7 +136,7 @@ const COUNTRY_NAMES = Object.fromEntries(COUNTRY_LIST.map((c) => [c.code, c.name
                           {country.name}
                         </h3>
                         <p class="text-[11px] text-mute mt-0.5">
-                          {holidayCount} public holidays in {today.slice(0, 4)}
+                          {holidayCount} feriados públicos em {today.slice(0, 4)}
                         </p>
                       </div>
                     </div>
@@ -146,7 +148,7 @@ const COUNTRY_NAMES = Object.fromEntries(COUNTRY_LIST.map((c) => [c.code, c.name
                   {next ? (
                     <div class="mt-3 pt-3 border-t border-hairline">
                       <p class="text-[10px] font-mono uppercase tracking-wider text-mute mb-1">
-                        Next holiday
+                        Próximo feriado
                       </p>
                       <div class="flex items-baseline justify-between gap-2">
                         <span class="text-sm font-medium text-ink truncate">
@@ -161,12 +163,12 @@ const COUNTRY_NAMES = Object.fromEntries(COUNTRY_LIST.map((c) => [c.code, c.name
                       </div>
                       <p class="text-[11px] text-mute mt-0.5 font-mono">
                         {formatWeekdayShort(next.date)}, {formatDateShort(next.date)}
-                        {next.observedDate && ` · observed ${formatDateShort(next.observedDate)}`}
+                        {next.observedDate && ` · observado ${formatDateShort(next.observedDate)}`}
                       </p>
                     </div>
                   ) : (
                     <p class="mt-3 pt-3 border-t border-hairline text-xs text-mute">
-                      Dates for this country are being updated.
+                      Datas para este país estão sendo atualizadas.
                     </p>
                   )}
                 </a>
@@ -178,10 +180,10 @@ const COUNTRY_NAMES = Object.fromEntries(COUNTRY_LIST.map((c) => [c.code, c.name
 
       <section aria-labelledby="popular-heading" class="mb-10">
         <h2 id="popular-heading" class="text-lg font-bold text-ink font-display tracking-tight mb-1">
-          Popular countdowns
+          Contagens regressivas mais populares
         </h2>
         <p class="text-xs text-mute mb-4">
-          Jump straight to the most requested holiday pages.
+          Acesse diretamente as páginas mais solicitadas de feriados.
         </p>
         <div class="flex flex-wrap gap-2">
           {
@@ -199,7 +201,7 @@ const COUNTRY_NAMES = Object.fromEntries(COUNTRY_LIST.map((c) => [c.code, c.name
 
       <section aria-labelledby="all-heading">
         <h2 id="all-heading" class="text-lg font-bold text-ink font-display tracking-tight mb-4">
-          All holiday pages
+          Todas as páginas de feriados
         </h2>
         <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
           {
@@ -248,22 +250,20 @@ const COUNTRY_NAMES = Object.fromEntries(COUNTRY_LIST.map((c) => [c.code, c.name
 
       <section class="card mt-10">
         <h2 class="text-lg font-bold text-ink font-display tracking-tight mb-3">
-          How holiday countdowns work
+          Como funcionam as contagens regressivas de feriados
         </h2>
         <div class="max-w-3xl space-y-3 text-sm leading-relaxed text-body">
           <p>
-            A holiday countdown is simply the number of calendar days between
-            today and the holiday's date. This site calculates that gap in UTC so
-            daylight saving never adds or removes a day, then displays the local
-            hours, minutes and seconds remaining until midnight at the start of
-            the holiday.
+            Uma contagem regressiva de feriados é simplesmente o número de dias calendário entre
+            hoje e a data do feriado. Este site calcula essa diferença em UTC para que o horário
+            de verão nunca adicione ou remova um dia, depois exibe as horas, minutos e segundos
+            locais restantes até a meia-noite no início do feriado.
           </p>
           <p>
-            Fixed holidays such as Christmas and New Year always fall on the same
-            date. Floating holidays such as Thanksgiving and Memorial Day are
-            defined as the nth weekday of a month, and Easter-based holidays move
-            with the lunar calendar. Each rule is evaluated for the requested
-            year, so the pages keep working beyond the current year.
+            Feriados fixos como Natal e Ano Novo sempre ocorrem na mesma data. Feriados flutuantes
+            como Dia de Ação de Graças e Memorial Day são definidos como o nth weekday do mês, e
+            feriados baseados na Páscoa se movem com o calendário lunar. Cada regra é avaliada
+            para o ano solicitado, então as páginas continuam funcionando além do ano atual.
           </p>
         </div>
       </section>
@@ -282,10 +282,10 @@ const COUNTRY_NAMES = Object.fromEntries(COUNTRY_LIST.map((c) => [c.code, c.name
       const date = el.getAttribute("data-relative-date");
       if (!date) return;
       const diff = diffCalendarDays(today, date);
-      if (diff === 0) el.textContent = "Today";
-      else if (diff === 1) el.textContent = "Tomorrow";
-      else if (diff > 1) el.textContent = `In ${diff} days`;
-      else el.textContent = `${Math.abs(diff)} days ago`;
+      if (diff === 0) el.textContent = "Hoje";
+      else if (diff === 1) el.textContent = "Amanhã";
+      else if (diff > 1) el.textContent = `Em ${diff} dias`;
+      else el.textContent = `${Math.abs(diff)} dias atrás`;
     });
   });
 </script>
