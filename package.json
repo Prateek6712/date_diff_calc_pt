@@ -7,12 +7,15 @@
   },
   "scripts": {
     "dev": "astro dev",
+    "dev:background": "astro dev --background",
+    "dev:status": "astro dev status",
+    "dev:logs": "astro dev logs",
+    "dev:stop": "astro dev stop",
     "build": "astro build",
     "preview": "astro preview",
     "test": "tsx --test src/lib/__tests__/dateMath.test.ts src/lib/__tests__/holidayEngine.test.ts",
-    "deploy": "npm run build && wrangler pages deploy dist --project-name=date-diff-calc",
+    "deploy": "npm run build && wrangler pages deploy dist --project-name=date-diff-calc-pt",
     "deploy:prod": "npm run build && wrangler pages deploy dist --project-name=onlinedayscalculator --env production",
-    "deploy:preview": "npm run build && wrangler pages deploy dist --project-name=date-diff-calc",
     "astro": "astro"
   },
   "dependencies": {
