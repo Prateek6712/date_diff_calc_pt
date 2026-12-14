@@ -8,9 +8,10 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
-    "test": "tsx --test src/lib/__tests__/dateMath.test.ts src/lib/__tests__/holidayEngine.test.ts",
     "preview": "astro preview",
-    "deploy": "astro build && wrangler pages deploy dist --project-name=date-diff-calc --branch=main --commit-dirty=true",
+    "test": "tsx --test src/lib/__tests__/dateMath.test.ts src/lib/__tests__/holidayEngine.test.ts",
+    "deploy": "npm run build && wrangler pages deploy dist --project-name=date-diff-calc",
+    "deploy:prod": "npm run build && wrangler pages deploy dist --project-name=onlinedayscalculator --env production",
     "astro": "astro"
   },
   "dependencies": {

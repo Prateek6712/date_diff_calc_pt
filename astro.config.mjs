@@ -6,6 +6,7 @@ import sitemap from '@astrojs/sitemap';
 // https://astro.build/config
 export default defineConfig({
   site: 'https://onlinedayscalculator.com',
+
   integrations: [
     sitemap({
       // Keep the sitemap to canonical, query-free HTML routes.
@@ -25,6 +26,7 @@ export default defineConfig({
       },
     }),
   ],
+
   vite: {
     plugins: [tailwindcss()],
   },
