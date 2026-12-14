@@ -21,15 +21,15 @@ export const HOLIDAY_CONTENT: Record<string, HolidayContent> = {
     history:
       "O feriado foi sancionado em lei federal em 1983 e foi observado pela primeira vez em 1986; tornou-se um dia nacional de serviço em 1994.",
     planning:
-      "Oficinas federais, escolas e muitos bancos fecham. É uma boa data para verificar antes de marcar negócios governamentais ou uma entrega nos EUA.",
+      "Repartições federais, escolas e muitos bancos fecham. É uma boa data para verificar antes de marcar negócios governamentais ou uma entrega nos EUA.",
   },
   "presidents-day": {
     summary:
       "O Presidents' Day cai na terceira segunda-feira de fevereiro e homenageia os presidentes dos EUA, especialmente George Washington e Abraham Lincoln.",
     about:
-      "O Presidents' Day é um feriado federal dos EUA observado na terceira segunda-feira de fevereiro. Começou como uma celebração do aniversário de George Washington e agora homenageia mais amplamente o escritório da presidência.",
+      "O Presidents' Day é um feriado federal dos EUA observado na terceira segunda-feira de fevereiro. Começou como uma celebração do aniversário de George Washington e agora homenageia a instituição da presidência de forma mais ampla.",
     history:
-      "O Uniform Monday Holiday Act moved the observance to a Monday in 1971, and many states also use the date to honour Abraham Lincoln.",
+      "O Uniform Monday Holiday Act transferiu a data para uma segunda-feira em 1971, e muitos estados também usam o dia para homenagear Abraham Lincoln.",
     planning:
       "Espere que escritórios federais, correios e muitas escolas estejam fechados. Varejistas costumam promover liquidações de fim de semana longo, então tempos de entrega e viagem podem ser mais movimentados do que o usual.",
   },
@@ -41,17 +41,17 @@ export const HOLIDAY_CONTENT: Record<string, HolidayContent> = {
     history:
       "O feriado cresceu a partir das cerimônias de Decoration Day realizadas após a Guerra Civil Americana e tornou-se um feriado federal em 1971.",
     planning:
-      "Oficinas governamentais e muitas empresas fecham. Estradas e aeroportos costumam ficar movimentados, e alguns serviços operam em horário de feriado.",
+      "Repartições governamentais e muitas empresas fecham. Estradas e aeroportos costumam ficar movimentados, e alguns serviços operam em horário de feriado.",
   },
   juneteenth: {
     summary:
       "O Juneteenth marca o fim da escravidão nos Estados Unidos e é observado em 19 de junho.",
     about:
-      "O Juneteenth National Independence Day comemora o anúncio da emancipation em Galveston, Texas, em 19 de junho de 1865. Tornou-se um feriado federal dos EUA em 2021.",
+      "O Juneteenth National Independence Day comemora o anúncio da abolição da escravidão em Galveston, Texas, em 19 de junho de 1865. Tornou-se um feriado federal dos EUA em 2021.",
     history:
       "A data havia sido celebrada em Texas e outros estados mais de um século antes de ser reconhecida nacionalmente.",
     planning:
-      "Oficinas federais e muitos bancos fecham. Eventos comunitários e desfiles são comuns, então verifique a programação local se planejar assistir.",
+      "Repartições federais e muitos bancos fecham. Eventos comunitários e desfiles são comuns, então verifique a programação local se planejar assistir.",
   },
   "independence-day-us": {
     summary:
@@ -61,7 +61,7 @@ export const HOLIDAY_CONTENT: Record<string, HolidayContent> = {
     history:
       "O Congresso Continental adotou a Declaração em 4 de julho de 1776, e a data tornou-se um feriado federal em 1870.",
     planning:
-      "Oficinas federais e muitas empresas fecham. Quando 4 de julho cai em fim de semana, o feriado federal observado muda para o dia útil mais próximo.",
+      "Repartições federais e muitas empresas fecham. Quando 4 de julho cai em fim de semana, o feriado federal observado muda para o dia útil mais próximo.",
   },
   "labor-day-us": {
     summary:
@@ -75,13 +75,13 @@ export const HOLIDAY_CONTENT: Record<string, HolidayContent> = {
   },
   "columbus-day": {
     summary:
-      "O Columbus Day é um feriado federal dos EUA observado na segunda-feira do segundo mês de outubro.",
+      "O Columbus Day é um feriado federal dos EUA observado na segunda segunda-feira de outubro.",
     about:
-      "O Columbus Day comemora a chegada de Cristóvão Colombo nas Américas em 1492. É observado na segunda-feira do segundo mês de outubro e é conhecido por nomes diferentes em alguns estados e cidades.",
+      "O Columbus Day comemora a chegada de Cristóvão Colombo às Américas em 1492. É observado na segunda segunda-feira de outubro e é conhecido por nomes diferentes em alguns estados e cidades.",
     history:
       "Tornou-se um feriado federal em 1937 e foi movido para uma segunda-feira pelo Uniform Monday Holiday Act em 1971.",
     planning:
-      "Oficinas federais e alguns bancos fecham, mas as observâncias estaduais e locais variam. Confirme localmente antes de confiar em um fechamento.",
+      "Repartições federais e alguns bancos fecham, mas as observâncias estaduais e locais variam. Confirme localmente antes de confiar em um fechamento.",
   },
   "veterans-day": {
     summary:
@@ -91,13 +91,13 @@ export const HOLIDAY_CONTENT: Record<string, HolidayContent> = {
     history:
       "Começou como Armistice Day em 1919 e foi renomeado Veterans Day em 1954.",
     planning:
-      "Oficinas federais e muitas escolas fecham. Quando 11 de novembro cai em fim de semana, o feriado federal observado muda para um dia útil próximo.",
+      "Repartições federais e muitas escolas fecham. Quando 11 de novembro cai em fim de semana, o feriado federal observado muda para um dia útil próximo.",
   },
   "thanksgiving-us": {
     summary:
-      "O Thanksgiving Day é um feriado federal dos EUA celebrado na quarta-feira do quarto mês de novembro.",
+      "O Thanksgiving Day é um feriado federal dos EUA celebrado na quarta quinta-feira de novembro.",
     about:
-      "O Thanksgiving Day é um feriado nacional centrado em gratidão e refeições compartilhadas. Cai na quarta-feira do quarto mês de novembro e é seguido pelo Black Friday.",
+      "O Thanksgiving Day é um feriado nacional centrado em gratidão e refeições compartilhadas. Cai na quarta quinta-feira de novembro e é seguido pela Black Friday.",
     history:
       "A data moderna foi fixada pelo Congresso em 1941, baseando-se em colheitas anteriores e proclamas presidenciais.",
     planning:
@@ -125,11 +125,11 @@ export const HOLIDAY_CONTENT: Record<string, HolidayContent> = {
   },
   "easter-monday": {
     summary:
-      "O Lundi de Páscoa é o segunda-feira após o Domingo de Páscoa e um feriado público no Reino Unido, Canadá, França, Alemanha e Itália.",
+      "A Segunda-feira de Páscoa é a segunda-feira após o Domingo de Páscoa e um feriado público no Reino Unido, Canadá, França, Alemanha e Itália.",
     about:
-      "O Lundi de Páscoa é a segunda-feira após o Domingo de Páscoa e faz parte do período de Páscoa. É um feriado público em vários países europeus e em partes do Canadá.",
+      "A Segunda-feira de Páscoa é a segunda-feira após o Domingo de Páscoa e faz parte do período de Páscoa. É um feriado público em vários países europeus e em partes do Canadá.",
     history:
-      "A data segue o cálculo ocidental da Páscoa, que se baseia na primeira lua cheia após o equinoxial da primavera.",
+      "A data segue o cálculo ocidental da Páscoa, que se baseia na primeira lua cheia após o equinócio da primavera.",
     planning:
       "Bancos e escritórios geralmente fecham. Em alguns países, é um dia popular para passeios familiares e viagens curtas.",
   },
@@ -139,7 +139,7 @@ export const HOLIDAY_CONTENT: Record<string, HolidayContent> = {
     about:
       "O Early May Bank Holiday é um feriado público do Reino Unido observado na primeira segunda-feira de maio. Abre a temporada de feriados da primavera.",
     history:
-      "Foi introduzido em 1978 como um feriado Monday fixo, substituindo o Whit Monday movimentável na Inglaterra e País de Gales.",
+      "Foi introduzido em 1978 como um feriado fixo em segunda-feira, substituindo a Segunda-feira de Pentecostes, que era móvel, na Inglaterra e no País de Gales.",
     planning:
       "Bancos e muitas escritórios fecham, e viagens de fim de semana longo são comuns. Verifique a programação de eventos locais se planejar uma viagem.",
   },
@@ -149,7 +149,7 @@ export const HOLIDAY_CONTENT: Record<string, HolidayContent> = {
     about:
       "O Spring Bank Holiday é um feriado público do Reino Unido observado na última segunda-feira de maio. Às vezes é chamado de bank holiday de final de maio.",
     history:
-      "Foi introduzido em 1971 como parte do movimento para feriados Monday fixos.",
+      "Foi introduzido em 1971 como parte do movimento para feriados fixos em segunda-feira.",
     planning:
       "Espere fechamentos em bancos e escritórios governamentais, além de vias e aeroportos movimentados ao longo do fim de semana longo.",
   },
@@ -175,13 +175,13 @@ export const HOLIDAY_CONTENT: Record<string, HolidayContent> = {
   },
   "family-day": {
     summary:
-      "O Family Day é um feriado statutory em várias províncias canadenses, geralmente na terceira segunda-feira de fevereiro.",
+      "O Family Day é um feriado legal em várias províncias canadenses, geralmente na terceira segunda-feira de fevereiro.",
     about:
       "O Family Day é um feriado público em várias províncias canadenses, incluindo Ontario, Alberta e Colúmbia Britânica. Cai na terceira segunda-feira de fevereiro na maioria das províncias participantes.",
     history:
       "Alberta introduziu o feriado em 1990, e outras províncias adotaram suas próprias versões nas décadas seguintes.",
     planning:
-      "Oficinas provinciais, escolas e muitas empresas fecham. A data varia por província, então confirme localmente.",
+      "Repartições provinciais, escolas e muitas empresas fecham. A data varia por província, então confirme localmente.",
   },
   "victoria-day": {
     summary:
@@ -196,17 +196,17 @@ export const HOLIDAY_CONTENT: Record<string, HolidayContent> = {
   "canada-day": {
     summary: "O Canada Day celebra a Confederação Canadense em 1º de julho.",
     about:
-      "O Canada Day marca o aniversário da confederação do Canadá em 1º de julho de 1867. É um feriado statutory em todo o país.",
+      "O Canada Day marca o aniversário da confederação do Canadá em 1º de julho de 1867. É um feriado legal em todo o país.",
     history:
       "Era originalmente chamado de Dominion Day e foi renomeado Canada Day em 1982.",
     planning:
-      "Oficinas governamentais e muitas empresas fecham. Quando 1º de julho cai em fim de semana, o feriado observado muda para o próximo dia útil.",
+      "Repartições governamentais e muitas empresas fecham. Quando 1º de julho cai em fim de semana, o feriado observado muda para o próximo dia útil.",
   },
   "labour-day-ca": {
     summary:
       "O Labour Day no Canadá homenageia os trabalhadores e cai na primeira segunda-feira de setembro.",
     about:
-      "O Labour Day é um feriado statutory dos trabalhadores no Canadá. É observado na primeira segunda-feira de setembro.",
+      "O Labour Day é um feriado legal dos trabalhadores no Canadá. É observado na primeira segunda-feira de setembro.",
     history:
       "O movimento trabalhista do Canadá ajudou a estabelecer o feriado no final do século 19, e tornou-se um observância nacional em 1894.",
     planning:
@@ -218,15 +218,15 @@ export const HOLIDAY_CONTENT: Record<string, HolidayContent> = {
     about:
       "O National Day for Truth and Reconciliation homenageia os sobreviventes do sistema de escolas residenciais do Canadá e as crianças que não retornaram em casa. É observado em 30 de setembro.",
     history:
-      "A data foi estabelecida como feriado statutory federal em 2021, seguindo as chamados à ação da Comissão da Verdade e Reconciliação.",
+      "A data foi estabelecida como feriado legal federal em 2021, seguindo as chamados à ação da Comissão da Verdade e Reconciliação.",
     planning:
-      "Oficinas federais e algumas províncias e territoriais fecham. Eventos comunitários e atividades educativas são comuns.",
+      "Repartições federais e algumas províncias e territoriais fecham. Eventos comunitários e atividades educativas são comuns.",
   },
   "thanksgiving-ca": {
     summary:
-      "O Thanksgiving Day no Canadá cai na segunda-feira do segundo mês de outubro.",
+      "O Thanksgiving Day no Canadá cai na segunda segunda-feira de outubro.",
     about:
-      "O Thanksgiving Day é um feriado statutory centrado em gratidão e colheita no Canadá. É observado na segunda-feira do segundo mês de outubro.",
+      "O Thanksgiving Day é um feriado legal centrado em gratidão e colheita no Canadá. É observado na segunda segunda-feira de outubro.",
     history:
       "A data moderna foi fixada em 1957, baseando-se em colheitas anteriores e proclamas parlamentares.",
     planning:
@@ -238,7 +238,7 @@ export const HOLIDAY_CONTENT: Record<string, HolidayContent> = {
     about:
       "O Remembrance Day comemora os membros das forças armadas que morreram na linha de dever. É observado em 11 de novembro, o aniversário do armistício que encerrou a Primeira Guerra Mundial.",
     history:
-      "A data tem sido observada no Canadá desde 1919 e é um feriado statutory federal.",
+      "A data tem sido observada no Canadá desde 1919 e é um feriado legal federal.",
     planning:
       "Cerimônias são realizadas em todo o país, e muitas empresas e escolas observam um momento de silêncio às 11h.",
   },
@@ -250,7 +250,7 @@ export const HOLIDAY_CONTENT: Record<string, HolidayContent> = {
     history:
       "A data tem sido marcada desde o início do século 19 e tornou-se um feriado público nacional em 1994.",
     planning:
-      "Oficinas governamentais e muitas empresas fecham. Quando 26 de janeiro cai em fim de semana, o feriado observado muda para o segunda-feira seguinte.",
+      "Repartições governamentais e muitas empresas fecham. Quando 26 de janeiro cai em fim de semana, o feriado observado muda para a segunda-feira seguinte.",
   },
   "anzac-day": {
     summary:
@@ -264,9 +264,9 @@ export const HOLIDAY_CONTENT: Record<string, HolidayContent> = {
   },
   "kings-birthday": {
     summary:
-      "O Aniversário do Rei é um feriado público na Austrália, observado na segunda-feira do segundo mês de junho nos estados.",
+      "O Aniversário do Rei é um feriado público na Austrália, observado na segunda segunda-feira de junho nos estados.",
     about:
-      "O Aniversário do Rei homenageia o monarca britânico reinante e é um feriado público na Austrália. A maioria dos estados o observa na segunda-feira do segundo mês de junho, enquanto a Austrália Ocidental e o Queensland usam datas diferentes.",
+      "O Aniversário do Rei homenageia o monarca britânico reinante e é um feriado público na Austrália. A maioria dos estados o observa na segunda segunda-feira de junho, enquanto a Austrália Ocidental e o Queensland usam datas diferentes.",
     history:
       "O feriado era anteriormente conhecido como Aniversário da Rainha e foi renomeado após o Rei Carlos III ascender ao trono em 2022.",
     planning:
@@ -290,7 +290,7 @@ export const HOLIDAY_CONTENT: Record<string, HolidayContent> = {
     history:
       "A data tem sido observada desde 1945, com uma breve interrupção no final da década de 1950 e 1960.",
     planning:
-      "Oficinas governamentais e muitas empresas fecham. Cerimônias são realizadas em Paris e outras cidades.",
+      "Repartições governamentais e muitas empresas fecham. Cerimônias são realizadas em Paris e outras cidades.",
   },
   "ascension-day": {
     summary:
@@ -304,9 +304,9 @@ export const HOLIDAY_CONTENT: Record<string, HolidayContent> = {
   },
   "whit-monday": {
     summary:
-      "O Whit Monday é a segunda-feira após a Pentecostes e um feriado público em França e Alemanha.",
+      "A Segunda-feira de Pentecostes é a segunda-feira após Pentecostes e um feriado público na França e na Alemanha.",
     about:
-      "O Whit Monday segue a Pentecostes, que cai 49 dias após o Domingo de Páscoa. É um feriado público em França e Alemanha.",
+      "A Segunda-feira de Pentecostes vem depois de Pentecostes, que cai 49 dias após o Domingo de Páscoa. É um feriado público na França e na Alemanha.",
     history:
       "A data faz parte do ciclo móvel da Páscoa e tem sido observada desde a igreja cristã primitiva.",
     planning:
@@ -319,7 +319,7 @@ export const HOLIDAY_CONTENT: Record<string, HolidayContent> = {
     history:
       "A data tornou-se um feriado nacional em 1880, quase um século após o evento que comemora.",
     planning:
-      "Oficinas governamentais e muitas empresas fecham. Desfiles militares e fogos de artifício são realizados em todo o país.",
+      "Repartições governamentais e muitas empresas fecham. Desfiles militares e fogos de artifício são realizados em todo o país.",
   },
   "assumption-day": {
     summary:
@@ -339,7 +339,7 @@ export const HOLIDAY_CONTENT: Record<string, HolidayContent> = {
     history:
       "A data foi estabelecida na igreja ocidental no século oito.",
     planning:
-      "Oficinas governamentais e muitas empresas fecham. Cemitérios e igrejas ficam movimentados, e o transporte público pode operar com horário de feriado.",
+      "Repartições governamentais e muitas empresas fecham. Cemitérios e igrejas ficam movimentados, e o transporte público pode operar com horário de feriado.",
   },
   "armistice-day": {
     summary:
@@ -369,7 +369,7 @@ export const HOLIDAY_CONTENT: Record<string, HolidayContent> = {
     history:
       "A data foi escolhida para marcar a adesão formal da República Democrática Alemã à República Federal da Alemanha.",
     planning:
-      "Oficinas governamentais e muitas empresas fecham. Celebrações são realizadas em uma cidade diferente da Alemanha a cada ano.",
+      "Repartições governamentais e muitas empresas fecham. Celebrações são realizadas em uma cidade diferente da Alemanha a cada ano.",
   },
   "st-stephens-day": {
     summary:
@@ -389,7 +389,7 @@ export const HOLIDAY_CONTENT: Record<string, HolidayContent> = {
     history:
       "A data tem sido celebrada desde a igreja cristã primitiva e permanece um feriado majoritário na Itália e outros países.",
     planning:
-      "Oficinas governamentais e muitas empresas fecham. Crianças frequentemente recebem pequenos presentes, e o transporte público pode operar com horário de feriado.",
+      "Repartições governamentais e muitas empresas fecham. Crianças frequentemente recebem pequenos presentes, e o transporte público pode operar com horário de feriado.",
   },
   "liberation-day": {
     summary:
@@ -399,7 +399,7 @@ export const HOLIDAY_CONTENT: Record<string, HolidayContent> = {
     history:
       "A data foi estabelecida em 1946 e tem sido um feriado nacional desde então.",
     planning:
-      "Oficinas governamentais e muitas empresas fecham. Cerimônias e desfiles são realizados em todo o país.",
+      "Repartições governamentais e muitas empresas fecham. Cerimônias e desfiles são realizados em todo o país.",
   },
   "labor-day-it": {
     summary:
@@ -419,7 +419,7 @@ export const HOLIDAY_CONTENT: Record<string, HolidayContent> = {
     history:
       "A data foi estabelecida em 1948 e é celebrada com desfile militar em Roma.",
     planning:
-      "Oficinas governamentais e muitas empresas fecham. Os principais eventos ocorrem em Roma ao longo da Via dei Fori Imperiali.",
+      "Repartições governamentais e muitas empresas fecham. Os principais eventos ocorrem em Roma ao longo da Via dei Fori Imperiali.",
   },
   ferragosto: {
     summary:
@@ -449,7 +449,7 @@ export const HOLIDAY_CONTENT: Record<string, HolidayContent> = {
     history:
       "O festival tem raízes antigas e é observado com jejum, vigílias noturnas e visitas a templos.",
     planning:
-      "Oficinas governamentais e muitas empresas fecham em estados onde é um feriado gazetted. Multidões de templos são pesadas, especialmente na parte da tarde.",
+      "Repartições governamentais e muitas empresas fecham em estados onde é um feriado gazetted. Multidões de templos são pesadas, especialmente na parte da tarde.",
   },
   holi: {
     summary:
@@ -469,7 +469,7 @@ export const HOLIDAY_CONTENT: Record<string, HolidayContent> = {
     history:
       "O festival tem sido celebrado desde o tempo do Profeta Muhammad e é uma das duas grandes festas islâmicas.",
     planning:
-      "Oficinas governamentais e muitas empresas fecham. A data pode ser confirmada apenas pouco antes do feriado, pois depende da visão da lua.",
+      "Repartições governamentais e muitas empresas fecham. A data pode ser confirmada apenas pouco antes do feriado, pois depende da visão da lua.",
   },
   "mahavir-jayanti": {
     summary:
@@ -489,7 +489,7 @@ export const HOLIDAY_CONTENT: Record<string, HolidayContent> = {
     history:
       "O festival tem sido observado por comunidades budistas há mais de dois milênios.",
     planning:
-      "Oficinas governamentais e muitas empresas fecham. Templos e mosteiros budistas realizam serviços especiais.",
+      "Repartições governamentais e muitas empresas fecham. Templos e mosteiros budistas realizam serviços especiais.",
   },
   bakrid: {
     summary:
@@ -499,7 +499,7 @@ export const HOLIDAY_CONTENT: Record<string, HolidayContent> = {
     history:
       "O festival é um dos dois grandes feriados islâmicos e é celebrado com orações, caridade e refeições compartilhadas.",
     planning:
-      "Oficinas governamentais e muitas empresas fecham. A data é confirmada pela visão da lua e pode variar por região.",
+      "Repartições governamentais e muitas empresas fecham. A data é confirmada pela visão da lua e pode variar por região.",
   },
   muharram: {
     summary:
@@ -509,7 +509,7 @@ export const HOLIDAY_CONTENT: Record<string, HolidayContent> = {
     history:
       "A observância comemora a Batalha de Karbala e tem sido marcada por séculos.",
     planning:
-      "Oficinas governamentais e muitas empresas fecham. Procissões e reuniões de luto são comuns em algumas comunidades.",
+      "Repartições governamentais e muitas empresas fecham. Procissões e reuniões de luto são comuns em algumas comunidades.",
   },
   "independence-day-in": {
     summary:
@@ -519,7 +519,7 @@ export const HOLIDAY_CONTENT: Record<string, HolidayContent> = {
     history:
       "A data foi marcada pelo discurso 'Tryst with Destiny' de Jawaharlal Nehru e tem sido celebrada anualmente desde 1947.",
     planning:
-      "Oficinas governamentais, escolas e muitas empresas fecham. O primeiro-ministro da Índia aborda a nação do Forte Vermelho em Nova Délhi.",
+      "Repartições governamentais, escolas e muitas empresas fecham. O primeiro-ministro da Índia aborda a nação do Forte Vermelho em Nova Délhi.",
   },
   janmashtami: {
     summary:
@@ -539,17 +539,17 @@ export const HOLIDAY_CONTENT: Record<string, HolidayContent> = {
     history:
       "A observância tem sido parte da tradição islâmica por séculos e é marcada com orações e procissões.",
     planning:
-      "Oficinas governamentais e muitas empresas fecham. A data depende do calendário islâmico e da visão da lua.",
+      "Repartições governamentais e muitas empresas fecham. A data depende do calendário islâmico e da visão da lua.",
   },
   "gandhi-jayanti": {
     summary:
       "Gandhi Jayanti celebra o nascimento de Mahatma Gandhi em 2 de outubro.",
     about:
-      "Gandhi Jayanti homenageia o nascimento de Mahatma Gandhi, líder do movimento de independência da Índia. É um feriado público nacional e também é observado como o Internacional Day of Non-Violence.",
+      "Gandhi Jayanti homenageia o nascimento de Mahatma Gandhi, líder do movimento de independência da Índia. É um feriado público nacional e também é observado como o Dia Internacional da Não-Violência.",
     history:
       "A data tem sido observada desde 1948, o ano após a independência da Índia.",
     planning:
-      "Oficinas governamentais, escolas e muitas empresas fecham. Reuniões de oração e eventos commemorativos são realizados em todo o país.",
+      "Repartições governamentais, escolas e muitas empresas fecham. Reuniões de oração e eventos comemorativos são realizados em todo o país.",
   },
   dussehra: {
     summary:
@@ -603,8 +603,8 @@ export function getHolidayContent(rule: HolidayRuleDefinition): HolidayContent {
 
   const country = COUNTRIES[rule.country];
   return {
-    summary: `${rule.name} is a public holiday in ${country.name}.`,
-    about: `${rule.name} is observed as a public holiday in ${country.name}. The date and weekday change from year to year according to the holiday's calendar rule.`,
-    planning: `Because ${rule.name} is a public holiday, government offices, banks and many businesses may close or run reduced hours. Check local opening times before making plans.`,
+    summary: `${rule.name} é um feriado público em ${country.name}.`,
+    about: `${rule.name} é observado como um feriado público em ${country.name}. A data e o dia da semana mudam de ano para ano de acordo com a regra do calendário do feriado.`,
+    planning: `Devido a ${rule.name} ser um feriado público, escritórios governamentais, bancos e muitos negócios podem fechar ou operar com horários reduzidos. Verifique os horários de funcionamento locais antes de planejar.`,
   };
 }

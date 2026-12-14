@@ -11,51 +11,46 @@ export type ISODate = string;
 const MS_PER_DAY = 86_400_000;
 
 export const MONTH_NAMES = [
-  "January",
-  "February",
-  "March",
-  "April",
-  "May",
-  "June",
-  "July",
-  "August",
-  "September",
-  "October",
-  "November",
-  "December",
+  "janeiro",
+  "fevereiro",
+  "março",
+  "abril",
+  "maio",
+  "junho",
+  "julho",
+  "agosto",
+  "setembro",
+  "outubro",
+  "novembro",
+  "dezembro",
+] as const;
+
+export const MONTH_NAMES_SHORT = [
+  "jan",
+  "fev",
+  "mar",
+  "abr",
+  "mai",
+  "jun",
+  "jul",
+  "ago",
+  "set",
+  "out",
+  "nov",
+  "dez",
 ] as const;
 
 export const WEEKDAY_NAMES = [
-  "Sunday",
-  "Monday",
-  "Tuesday",
-  "Wednesday",
-  "Thursday",
-  "Friday",
-  "Saturday",
+  "domingo",
+  "segunda-feira",
+  "terça-feira",
+  "quarta-feira",
+  "quinta-feira",
+  "sexta-feira",
+  "sábado",
 ] as const;
 
-export const WEEKDAY_SHORT = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"] as const;
-
-const LONG_DATE_FORMATTER = new Intl.DateTimeFormat("en-US", {
-  month: "long",
-  day: "numeric",
-  year: "numeric",
-  timeZone: "UTC",
-});
-
-const SHORT_DATE_FORMATTER = new Intl.DateTimeFormat("en-US", {
-  month: "short",
-  day: "numeric",
-  year: "numeric",
-  timeZone: "UTC",
-});
-
-const MONTH_DAY_FORMATTER = new Intl.DateTimeFormat("en-US", {
-  month: "long",
-  day: "numeric",
-  timeZone: "UTC",
-});
+export const WEEKDAY_SHORT = ["dom", "seg", "ter", "qua", "qui", "sex", "sáb"] as const;
 
 function pad2(value: number): string {
   return String(value).padStart(2, "0");
@@ -215,15 +210,18 @@ export function isoWeekNumber(iso: ISODate): number {
 }
 
 export function formatDateLong(iso: ISODate): string {
-  return LONG_DATE_FORMATTER.format(parseISODate(iso));
+  const date = parseISODate(iso);
+  return `${date.getUTCDate()} de ${MONTH_NAMES[date.getUTCMonth()]} de ${date.getUTCFullYear()}`;
 }
 
 export function formatDateShort(iso: ISODate): string {
-  return SHORT_DATE_FORMATTER.format(parseISODate(iso));
+  const date = parseISODate(iso);
+  return `${date.getUTCDate()} ${MONTH_NAMES_SHORT[date.getUTCMonth()]} ${date.getUTCFullYear()}`;
 }
 
 export function formatMonthDay(iso: ISODate): string {
-  return MONTH_DAY_FORMATTER.format(parseISODate(iso));
+  const date = parseISODate(iso);
+  return `${date.getUTCDate()} de ${MONTH_NAMES[date.getUTCMonth()]}`;
 }
 
 export function formatWeekday(iso: ISODate): string {
@@ -306,13 +304,13 @@ export function breakdownCalendarDuration(
 export function formatDurationBreakdown(parts: DurationBreakdown): string {
   const chunks: string[] = [];
   if (parts.years > 0) {
-    chunks.push(`${parts.years} ${parts.years === 1 ? "year" : "years"}`);
+    chunks.push(`${parts.years} ${parts.years === 1 ? "ano" : "anos"}`);
   }
   if (parts.months > 0) {
-    chunks.push(`${parts.months} ${parts.months === 1 ? "month" : "months"}`);
+    chunks.push(`${parts.months} ${parts.months === 1 ? "mês" : "meses"}`);
   }
   if (parts.days > 0 || chunks.length === 0) {
-    chunks.push(`${parts.days} ${parts.days === 1 ? "day" : "days"}`);
+    chunks.push(`${parts.days} ${parts.days === 1 ? "dia" : "dias"}`);
   }
   return chunks.join(", ");
 }

@@ -11,488 +11,488 @@ export const SHARED_HOLIDAY_CONTENT: Record<string, HolidayContent> = {
   /* ---------------- New Year's Day (BR, US, GB, CA, AU, FR, DE, IT) ---------------- */
   "br:new-years-day": {
     summary:
-      "Confraternização Nacional em 1º de janeiro é um feriado federal no Brasil. Live countdown, next five years of dates and Brazilian observed rules.",
+      "Confraternização Nacional em 1º de janeiro é um feriado federal no Brasil. Contagem regressiva ao vivo, datas dos próximos cinco anos e regras de observância brasileiras.",
     about:
-      "No Brasil, a Confraternização Nacional em 1º de janeiro marca o início do ano civil e é um dos feriários nacionais estabelecidos. Agências federais, o Correio Brasileiro e principais instituições financeiras fecham para o dia.",
+      "No Brasil, a Confraternização Nacional em 1º de janeiro marca o início do ano civil e é um dos feriados nacionais estabelecidos. Agências federais, o Correio Brasileiro e as principais instituições financeiras fecham no dia.",
     history:
       "1º de janeiro foi designado como feriado nacional ao longo do período republicano do Brasil, consolidando a data como início oficial do ano civil em todo o território nacional.",
     observance:
-      "Embrulho federal: se 1º de janeiro cair em sábado, escritórios federais fecham na sexta-feira anterior (31 de dezembro); se cair em domingo, fecham na segunda-feira seguinte (2 de janeiro). Empresas privadas e varejistas frequentemente permanecem abertas no Dia de Confraternização enquanto bancos e tribunais permanecem fechados.",
+      "Regra federal: se 1º de janeiro cair em sábado, os órgãos federais fecham na sexta-feira anterior (31 de dezembro); se cair em domingo, fecham na segunda-feira seguinte (2 de janeiro). Empresas privadas e varejistas costumam abrir no feriado, enquanto bancos e tribunais ficam fechados.",
     planning:
-      "Como escritórios federais e transferências do Sistema de Liquidação e Custódio (ACH) do Brasil pausam em 1º de janeiro (ou seu weekday observado no Brasil), pagamentos de folha de pagamento e liquidações de wire frequentemente compensam um dia útil depois.",
+      "Como os órgãos federais e as transferências do sistema de compensação bancária pausam em 1º de janeiro (ou na data observada), folhas de pagamento e liquidações de transferências costumam compensar um dia útil depois.",
   },
   "us:new-years-day": {
     summary:
-      "New Year's Day on January 1 is a US federal holiday. Live countdown, next five years of dates and US observed weekday rules.",
+      "O Dia de Ano Novo, em 1º de janeiro, é um feriado federal dos EUA. Contagem regressiva ao vivo, datas dos próximos cinco anos e regras de observância americanas.",
     about:
-      "In the United States, New Year's Day on January 1 opens the civil year on January 1 and is one of eleven federal holidays established under Title 5 of the U.S. Code. Federal agencies, the US Postal Service, and major financial exchanges close for the day.",
+      "Nos Estados Unidos, o Dia de Ano Novo em 1º de janeiro abre o ano civil e é um dos onze feriados federais previstos no Título 5 do Código dos EUA. Agências federais, o Serviço Postal e as principais bolsas de valores fecham no dia.",
     history:
-      "Congress designated January 1 as a federal holiday for District of Columbia workers in 1870 and extended it nationwide in 1885. Modern US traditions center on Times Square in New York City, college football bowl games, and the Rose Parade in Pasadena.",
+      "O Congresso designou 1º de janeiro como feriado federal para trabalhadores do Distrito de Colúmbia em 1870 e estendeu o feriado a todo o país em 1885. As tradições modernas incluem a Times Square em Nova York, os jogos de futebol universitário e o desfile das Rosas em Pasadena.",
     observance:
-      "Under US federal observance rules, if January 1 falls on a Saturday, federal offices close on Friday, December 31; if it falls on a Sunday, offices close on Monday, January 2. Private employers and retail chains often remain open on New Year's Day while banks and courts stay closed.",
+      "Pelas regras federais, se 1º de janeiro cair em sábado, os órgãos federais fecham na sexta-feira, 31 de dezembro; se cair em domingo, fecham na segunda-feira, 2 de janeiro. Empregadores privados e redes de varejo costumam abrir no feriado, enquanto bancos e tribunais ficam fechados.",
     planning:
-      "Because federal offices and Automated Clearing House (ACH) bank transfers pause on January 1 (or its US observed weekday), payroll runs and wire settlements around year-end frequently clear one business day later.",
+      "Como os órgãos federais e as transferências bancárias do sistema ACH pausam em 1º de janeiro (ou na data observada), folhas de pagamento e liquidações de transferências no fim do ano costumam compensar um dia útil depois.",
   },
   "gb:new-years-day": {
     summary:
-      "New Year's Day on January 1 is a UK bank holiday. Live countdown, five-year calendar and UK substitute-day rules.",
+      "O Dia de Ano Novo, em 1º de janeiro, é um feriado bancário no Reino Unido. Contagem regressiva ao vivo, calendário de cinco anos e regras britânicas de substituição.",
     about:
-      "In the United Kingdom, New Year's Day on January 1 is a statutory bank holiday across England, Wales, Scotland, and Northern Ireland. High-street banks, government departments, and the London Stock Exchange remain closed.",
+      "No Reino Unido, o Dia de Ano Novo em 1º de janeiro é um feriado bancário legal na Inglaterra, no País de Gales, na Escócia e na Irlanda do Norte. Bancos, departamentos do governo e a Bolsa de Londres fecham.",
     history:
-      "New Year's Day became a bank holiday in Scotland under the Bank Holidays Act 1871 and was added for England, Wales, and Northern Ireland in 1974 by royal proclamation under the Banking and Financial Dealings Act 1971.",
+      "O Dia de Ano Novo tornou-se feriado bancário na Escócia com o Bank Holidays Act de 1871 e foi acrescentado à Inglaterra, ao País de Gales e à Irlanda do Norte em 1974 por proclamação real, sob o Banking and Financial Dealings Act de 1971.",
     observance:
-      "When January 1 falls on a Saturday or Sunday in the UK, a substitute bank holiday is moved to the following Monday. In Scotland, January 2 is also a separate bank holiday (moved to Tuesday if January 1 or 2 clashes with a weekend) as part of Hogmanay celebrations.",
+      "Quando 1º de janeiro cai em sábado ou domingo no Reino Unido, o feriado bancário é transferido para a segunda-feira seguinte. Na Escócia, 2 de janeiro também é um feriado bancário separado (movido para terça-feira quando 1º ou 2 de janeiro colidem com o fim de semana), como parte das comemorações do Hogmanay.",
     planning:
-      "UK rail networks and London Underground frequently run reduced Sunday-style timetables on January 1, and BACS/CHAPS clearing does not process until the next working day.",
+      "Trens britânicos e o metrô de Londres costumam operar com horários reduzidos de domingo em 1º de janeiro, e a compensação BACS/CHAPS só processa no próximo dia útil.",
   },
   "ca:new-years-day": {
     summary:
-      "New Year's Day on January 1 is a Canadian statutory holiday. Live countdown, five-year dates and federal observed rules.",
+      "O Dia de Ano Novo, em 1º de janeiro, é um feriado legal no Canadá. Contagem regressiva ao vivo, datas de cinco anos e regras federais de observância.",
     about:
-      "In Canada, New Year's Day on January 1 is a nationwide statutory holiday recognised under the Canada Labour Code as well as every provincial and territorial employment act.",
+      "No Canadá, o Dia de Ano Novo em 1º de janeiro é um feriado legal nacional reconhecido pelo Código do Trabalho do Canadá e por todas as leis de emprego provinciais e territoriais.",
     history:
-      "Celebrated as Jour de l'An in Quebec and New Year's Day across English-speaking provinces, January 1 has been anchored in Canadian federal statute since Confederation in 1867, carrying over earlier British North American customs.",
+      "Celebrado como Jour de l'An no Quebec e como New Year's Day nas províncias de língua inglesa, 1º de janeiro está na legislação federal canadense desde a Confederação, em 1867, herdando costumes britânicos anteriores.",
     observance:
-      "For federally regulated workplaces in Canada, when January 1 falls on a Saturday or Sunday, employees receive a paid holiday on the preceding Friday or following Monday (typically Monday in banking and civil service schedules). Provincial rules determine whether private-sector staff take Monday off in lieu.",
+      "Para os locais de trabalho de jurisdição federal no Canadá, quando 1º de janeiro cai em sábado ou domingo, o empregado recebe o feriado remunerado na sexta-feira anterior ou na segunda-feira seguinte (normalmente segunda-feira nos calendários bancários e do funcionalismo). As regras provinciais definem se o setor privado folga na segunda-feira.",
     planning:
-      "Government offices, Canada Post, and Canadian chartered banks close on January 1 (and on the Monday substitute day for clearing), while major urban transit agencies run holiday schedules.",
+      "Repartições do governo, os Correios do Canadá e os bancos canadenses fecham em 1º de janeiro (e na data substituta de segunda-feira para compensação), enquanto as principais empresas de transporte público operam com horários de feriado.",
   },
   "au:new-years-day": {
     summary:
-      "New Year's Day on January 1 is an Australian national public holiday. Live countdown, next five years and state substitute rules.",
+      "O Dia de Ano Novo, em 1º de janeiro, é um feriado público nacional na Austrália. Contagem regressiva ao vivo, próximos cinco anos e regras estaduais de substituição.",
     about:
-      "In Australia, New Year's Day is a nationwide public holiday marked in mid-summer across all eight states and territories, under the Fair Work Act's National Employment Standards.",
+      "Na Austrália, o Dia de Ano Novo é um feriado público nacional comemorado no auge do verão nos oito estados e territórios, sob o Fair Work Act e as Normas Nacionais de Emprego.",
     history:
-      "January 1 carries extra historical significance in Australia because the Commonwealth of Australia was officially inaugurated on January 1, 1901, when the six colonies federated.",
+      "1º de janeiro tem significado histórico extra na Austrália porque a Comunidade da Austrália foi oficialmente inaugurada em 1º de janeiro de 1901, quando as seis colônias se federaram.",
     observance:
-      "Across Australian states and territories, when New Year's Day falls on a Saturday or Sunday, an additional or substitute public holiday is declared on Monday, January 2 or January 3—though exact penalty-rate rules for working on the actual January 1 versus Monday differ between New South Wales, Victoria, and Western Australia.",
+      "Nos estados e territórios australianos, quando o Dia de Ano Novo cai em sábado ou domingo, um feriado público adicional ou substituto é declarado na segunda-feira, 2 ou 3 de janeiro. As regras exatas de adicional por trabalho no dia real ou na segunda-feira variam entre Nova Gales do Sul, Victoria e Austrália Ocidental.",
     planning:
-      "Expect summer beach crowds, Sydney Harbour clean-up traffic, and restricted retail trading hours in states like South Australia and Western Australia alongside full bank and government closures.",
+      "Espere praias cheias de verão e horários restritos de comércio em estados como Austrália do Sul e Austrália Ocidental, além do fechamento total de bancos e repartições públicas.",
   },
   "fr:new-years-day": {
     summary:
-      "New Year's Day (Jour de l'An) on January 1 is a French public holiday. Live countdown and the next five years of dates.",
+      "O Jour de l'An, em 1º de janeiro, é um feriado público na França. Contagem regressiva ao vivo e as datas dos próximos cinco anos.",
     about:
-      "In France, January 1—known locally as Jour de l'An—is one of the eleven statutory public holidays (jours fériés) defined in Article L3133-1 of the French Labour Code (Code du travail).",
+      "Na França, 1º de janeiro — conhecido localmente como Jour de l'An — é um dos onze feriados públicos (jours fériés) definidos no Artigo L3133-1 do Código do Trabalho francês.",
     history:
-      "France formally standardized January 1 as the start of the civil year under the Edict of Roussillon issued by King Charles IX in 1564, long before the Gregorian reform.",
+      "A França padronizou formalmente 1º de janeiro como início do ano civil com o Édito de Roussillon, emitido pelo rei Carlos IX em 1564, muito antes da reforma gregoriana.",
     observance:
-      "French labour law does not shift Jour de l'An onto Monday when January 1 falls on a Saturday or Sunday. Because it falls during the school Christmas holidays (vacances de Noël), schools remain closed regardless of the weekday.",
+      "A legislação trabalhista francesa não transfere o Jour de l'An para a segunda-feira quando 1º de janeiro cai em sábado ou domingo. Como a data cai nas férias escolares de Natal (vacances de Noël), as escolas ficam fechadas independentemente do dia da semana.",
     planning:
-      "French town halls, prefectures, post offices (La Poste), and most neighbourhood bakeries or supermarkets close on January 1, and SNCF intercity trains operate a lighter holiday timetable.",
+      "Prefeituras, postos de correio (La Poste) e a maioria das padarias e supermercados fecham em 1º de janeiro, e os trens interurbanos da SNCF operam com horários reduzidos de feriado.",
   },
   "de:new-years-day": {
     summary:
-      "New Year's Day (Neujahr) on January 1 is a German federal holiday. Live countdown and five-year calendar for Germany.",
+      "O Neujahr, em 1º de janeiro, é um feriado federal na Alemanha. Contagem regressiva ao vivo e calendário de cinco anos para a Alemanha.",
     about:
-      "In Germany, Neujahr on January 1 is a legal public holiday across all sixteen federal states (Bundesländer), governed by each state's holiday statute (Feiertagsgesetz).",
+      "Na Alemanha, o Neujahr em 1º de janeiro é feriado público legal nos dezesseis estados federais (Bundesländer), regido pela lei de feriados (Feiertagsgesetz) de cada estado.",
     history:
-      "January 1 was established uniformly across German territories alongside the Gregorian calendar and later codified in modern state holiday laws following 1949, following Silvester celebrations on December 31.",
+      "1º de janeiro foi estabelecido de forma uniforme nos territórios alemães junto com o calendário gregoriano e depois codificado nas leis estaduais modernas após 1949, após as comemorações de Silvester em 31 de dezembro.",
     observance:
-      "German law never moves Neujahr to a Monday when January 1 falls on a weekend. Retail stores and supermarkets are required to close under state shop-closing laws (Ladenöffnungsgesetze), aside from exemptions at major train stations and airports.",
+      "A lei alemã nunca transfere o Neujahr para uma segunda-feira quando 1º de janeiro cai em fim de semana. Lojas e supermercados são obrigados a fechar pelas leis estaduais de fechamento do comércio, exceto em estações de trem e aeroportos.",
     planning:
-      "In Germany, plan grocery shopping before December 31 evening, as supermarkets close early on Silvester and stay shut throughout January 1.",
+      "Na Alemanha, faça compras antes da noite de 31 de dezembro: os supermercados fecham cedo no Silvester e permanecem fechados durante todo o dia 1º de janeiro.",
   },
   "it:new-years-day": {
     summary:
-      "New Year's Day (Capodanno) on January 1 is an Italian national holiday. Live countdown and next five years of dates for Italy.",
+      "O Capodanno, em 1º de janeiro, é um feriado nacional na Itália. Contagem regressiva ao vivo e datas dos próximos cinco anos para a Itália.",
     about:
-      "In Italy, January 1 is celebrated as Capodanno and recognised nationwide as a civil public holiday under Law 260 of 1949, bridging New Year's Eve (San Silvestro) and the Epiphany season.",
+      "Na Itália, 1º de janeiro é celebrado como Capodanno e reconhecido em todo o país como feriado civil público pela Lei 260 de 1949, unindo a véspera de Ano Novo (San Silvestro) à temporada da Epifania.",
     history:
-      "Continuing the Roman calendar's choice of January 1—when new consuls took office—modern Italy keeps Capodanno as a day of family lunches, traditional lentil dishes, and municipal concerts.",
+      "Continuando a escolha do calendário romano para 1º de janeiro — quando os novos cônsules assumiam — a Itália moderna mantém o Capodanno como dia de almoços em família, pratos tradicionais com lentilha e concertos municipais.",
     observance:
-      "Italy does not grant a substitute Monday off when Capodanno falls on Saturday or Sunday, so working-day reductions only apply when January 1 lands between Monday and Friday.",
+      "A Itália não concede segunda-feira substituta quando o Capodanno cai em sábado ou domingo, então a redução de dias úteis só ocorre quando 1º de janeiro cai entre segunda e sexta-feira.",
     planning:
-      "Government offices, banks, schools, and most retail shops close across Italy on January 1, while some state museums participate in free or holiday-hour cultural openings.",
+      "Repartições do governo, bancos, escolas e a maioria das lojas fecham em toda a Itália em 1º de janeiro, enquanto alguns museus estaduais abrem gratuitamente ou com horário de feriado.",
   },
 
   /* ---------------- Christmas Day (BR, US, GB, CA, AU, FR, DE, IT, IN) ---------------- */
   "br:christmas": {
     summary:
-      "Natal em 25 de dezembro é um feriado federal no Brasil. Live countdown, next five years of dates and Brazilian observed rules.",
+      "Natal em 25 de dezembro é um feriado federal no Brasil. Contagem regressiva ao vivo, datas dos próximos cinco anos e regras de observância brasileiras.",
     about:
       "No Brasil, o Natal em 25 de dezembro é um feriado federal marcado por celebrações religiosas e reuniões familiares em todo o país.",
     history:
-      "25 de dezembro tornou-se um feriado federal brasileiro em 1870 quando o Congresso legislanou designando Natal, Confraternização Nacional, Independência do Brasil e Thanksgiving como dias de pagamento para trabalhadores federais em Brasília.",
+      "25 de dezembro tornou-se feriado federal brasileiro em 1870, quando o Congresso legislou designando Natal, Confraternização Nacional, Independência do Brasil e Ação de Graças como dias de pagamento para trabalhadores federais em Brasília.",
     observance:
-      "Quando 25 de dezembro cai em sábado no Brasil, o governo federal observa o Natal em 24 de dezembro; quando cai em domingo, o feriado moves para segunda-feira, 26 de dezembro. A Bolsa de Valores de Brasil e a B3 fecham na data federal observada.",
+      "Quando 25 de dezembro cai em sábado no Brasil, o governo federal observa o Natal em 24 de dezembro; quando cai em domingo, o feriado passa para segunda-feira, 26 de dezembro. A B3 e a Bolsa de Valores do Brasil fecham na data federal observada.",
     planning:
-      "Quase todas as lojas varejistas, cadeias de supermercado, bancos e transportadoras de parcelas do Brasil param as operações em 25 de dezembro, com horas reduzidas em véspera de Natal.",
+      "Quase todas as lojas varejistas, redes de supermercado, bancos e transportadoras de encomendas do Brasil param as operações em 25 de dezembro, com horários reduzidos na véspera de Natal.",
   },
   "us:christmas": {
     summary:
-      "Christmas Day on December 25 is a US federal holiday. Live countdown, next five years of dates and US observed rules.",
+      "O Natal, em 25 de dezembro, é um feriado federal dos EUA. Contagem regressiva ao vivo, datas dos próximos cinco anos e regras de observância americanas.",
     about:
-      "In the United States, Christmas Day on December 25 is one of the eleven federal public holidays, marked nationwide across both religious services and secular family gatherings.",
+      "Nos Estados Unidos, o Natal em 25 de dezembro é um dos onze feriados públicos federais, marcado em todo o país por cultos religiosos e reuniões familiares.",
     history:
-      "December 25 became a US federal holiday in 1870 when Congress passed legislation designating Christmas, New Year's Day, Independence Day, and Thanksgiving as paid days off for federal workers in Washington, D.C.",
+      "25 de dezembro tornou-se feriado federal dos EUA em 1870, quando o Congresso aprovou lei designando Natal, Ano Novo, Dia da Independência e Ação de Graças como dias pagos de folga para os servidores federais de Washington, D.C.",
     observance:
-      "When December 25 falls on a Saturday in the US, the federal government observes Christmas on Friday, December 24; when it falls on a Sunday, the federal holiday moves to Monday, December 26. The New York Stock Exchange and Nasdaq close on the observed federal date.",
+      "Quando 25 de dezembro cai em sábado nos EUA, o governo federal observa o Natal na sexta-feira, 24 de dezembro; quando cai em domingo, o feriado federal passa para segunda-feira, 26 de dezembro. A Bolsa de Nova York e a Nasdaq fecham na data federal observada.",
     planning:
-      "Nearly all US retail stores, grocery chains, banks, and parcel carriers halt operations on December 25, with reduced hours on Christmas Eve.",
+      "Quase todas as lojas, redes de supermercado, bancos e transportadoras dos EUA interrompem as operações em 25 de dezembro, com horários reduzidos na véspera.",
   },
   "gb:christmas": {
     summary:
-      "Christmas Day on December 25 is a UK bank holiday. Live countdown, five-year calendar and UK substitute-day rules.",
+      "O Natal, em 25 de dezembro, é um feriado bancário no Reino Unido. Contagem regressiva ao vivo, calendário de cinco anos e regras britânicas de substituição.",
     about:
-      "In the United Kingdom, Christmas Day on December 25 is a traditional common-law and statutory bank holiday across England, Wales, Scotland, and Northern Ireland.",
+      "No Reino Unido, o Natal em 25 de dezembro é um feriado bancário tradicional e legal na Inglaterra, no País de Gales, na Escócia e na Irlanda do Norte.",
     history:
-      "Under the Bank Holidays Act 1871 and subsequent Banking and Financial Dealings Act 1971, Christmas Day (together with Good Friday) holds special status in England and Wales as a customary public holiday backed by Royal Proclamation whenever weekend substitutions apply.",
+      "Sob o Bank Holidays Act de 1871 e o Banking and Financial Dealings Act de 1971, o Natal (junto com a Sexta-feira Santa) tem status especial na Inglaterra e no País de Gales como feriado público consuetudinário, apoiado por proclamação real quando há substituição de fim de semana.",
     observance:
-      "If Christmas Day lands on Saturday in the UK, Boxing Day lands on Sunday—so Monday, December 27 and Tuesday, December 28 become consecutive substitute bank holidays. If Christmas Day falls on Sunday, Monday, December 26 serves for Boxing Day and Tuesday, December 27 becomes the Christmas substitute bank holiday.",
+      "Se o Natal cair em sábado no Reino Unido, o Boxing Day cai em domingo, e segunda, 27 de dezembro, e terça, 28 de dezembro, tornam-se feriados bancários substitutos consecutivos. Se o Natal cair em domingo, a segunda-feira, 26 de dezembro, serve ao Boxing Day e a terça, 27 de dezembro, torna-se o feriado substituto do Natal.",
     planning:
-      "Most UK rail operators run zero train services on December 25, London Underground shuts down completely, and large shops over 280 square metres in England and Wales are barred from opening by the Christmas Day (Trading) Act 2004.",
+      "A maioria das operadoras ferroviárias britânicas não opera trens em 25 de dezembro, o metrô de Londres fecha por completo e grandes lojas com mais de 280 metros quadrados na Inglaterra e no País de Gales são proibidas de abrir pelo Christmas Day (Trading) Act de 2004.",
   },
   "ca:christmas": {
     summary:
-      "Christmas Day on December 25 is a Canadian statutory holiday. Live countdown, five-year dates and substitute-day rules.",
+      "O Natal, em 25 de dezembro, é um feriado legal no Canadá. Contagem regressiva ao vivo, datas de cinco anos e regras de substituição.",
     about:
-      "In Canada, Christmas Day on December 25 is a universal statutory public holiday across all provinces, territories, and federally regulated industries.",
+      "No Canadá, o Natal em 25 de dezembro é um feriado público legal universal em todas as províncias, territórios e setores de jurisdição federal.",
     history:
-      "Established in Canadian statutory law since the 19th century, December 25 is followed by Boxing Day on December 26, forming a two-day holiday period in federal workplaces and Ontario.",
+      "Presente na legislação canadense desde o século 19, 25 de dezembro é seguido pelo Boxing Day em 26 de dezembro, formando um período de dois dias de folga em locais de trabalho federais e em Ontário.",
     observance:
-      "Under the Canada Labour Code, when December 25 falls on a Saturday or Sunday, federal employees receive a substitute holiday on the next working day (typically Monday, December 27, pushing Boxing Day observation to Tuesday when both fall on the weekend).",
+      "Pelo Código do Trabalho do Canadá, quando 25 de dezembro cai em sábado ou domingo, os servidores federais recebem um feriado substituto no próximo dia útil (normalmente segunda-feira, 27 de dezembro, deslocando o Boxing Day para terça quando ambos caem no fim de semana).",
     planning:
-      "Canadian chartered banks, federal offices, schools, and nearly all retail outlets close on December 25, with intercity transit running holiday schedules.",
+      "Bancos canadenses, órgãos federais, escolas e quase todas as lojas fecham em 25 de dezembro, e o transporte intermunicipal opera com horários de feriado.",
   },
   "au:christmas": {
     summary:
-      "Christmas Day on December 25 is an Australian national public holiday. Live countdown, five-year dates and substitute rules.",
+      "O Natal, em 25 de dezembro, é um feriado público nacional na Austrália. Contagem regressiva ao vivo, datas de cinco anos e regras de substituição.",
     about:
-      "In Australia, Christmas Day on December 25 is a nationwide public holiday occurring in early summer, recognised under the Fair Work Act across every state and territory.",
+      "Na Austrália, o Natal em 25 de dezembro é um feriado público nacional no início do verão, reconhecido pelo Fair Work Act em todos os estados e territórios.",
     history:
-      "Brought by British settlers in the 18th and 19th centuries, Christmas in Australia evolved distinct summer customs—such as Carols by Candlelight, outdoor barbecues, and seafood lunches—while retaining December 25 statutory protection.",
+      "Trazido pelos colonos britânicos nos séculos 18 e 19, o Natal na Austrália desenvolveu costumes de verão próprios — como os Carols by Candlelight, churrascos ao ar livre e almoços com frutos do mar — mantendo a proteção legal de 25 de dezembro.",
     observance:
-      "When December 25 falls on a Saturday or Sunday in Australia, states declare an additional or substitute Monday/Tuesday public holiday alongside December 25 itself, so employees working December 25 still qualify for public holiday penalty rates in most jurisdictions.",
+      "Quando 25 de dezembro cai em sábado ou domingo na Austrália, os estados declaram um feriado público adicional ou substituto na segunda ou terça-feira, além do dia 25, de modo que quem trabalha em 25 de dezembro ainda recebe o adicional de feriado na maioria das jurisdições.",
     planning:
-      "Major supermarkets and department stores close across Australia on December 25 under restricted trading laws, while major airports and beaches see peak summer holiday travel.",
+      "Grandes supermercados e lojas de departamento fecham em toda a Austrália em 25 de dezembro por leis de comércio restrito, enquanto aeroportos e praias registram o pico das viagens de verão.",
   },
   "fr:christmas": {
     summary:
-      "Christmas Day (Noël) on December 25 is a French public holiday. Live countdown and five-year calendar for France.",
+      "O Natal (Noël), em 25 de dezembro, é um feriado público na França. Contagem regressiva ao vivo e calendário de cinco anos para a França.",
     about:
-      "In France, December 25 is celebrated as Noël and is one of the country's eleven official jours fériés under the French Labour Code.",
+      "Na França, 25 de dezembro é celebrado como Noël e é um dos onze feriados oficiais (jours fériés) do Código do Trabalho francês.",
     history:
-      "French Christmas customs blend Catholic traditions—such as Réveillon dinners on December 24 and midnight Mass—with municipal Christmas markets (marchés de Noël), especially in Alsace.",
+      "Os costumes natalinos franceses misturam tradições católicas — como o jantar de Réveillon em 24 de dezembro e a missa do galo — com mercados de Natal municipais (marchés de Noël), especialmente na Alsácia.",
     observance:
-      "Across mainland France, December 25 never shifts to Monday if it lands on a weekend. In the eastern départements of Bas-Rhin, Haut-Rhin, and Moselle (Alsace-Moselle), December 26 (Saint-Étienne) is also a statutory local holiday.",
+      "Na França continental, 25 de dezembro nunca é transferido para segunda-feira quando cai em fim de semana. Nos departamentos orientais de Baixo Reno, Alto Reno e Mosela (Alsácia-Mosela), 26 de dezembro (Santo Estêvão) também é feriado local previsto em lei.",
     planning:
-      "French public offices, banks, and schools (on winter break) close on December 25, though many bakeries and brasseries open briefly in the morning.",
+      "Órgãos públicos, bancos e escolas francesas (em férias de inverno) fecham em 25 de dezembro, embora muitas padarias e brasseries abram por algumas horas pela manhã.",
   },
   "de:christmas": {
     summary:
-      "Christmas Day (1. Weihnachtstag) on December 25 is a German federal holiday. Live countdown and five-year dates for Germany.",
+      "O Natal (1. Weihnachtstag), em 25 de dezembro, é um feriado federal na Alemanha. Contagem regressiva ao vivo e datas de cinco anos para a Alemanha.",
     about:
-      "In Germany, December 25 is the First Day of Christmas (Erster Weihnachtstag) and is a mandatory statutory holiday in all sixteen federal states.",
+      "Na Alemanha, 25 de dezembro é o Primeiro Dia de Natal (Erster Weihnachtstag) e é feriado legal obrigatório nos dezesseis estados federais.",
     history:
-      "Following Heiligabend (Christmas Eve) on December 24—when gift exchanges and evening family meals typically occur—December 25 and December 26 (Zweiter Weihnachtstag) form two consecutive legal holidays.",
+      "Depois do Heiligabend (véspera de Natal) em 24 de dezembro — quando acontecem a troca de presentes e o jantar em família — 25 e 26 de dezembro (Zweiter Weihnachtstag) formam dois feriados legais consecutivos.",
     observance:
-      "Germany does not assign substitute Mondays if December 25 falls on Saturday or Sunday. Under state shop-closing acts, retail stores remain shut throughout both December 25 and December 26.",
+      "A Alemanha não prevê segunda-feira substituta quando 25 de dezembro cai em sábado ou domingo. Pelas leis estaduais de fechamento do comércio, as lojas permanecem fechadas durante 25 e 26 de dezembro.",
     planning:
-      "Shop early on December 24 before midday/14:00 closing deadlines in Germany, as supermarkets stay closed for two full consecutive days on December 25–26.",
+      "Faça compras em 24 de dezembro antes do meio-dia (ou das 14h, conforme o estado), pois os supermercados ficam fechados por dois dias consecutivos em 25 e 26 de dezembro.",
   },
   "it:christmas": {
     summary:
-      "Christmas Day (Natale) on December 25 is an Italian national holiday. Live countdown and five-year calendar for Italy.",
+      "O Natal (Natale), em 25 de dezembro, é um feriado nacional na Itália. Contagem regressiva ao vivo e calendário de cinco anos para a Itália.",
     about:
-      "In Italy, December 25 is Natale, a national civil and religious holiday recognised across the entire country and followed immediately by Santo Stefano on December 26.",
+      "Na Itália, 25 de dezembro é o Natale, feriado civil e religioso reconhecido em todo o país e seguido imediatamente pelo Santo Stefano, em 26 de dezembro.",
     history:
-      "Italian Christmas traditions date back to early Christian Rome and St. Francis of Assisi's 13th-century nativity scenes (presepi), stretching across a festive season from December 8 through Epiphany on January 6.",
+      "As tradições natalinas italianas remontam à Roma cristã antiga e aos presépios (presepi) de São Francisco de Assis no século 13, estendendo-se por uma temporada festiva de 8 de dezembro até a Epifania, em 6 de janeiro.",
     observance:
-      "Natale remains fixed on December 25 with no Monday substitute day if it falls on a weekend. Most workplaces, banks, and shops stay closed on both December 25 and December 26.",
+      "O Natale permanece fixo em 25 de dezembro, sem segunda-feira substituta quando cai em fim de semana. A maioria dos locais de trabalho, bancos e lojas fica fechada em 25 e 26 de dezembro.",
     planning:
-      "Restaurants often require advance reservations for Christmas lunch in Italy, and local buses and regional Trenitalia lines run reduced holiday timetables.",
+      "Restaurantes na Itália costumam exigir reserva antecipada para o almoço de Natal, e ônibus locais e linhas regionais da Trenitalia operam com horários reduzidos de feriado.",
   },
   "in:christmas": {
     summary:
-      "Christmas Day on December 25 is a gazetted holiday in India. Live countdown, five-year calendar and closure details for India.",
+      "O Natal, em 25 de dezembro, é um feriado oficial na Índia. Contagem regressiva ao vivo, calendário de cinco anos e detalhes de fechamento para a Índia.",
     about:
-      "In India, Christmas Day (Bada Din) on December 25 is a central government gazetted public holiday observed across all states and union territories.",
+      "Na Índia, o Natal (Bada Din) em 25 de dezembro é feriado público oficial do governo central, observado em todos os estados e territórios da união.",
     history:
-      "Christianity has deep historical roots in India—particularly in Kerala, Goa, Mumbai, and the northeastern states—making December 25 one of the country's nationwide religious holidays alongside Hindu, Islamic, Sikh, Jain, and Buddhist observances.",
+      "O cristianismo tem raízes históricas profundas na Índia — especialmente em Kerala, Goa, Mumbai e nos estados do nordeste —, o que faz de 25 de dezembro um dos feriados religiosos nacionais do país, ao lado de observâncias hindus, islâmicas, siques, jainistas e budistas.",
     observance:
-      "Central government offices, courts, schools, and scheduled banks close across India on December 25 without weekend carry-over. In Christian-majority states such as Goa, Mizoram, Meghalaya, and Nagaland, festivities and regional closures often extend across Christmas Eve and December 26.",
+      "Órgãos do governo central, tribunais, escolas e bancos fecham em toda a Índia em 25 de dezembro, sem transferência para o fim de semana. Em estados de maioria cristã como Goa, Mizoram, Meghalaya e Nagaland, as festas e fechamentos regionais costumam se estender pela véspera de Natal e por 26 de dezembro.",
     planning:
-      "While banks and government offices close nationwide on December 25, retail malls, restaurants, and tourist hubs across India generally stay open with extended festive hours.",
+      "Enquanto bancos e órgãos do governo fecham em todo o país em 25 de dezembro, shopping centers, restaurantes e pontos turísticos da Índia geralmente abrem com horários festivos estendidos.",
   },
 
   /* ---------------- Good Friday (GB, CA, AU, DE, IN) ---------------- */
   "gb:good-friday": {
     summary:
-      "Good Friday before Easter Sunday is a UK bank holiday. Live countdown, next five years of dates and UK trading rules.",
+      "A Sexta-feira Santa, antes do Domingo de Páscoa, é um feriado bancário no Reino Unido. Contagem regressiva ao vivo, datas de cinco anos e regras britânicas de comércio.",
     about:
-      "In the United Kingdom, Good Friday is a statutory bank holiday observed two days before Easter Sunday across England, Wales, Scotland, and Northern Ireland.",
+      "No Reino Unido, a Sexta-feira Santa é um feriado bancário legal observado dois dias antes do Domingo de Páscoa na Inglaterra, no País de Gales, na Escócia e na Irlanda do Norte.",
     history:
-      "Historically treated as a common-law holiday alongside Christmas Day in England and Wales, Good Friday was formally listed in the Bank Holidays Act 1871 for Scotland and codified across the UK in the Banking and Financial Dealings Act 1971.",
+      "Historicamente tratada como feriado consuetudinário ao lado do Natal na Inglaterra e no País de Gales, a Sexta-feira Santa foi listada formalmente no Bank Holidays Act de 1871 para a Escócia e codificada em todo o Reino Unido no Banking and Financial Dealings Act de 1971.",
     observance:
-      "Because Good Friday always falls on a Friday in late March or April, it never requires weekend substitution. Together with Easter Monday (except where Easter Monday is omitted in parts of Scotland), it creates a four-day long weekend across England, Wales, and Northern Ireland.",
+      "Como a Sexta-feira Santa sempre cai em uma sexta-feira, entre o fim de março e abril, nunca precisa de substituição de fim de semana. Junto com a Segunda-feira de Páscoa (exceto onde ela não existe em partes da Escócia), forma um fim de semana prolongado de quatro dias na Inglaterra, no País de Gales e na Irlanda do Norte.",
     planning:
-      "UK clearing banks, schools, government offices, and the London Stock Exchange close on Good Friday, while many supermarkets stay open on Sunday-style or slightly shorter hours.",
+      "Bancos de compensação, escolas, órgãos do governo e a Bolsa de Londres fecham na Sexta-feira Santa, enquanto muitos supermercados abrem com horário de domingo ou levemente reduzido.",
   },
   "ca:good-friday": {
     summary:
-      "Good Friday is a Canadian statutory holiday before Easter Sunday. Live countdown, five-year dates and provincial rules.",
+      "A Sexta-feira Santa é um feriado legal no Canadá, antes do Domingo de Páscoa. Contagem regressiva ao vivo, datas de cinco anos e regras provinciais.",
     about:
-      "In Canada, Good Friday is a federal statutory holiday under the Canada Labour Code and a public holiday across almost every province and territory.",
+      "No Canadá, a Sexta-feira Santa é feriado legal federal pelo Código do Trabalho do Canadá e feriado público em quase todas as províncias e territórios.",
     history:
-      "Following British legal traditions, Good Friday has been observed in Canadian employment statutes since the 19th century as the primary spring public holiday ahead of Easter.",
+      "Seguindo a tradição jurídica britânica, a Sexta-feira Santa está nas leis trabalhistas canadenses desde o século 19 como o principal feriado público da primavera antes da Páscoa.",
     observance:
-      "In nine provinces and all three territories, Good Friday is a statutory holiday, while Quebec employment law allows employers to choose either Good Friday or Easter Monday as the paid statutory day off (most financial and federal workplaces close on Good Friday).",
+      "Em nove províncias e nos três territórios, a Sexta-feira Santa é feriado legal, enquanto a lei trabalhista do Quebec permite que o empregador escolha entre Sexta-feira Santa e Segunda-feira de Páscoa como o dia pago de folga (a maioria dos locais financeiros e federais fecha na Sexta-feira Santa).",
     planning:
-      "Federal offices, Canada Post, schools, and Canadian financial markets (TSX) close on Good Friday; Easter Monday is a non-statutory holiday mainly affecting federal civil servants and schools.",
+      "Órgãos federais, os Correios do Canadá, escolas e os mercados financeiros canadenses (TSX) fecham na Sexta-feira Santa; a Segunda-feira de Páscoa não é feriado legal e afeta principalmente servidores federais e escolas.",
   },
   "au:good-friday": {
     summary:
-      "Good Friday is an Australian national public holiday. Live countdown, five-year dates and Australian trading restrictions.",
+      "A Sexta-feira Santa é um feriado público nacional na Austrália. Contagem regressiva ao vivo, datas de cinco anos e restrições australianas de comércio.",
     about:
-      "In Australia, Good Friday is one of the few strictly observed national public holidays across every state and territory under the Fair Work Act.",
+      "Na Austrália, a Sexta-feira Santa é um dos poucos feriados públicos rigorosamente observados em todos os estados e territórios sob o Fair Work Act.",
     history:
-      "Good Friday has long been treated as one of Australia's most restricted trading days of the year, alongside Christmas Day and ANZAC Day morning.",
+      "A Sexta-feira Santa é há muito tempo um dos dias de comércio mais restritos do ano na Austrália, ao lado do Natal e da manhã do ANZAC Day.",
     observance:
-      "Good Friday always lands on a Friday and carries mandatory retail, hospitality, and liquor-licensing restrictions across most Australian states, with major supermarket chains required to close nationwide.",
+      "A Sexta-feira Santa sempre cai em uma sexta-feira e traz restrições obrigatórias ao comércio, à hotelaria e à venda de bebidas alcoólicas na maioria dos estados australianos, com as grandes redes de supermercado obrigadas a fechar em todo o país.",
     planning:
-      "Stock up on groceries on Thursday before Good Friday in Australia, as supermarkets and bottle shops are closed in most states and public transport runs on Sunday timetables.",
+      "Abasteça a despensa na quinta-feira antes da Sexta-feira Santa na Austrália, pois supermercados e lojas de bebidas fecham na maioria dos estados e o transporte público opera com horários de domingo.",
   },
   "de:good-friday": {
     summary:
-      "Good Friday (Karfreitag) is a German federal holiday. Live countdown, five-year calendar and German silent-day rules.",
+      "A Sexta-feira Santa (Karfreitag) é um feriado federal na Alemanha. Contagem regressiva ao vivo, calendário de cinco anos e regras alemãs de dia silencioso.",
     about:
-      "In Germany, Karfreitag (Good Friday) is a statutory public holiday observed across all sixteen federal states (Bundesländer).",
+      "Na Alemanha, o Karfreitag (Sexta-feira Santa) é feriado público legal observado nos dezesseis estados federais (Bundesländer).",
     history:
-      "Rooted in Christian observance of the Passion, Karfreitag became a nationwide protected public holiday across German states and carries special statutory status as a silent day (stiller Tag).",
+      "Enraizado na observância cristã da Paixão, o Karfreitag tornou-se feriado público protegido em todos os estados alemães e tem status legal especial de dia silencioso (stiller Tag).",
     observance:
-      "All German states enforce Tanzverbot (a ban on public dancing, live club music, and certain public sporting or entertainment events) on Karfreitag, though the exact hours vary by Bundesland. Combined with Ostermontag, it creates a four-day Easter weekend.",
+      "Todos os estados alemães aplicam o Tanzverbot (proibição de dança pública, música ao vivo em clubes e certos eventos esportivos ou de entretenimento) no Karfreitag, embora os horários variem por estado. Junto com o Ostermontag, forma um fim de semana de Páscoa de quatro dias.",
     planning:
-      "Retail shops and supermarkets across Germany stay closed on Karfreitag, open for normal Saturday shopping between Good Friday and Easter Sunday, and close again on Easter Sunday and Easter Monday.",
+      "Lojas e supermercados ficam fechados na Alemanha no Karfreitag, abrem no sábado para as compras normais entre a Sexta-feira Santa e o Domingo de Páscoa e fecham de novo no Domingo e na Segunda-feira de Páscoa.",
   },
   "in:good-friday": {
     summary:
-      "Good Friday is a central gazetted holiday in India. Live countdown, five-year dates and Indian bank closure details.",
+      "A Sexta-feira Santa é um feriado oficial do governo central na Índia. Contagem regressiva ao vivo, datas de cinco anos e detalhes de fechamento dos bancos indianos.",
     about:
-      "In India, Good Friday is listed as a central government gazetted holiday observed two days before Easter Sunday, governed by the Negotiable Instruments Act for banks.",
+      "Na Índia, a Sexta-feira Santa é feriado oficial do governo central, observado dois dias antes do Domingo de Páscoa e previsto no Negotiable Instruments Act para os bancos.",
     history:
-      "Introduced as an official holiday during the 19th century and retained in independent India's central calendar, Good Friday reflects the country's recognition of major religious observances across communities.",
+      "Introduzida como feriado oficial no século 19 e mantida no calendário central da Índia independente, a Sexta-feira Santa reflete o reconhecimento das principais observâncias religiosas das comunidades do país.",
     observance:
-      "Central government offices, courts, and banks in most Indian states close on Good Friday, though a few state governments list it as a restricted or regional holiday depending on local state calendars.",
+      "Órgãos do governo central, tribunais e bancos fecham na Sexta-feira Santa na maioria dos estados indianos, embora alguns governos estaduais a listem como feriado restrito ou regional conforme o calendário local.",
     planning:
-      "Verify state bank holiday schedules and stock market calendars (NSE/BSE typically close on Good Friday) before scheduling settlement deadlines in late March or April.",
+      "Confira os calendários de feriados bancários estaduais e das bolsas (NSE/BSE costumam fechar na Sexta-feira Santa) antes de agendar prazos de liquidação no fim de março ou em abril.",
   },
 
   /* ---------------- Easter Monday (GB, AU, FR, DE, IT) ---------------- */
   "gb:easter-monday": {
     summary:
-      "Easter Monday is a UK bank holiday after Easter Sunday. Live countdown, five-year calendar and regional UK notes.",
+      "A Segunda-feira de Páscoa é um feriado bancário no Reino Unido, após o Domingo de Páscoa. Contagem regressiva ao vivo, calendário de cinco anos e notas regionais.",
     about:
-      "In the United Kingdom, Easter Monday is a statutory bank holiday in England, Wales, and Northern Ireland, closing out the four-day Easter weekend.",
+      "No Reino Unido, a Segunda-feira de Páscoa é feriado bancário legal na Inglaterra, no País de Gales e na Irlanda do Norte, encerrando o fim de semana de Páscoa de quatro dias.",
     history:
-      "Codified in the Bank Holidays Act 1871 for England, Wales, and Ireland, Easter Monday has long been marked as a spring leisure day featuring fairs, sports fixtures, and family travel.",
+      "Codificada no Bank Holidays Act de 1871 para Inglaterra, País de Gales e Irlanda, a Segunda-feira de Páscoa é há muito tempo um dia de lazer na primavera, com feiras, eventos esportivos e viagens em família.",
     observance:
-      "Note that Easter Monday is not a statutory bank holiday in Scotland (where local authorities set separate spring school and council holidays), though UK-wide clearing banks and London financial markets remain closed.",
+      "Observe que a Segunda-feira de Páscoa não é feriado bancário legal na Escócia (onde as autoridades locais definem feriados escolares e municipais de primavera separados), embora os bancos de compensação e os mercados financeiros de todo o Reino Unido permaneçam fechados.",
     planning:
-      "Expect heavy motorway traffic on Monday afternoon across England and Wales, reduced rail engineering schedules, and Sunday-like trading hours at many retail parks.",
+      "Espere trânsito pesado nas rodovias na tarde de segunda-feira na Inglaterra e no País de Gales, obras ferroviárias e horários de comércio de domingo em muitos parques comerciais.",
   },
   "au:easter-monday": {
     summary:
-      "Easter Monday is an Australian public holiday after Easter Sunday. Live countdown, five-year dates and state rules.",
+      "A Segunda-feira de Páscoa é um feriado público na Austrália, após o Domingo de Páscoa. Contagem regressiva ao vivo, datas de cinco anos e regras estaduais.",
     about:
-      "In Australia, Easter Monday is a public holiday across every state and territory under the Fair Work Act, completing the four-day national Easter break.",
+      "Na Austrália, a Segunda-feira de Páscoa é feriado público em todos os estados e territórios sob o Fair Work Act, completando o feriadão nacional de Páscoa de quatro dias.",
     history:
-      "Observed since colonial times alongside Good Friday, Easter Monday is a traditional day for regional shows, sporting events, and family travel back from coastal holiday towns.",
+      "Observada desde os tempos coloniais ao lado da Sexta-feira Santa, a Segunda-feira de Páscoa é um dia tradicional para feiras regionais, eventos esportivos e a volta das viagens em família pelas cidades litorâneas.",
     observance:
-      "All Australian states and territories treat Easter Monday as a public holiday (with Easter Saturday and Easter Sunday also gazetted as public holidays in several states such as NSW, Victoria, Queensland, and South Australia).",
+      "Todos os estados e territórios australianos tratam a Segunda-feira de Páscoa como feriado público (com o Sábado e o Domingo de Páscoa também oficializados em vários estados, como Nova Gales do Sul, Victoria, Queensland e Austrália do Sul).",
     planning:
-      "Banks, post offices, and government offices stay closed on Easter Monday in Australia, while most major supermarkets and shopping centres reopen under public-holiday hours.",
+      "Bancos, correios e repartições públicas ficam fechados na Segunda-feira de Páscoa na Austrália, enquanto a maioria dos supermercados e shopping centers reabre com horário de feriado.",
   },
   "fr:easter-monday": {
     summary:
-      "Easter Monday (Lundi de Pâques) is a French public holiday. Live countdown and five-year calendar for France.",
+      "A Segunda-feira de Páscoa (Lundi de Pâques) é um feriado público na França. Contagem regressiva ao vivo e calendário de cinco anos.",
     about:
-      "In France, Lundi de Pâques (Easter Monday) is one of the eleven statutory jours fériés listed in Article L3133-1 of the French Labour Code.",
+      "Na França, o Lundi de Pâques (Segunda-feira de Páscoa) é um dos onze feriados legais (jours fériés) listados no Artigo L3133-1 do Código do Trabalho francês.",
     history:
-      "Traditionally marking the start of the Octave of Easter in Catholic Europe, Easter Monday became a civil public holiday in France under the Concordat era and remains protected under modern labour law.",
+      "Marcando tradicionalmente o início da Oitava da Páscoa na Europa católica, a Segunda-feira de Páscoa tornou-se feriado civil na França na era da Concordata e permanece protegida pela legislação trabalhista moderna.",
     observance:
-      "Unlike Labour Day on May 1, Easter Monday work and overtime rules depend on collective agreements, though public administrations, schools, and banks close across France.",
+      "Diferentemente do Dia do Trabalho em 1º de maio, as regras de trabalho e horas extras na Segunda-feira de Páscoa dependem de acordos coletivos, embora administrações públicas, escolas e bancos fechem em toda a França.",
     planning:
-      "Expect busy Autoroute traffic returning to Paris and Lyon on Monday evening, with museums and tourist attractions mostly open while post offices and town halls remain closed.",
+      "Espere trânsito intenso nas autoestradas voltando para Paris e Lyon na noite de segunda-feira, com museus e pontos turísticos abertos, enquanto correios e prefeituras permanecem fechados.",
   },
   "de:easter-monday": {
     summary:
-      "Easter Monday (Ostermontag) is a German federal holiday. Live countdown and five-year dates for Germany.",
+      "A Segunda-feira de Páscoa (Ostermontag) é um feriado federal na Alemanha. Contagem regressiva ao vivo e datas de cinco anos para a Alemanha.",
     about:
-      "In Germany, Ostermontag (Easter Monday) is a nationwide legal public holiday in all sixteen federal states, completing the four-day Osterwochenende.",
+      "Na Alemanha, o Ostermontag (Segunda-feira de Páscoa) é feriado público legal nos dezesseis estados federais, completando o Osterwochenende de quatro dias.",
     history:
-      "Retained across Protestant and Catholic German states alike after centuries of church observance, Ostermontag is celebrated with family lunches, Easter egg hunts, and traditional Osterwanderungen (spring walks).",
+      "Mantido tanto nos estados protestantes quanto católicos após séculos de observância religiosa, o Ostermontag é celebrado com almoços em família, caça aos ovos de Páscoa e tradicionais Osterwanderungen (caminhadas de primavera).",
     observance:
-      "Unlike Karfreitag, Ostermontag does not impose silent-day dancing bans, though state shop-closing laws keep retail stores and supermarkets shut across Germany.",
+      "Diferentemente do Karfreitag, o Ostermontag não impõe proibição de dança do dia silencioso, embora as leis estaduais de fechamento mantenham lojas e supermercados fechados em toda a Alemanha.",
     planning:
-      "Remember that German supermarkets are closed on Karfreitag, Sunday, and Ostermontag—only Saturday in between offers regular retail opening hours.",
+      "Lembre-se de que os supermercados alemães fecham no Karfreitag, no domingo e no Ostermontag — só o sábado entre eles tem horário normal de comércio.",
   },
   "it:easter-monday": {
     summary:
-      "Easter Monday (Pasquetta) is an Italian national holiday. Live countdown, five-year dates and Pasquetta customs.",
+      "A Segunda-feira de Páscoa (Pasquetta) é um feriado nacional na Itália. Contagem regressiva ao vivo, datas de cinco anos e costumes da Pasquetta.",
     about:
-      "In Italy, Easter Monday—officially Lunedì dell'Angelo and universally called Pasquetta ('Little Easter')—is a nationwide public holiday.",
+      "Na Itália, a Segunda-feira de Páscoa — oficialmente Lunedì dell'Angelo e chamada popularmente de Pasquetta ('Páscoa pequena') — é feriado público nacional.",
     history:
-      "Introduced as a national civil holiday after World War II to extend Easter Sunday, Pasquetta recalls the Gospel account of the disciples on the road to Emmaus.",
+      "Criada como feriado civil nacional após a Segunda Guerra Mundial para estender o Domingo de Páscoa, a Pasquetta relembra o relato do Evangelho dos discípulos a caminho de Emaús.",
     observance:
-      "Unlike Easter Sunday, when families gather indoors, Pasquetta in Italy is traditionally spent outdoors on countryside picnics, coastal trips, and town festivals.",
+      "Diferentemente do Domingo de Páscoa, quando as famílias se reúnem em casa, a Pasquetta na Itália é tradicionalmente passada ao ar livre, com piqueniques no campo, viagens ao litoral e festas nas cidades.",
     planning:
-      "Government offices, banks, and schools close across Italy on Pasquetta; roads to lakes, beaches, and agriturismi are especially busy, while many tourist museums remain open.",
+      "Repartições públicas, bancos e escolas fecham em toda a Itália na Pasquetta; as estradas para lagos, praias e agroturismos ficam especialmente movimentadas, enquanto muitos museus turísticos permanecem abertos.",
   },
 
   /* ---------------- Boxing Day (GB, CA, AU) ---------------- */
   "gb:boxing-day": {
     summary:
-      "Boxing Day on December 26 is a UK bank holiday. Live countdown, five-year calendar and UK substitute-day rules.",
+      "O Boxing Day, em 26 de dezembro, é um feriado bancário no Reino Unido. Contagem regressiva ao vivo, calendário de cinco anos e regras britânicas de substituição.",
     about:
-      "In the United Kingdom, Boxing Day on December 26 is a statutory bank holiday across England, Wales, Scotland, and Northern Ireland.",
+      "No Reino Unido, o Boxing Day em 26 de dezembro é feriado bancário legal na Inglaterra, no País de Gales, na Escócia e na Irlanda do Norte.",
     history:
-      "The name dates to 18th- and 19th-century customs of giving Christmas boxes of money or gifts to tradespeople and domestic staff on the first weekday after Christmas; Boxing Day was codified as a bank holiday in England, Wales, and Ireland in 1871 and added in Scotland in 1974.",
+      "O nome remonta aos costumes dos séculos 18 e 19 de dar caixas de Natal com dinheiro ou presentes a comerciantes e empregados domésticos no primeiro dia útil após o Natal; o Boxing Day foi oficializado como feriado bancário na Inglaterra, no País de Gales e na Irlanda em 1871 e acrescentado na Escócia em 1974.",
     observance:
-      "When December 26 falls on Saturday or Sunday in the UK, a substitute bank holiday is declared on Monday, December 28 (or Tuesday, December 28 if Christmas Day already moved to Monday, December 27).",
+      "Quando 26 de dezembro cai em sábado ou domingo no Reino Unido, um feriado bancário substituto é declarado na segunda-feira, 28 de dezembro (ou terça-feira, 28 de dezembro, se o Natal já tiver sido movido para segunda, 27 de dezembro).",
     planning:
-      "Boxing Day is traditionally a major UK retail sales day and Premier League/rugby football fixture date, though banks, post offices, and government services remain closed.",
+      "O Boxing Day é tradicionalmente um grande dia de liquidações no comércio britânico e de partidas de futebol, embora bancos, correios e serviços do governo permaneçam fechados.",
   },
   "ca:boxing-day": {
     summary:
-      "Boxing Day on December 26 is a Canadian federal holiday. Live countdown, five-year dates and provincial differences.",
+      "O Boxing Day, em 26 de dezembro, é um feriado federal no Canadá. Contagem regressiva ao vivo, datas de cinco anos e diferenças provinciais.",
     about:
-      "In Canada, Boxing Day on December 26 is a statutory holiday for federally regulated workers—such as banks, telecoms, and federal ministries—and a provincial statutory holiday in Ontario.",
+      "No Canadá, o Boxing Day em 26 de dezembro é feriado legal para trabalhadores de jurisdição federal — como bancos, telecomunicações e ministérios federais — e feriado legal provincial em Ontário.",
     history:
-      "Inherited from British Commonwealth tradition, December 26 evolved in Canada from charitable gift-giving and sporting fixtures into a major post-Christmas retail and family day.",
+      "Herdado da tradição da Commonwealth britânica, 26 de dezembro evoluiu no Canadá das doações de caridade e eventos esportivos para um grande dia de compras e convívio após o Natal.",
     observance:
-      "Outside Ontario and federally regulated industries, Boxing Day is an optional or non-statutory holiday in provinces like British Columbia, Alberta, and Quebec, even when many corporate offices stay closed between Christmas and New Year.",
+      "Fora de Ontário e dos setores de jurisdição federal, o Boxing Day é feriado opcional ou não legal em províncias como Colúmbia Britânica, Alberta e Quebec, mesmo quando muitos escritórios ficam fechados entre o Natal e o Ano Novo.",
     planning:
-      "When December 26 falls on a weekend, federal employers and Canadian banks move the observed day to Monday (or Tuesday if Christmas claimed Monday). Retail stores across Canada typically open for Boxing Week sales.",
+      "Quando 26 de dezembro cai em fim de semana, empregadores federais e bancos canadenses transferem a data observada para segunda-feira (ou terça, se o Natal já ocupou a segunda). As lojas canadenses costumam abrir para as promoções da Boxing Week.",
   },
   "au:boxing-day": {
     summary:
-      "Boxing Day on December 26 is an Australian public holiday. Live countdown, five-year dates and state rules.",
+      "O Boxing Day, em 26 de dezembro, é um feriado público na Austrália. Contagem regressiva ao vivo, datas de cinco anos e regras estaduais.",
     about:
-      "In Australia, December 26 is a nationwide public holiday—called Boxing Day across most of the country and Proclamation Day in South Australia.",
+      "Na Austrália, 26 de dezembro é feriado público nacional — chamado de Boxing Day na maior parte do país e Proclamation Day na Austrália do Sul.",
     history:
-      "Observed since Australia's colonial era, December 26 is anchored in national culture by the Boxing Day Test cricket match at the Melbourne Cricket Ground and the start of the Sydney to Hobart Yacht Race.",
+      "Observado desde a era colonial australiana, 26 de dezembro está enraizado na cultura nacional pelo teste de críquete do Boxing Day no Melbourne Cricket Ground e pela largada da regata Sydney-Hobart.",
     observance:
-      "When December 26 lands on a Saturday or Sunday in Australia, states assign an additional or substitute Monday or Tuesday public holiday (coordinating with Christmas Day substitutions when both fall over the weekend).",
+      "Quando 26 de dezembro cai em sábado ou domingo na Austrália, os estados definem um feriado público adicional ou substituto na segunda ou terça-feira (coordenando com a substituição do Natal quando ambos caem no fim de semana).",
     planning:
-      "Australian banks, government agencies, and post offices close on December 26, while major shopping centres open early for Boxing Day clearance sales.",
+      "Bancos, órgãos do governo e correios australianos fecham em 26 de dezembro, enquanto grandes shopping centers abrem cedo para as liquidações do Boxing Day.",
   },
 
   /* ---------------- St. Stephen's Day (DE, IT) ---------------- */
   "de:st-stephens-day": {
     summary:
-      "St. Stephen's Day (2. Weihnachtstag) on December 26 is a German federal holiday. Live countdown and five-year dates.",
+      "O St. Stephen's Day (2. Weihnachtstag), em 26 de dezembro, é um feriado federal na Alemanha. Contagem regressiva ao vivo e datas de cinco anos.",
     about:
-      "In Germany, December 26 is officially Zweiter Weihnachtstag (Second Day of Christmas, also linked to St. Stephen) and is a mandatory statutory holiday in all sixteen federal states.",
+      "Na Alemanha, 26 de dezembro é oficialmente o Zweiter Weihnachtstag (Segundo Dia de Natal, também ligado a Santo Estêvão) e é feriado legal obrigatório nos dezesseis estados federais.",
     history:
-      "Germany has long observed two consecutive legal Christmas holidays so extended families can visit relatives on December 26 after quieter celebrations on Christmas Eve and December 25.",
+      "A Alemanha observa há muito tempo dois feriados legais consecutivos de Natal, para que as famílias extensas possam visitar parentes em 26 de dezembro após as celebrações mais tranquilas da véspera e do dia 25.",
     observance:
-      "German holiday law makes no weekend substitution if December 26 falls on Saturday or Sunday. Under state shop-closing laws, all general retail stores and supermarkets remain shut on December 26.",
+      "A lei alemã de feriados não prevê substituição de fim de semana quando 26 de dezembro cai em sábado ou domingo. Pelas leis estaduais de fechamento, todas as lojas e supermercados permanecem fechados em 26 de dezembro.",
     planning:
-      "Expect two full consecutive days of supermarket closures across Germany on December 25 and 26; restaurants typically require reservations for Zweiter Weihnachtstag lunches.",
+      "Espere dois dias consecutivos de supermercados fechados na Alemanha, em 25 e 26 de dezembro; restaurantes costumam exigir reserva para os almoços do Zweiter Weihnachtstag.",
   },
   "it:st-stephens-day": {
     summary:
-      "St. Stephen's Day (Santo Stefano) on December 26 is an Italian national holiday. Live countdown and five-year dates.",
+      "O St. Stephen's Day (Santo Stefano), em 26 de dezembro, é um feriado nacional na Itália. Contagem regressiva ao vivo e datas de cinco anos.",
     about:
-      "In Italy, December 26 is Santo Stefano, a nationwide civil and Catholic public holiday honouring Saint Stephen, the first Christian martyr, immediately following Natale.",
+      "Na Itália, 26 de dezembro é o Santo Stefano, feriado civil e católico nacional em homenagem a Santo Estêvão, o primeiro mártir cristão, logo após o Natale.",
     history:
-      "Santo Stefano was added to Italy's official public holiday list by Law 260 of 1949 to give workers an additional post-Christmas day of rest alongside family visits.",
+      "O Santo Stefano foi incluído na lista oficial de feriados italianos pela Lei 260 de 1949 para dar aos trabalhadores um dia adicional de descanso após o Natal, ao lado das visitas em família.",
     observance:
-      "Like other Italian national holidays, Santo Stefano does not move to Monday if December 26 falls on a Saturday or Sunday. Offices, banks, and schools stay closed across the country.",
+      "Como os outros feriados nacionais italianos, o Santo Stefano não é transferido para segunda-feira quando 26 de dezembro cai em sábado ou domingo. Repartições, bancos e escolas ficam fechados em todo o país.",
     planning:
-      "Many Italian families use Santo Stefano to visit nativity scenes (presepi), attend midday lunches, or travel to mountain resorts, while transit runs on holiday schedules.",
+      "Muitas famílias italianas aproveitam o Santo Stefano para visitar presépios (presepi), almoçar em família ou viajar para estações de montanha, enquanto o transporte opera com horários de feriado.",
   },
 
   /* ---------------- Ascension Day (FR, DE) ---------------- */
   "fr:ascension-day": {
     summary:
-      "Ascension Day (l'Ascension) is a French public holiday 39 days after Easter. Live countdown and five-year dates.",
+      "A Quinta-feira da Ascensão (l'Ascension) é um feriado público na França, 39 dias após a Páscoa. Contagem regressiva ao vivo e datas de cinco anos.",
     about:
-      "In France, Jeudi de l'Ascension falls on the Thursday 39 days after Easter Sunday and is one of France's eleven statutory jours fériés.",
+      "Na França, o Jeudi de l'Ascension cai na quinta-feira 39 dias após o Domingo de Páscoa e é um dos onze feriados legais (jours fériés).",
     history:
-      "Celebrated by the Western Christian church since the fourth century, Ascension Thursday was retained in French civil law under Article L3133-1 of the Code du travail.",
+      "Celebrada pela igreja cristã ocidental desde o século 4, a Quinta-feira da Ascensão foi mantida no direito civil francês pelo Artigo L3133-1 do Code du travail.",
     observance:
-      "Because Ascension always lands on a Thursday in May or early June, it is the single most common occasion in France for 'faire le pont'—taking Friday off for a four-day weekend. Schools in France frequently close on the Friday after Ascension (Pont de l'Ascension).",
+      "Como a Ascensão sempre cai em uma quinta-feira, em maio ou no início de junho, é a ocasião mais comum na França para 'faire le pont' — tirar a sexta-feira de folga e emendar um fim de semana de quatro dias. As escolas francesas muitas vezes fecham na sexta-feira após a Ascensão (Pont de l'Ascension).",
     planning:
-      "Government offices, banks, and schools close across France on Ascension Thursday, and many small businesses also close on Friday.",
+      "Repartições públicas, bancos e escolas fecham em toda a França na Quinta-feira da Ascensão, e muitos pequenos negócios também fecham na sexta-feira.",
   },
   "de:ascension-day": {
     summary:
-      "Ascension Day (Christi Himmelfahrt) is a German federal holiday 39 days after Easter. Live countdown and five-year dates.",
+      "A Quinta-feira da Ascensão (Christi Himmelfahrt) é um feriado federal na Alemanha, 39 dias após a Páscoa. Contagem regressiva ao vivo e datas de cinco anos.",
     about:
-      "In Germany, Christi Himmelfahrt falls on the Thursday 39 days after Easter Sunday and is a legal public holiday across all sixteen federal states.",
+      "Na Alemanha, o Christi Himmelfahrt cai na quinta-feira 39 dias após o Domingo de Páscoa e é feriado público legal nos dezesseis estados federais.",
     history:
-      "Observed since medieval times as a feast of the Ascension, the Thursday holiday also became widely celebrated across Germany as Vatertag (Father's Day) or Herrentag in the late 19th century.",
+      "Observada desde a Idade Média como festa da Ascensão, a quinta-feira também passou a ser amplamente celebrada na Alemanha como Vatertag (Dia dos Pais) ou Herrentag no fim do século 19.",
     observance:
-      "Many German employees take the following Friday as a Brückentag (bridge day), while retail stores and offices must close on Thursday itself under state holiday laws.",
+      "Muitos funcionários alemães tiram a sexta-feira seguinte como Brückentag (dia de emenda), enquanto lojas e escritórios devem fechar na quinta-feira pelas leis estaduais de feriados.",
     planning:
-      "Expect quiet retail streets on Thursday, busy hiking trails and beer gardens for Vatertag outings, and heavier regional train travel through Sunday.",
+      "Espere ruas de comércio tranquilas na quinta-feira, trilhas e cervejarias ao ar livre movimentadas nas saídas do Vatertag e mais viagens regionais de trem até domingo.",
   },
 
   /* ---------------- Whit Monday (FR, DE) ---------------- */
   "fr:whit-monday": {
     summary:
-      "Whit Monday (Lundi de Pentecôte) is a French public holiday 50 days after Easter. Live countdown and five-year dates.",
+      "A Segunda-feira de Pentecostes (Lundi de Pentecôte) é um feriado público na França, 50 dias após a Páscoa. Contagem regressiva ao vivo e datas de cinco anos.",
     about:
-      "In France, Lundi de Pentecôte falls on the Monday after Pentecost (50 days after Easter Sunday) and remains one of the eleven statutory jours fériés in the French Labour Code.",
+      "Na França, o Lundi de Pentecôte cai na segunda-feira após Pentecostes (50 dias após o Domingo de Páscoa) e continua sendo um dos onze feriados legais do Código do Trabalho francês.",
     history:
-      "Between 2005 and 2007, France briefly made Lundi de Pentecôte the default unpaid 'Journée de solidarité pour l'autonomie' to fund elder and disability care; since 2008, employers and unions may choose another day instead.",
+      "Entre 2005 e 2007, a França tornou brevemente o Lundi de Pentecôte o dia padrão não remunerado da 'Journée de solidarité pour l'autonomie', para financiar o cuidado de idosos e pessoas com deficiência; desde 2008, empregadores e sindicatos podem escolher outro dia.",
     observance:
-      "As a result, French schools and public administrations close on Whit Monday in most cases, while some private companies stay open and assign employees to work it as their solidarity day.",
+      "Por isso, escolas e administrações públicas francesas fecham na Segunda-feira de Pentecostes na maioria dos casos, enquanto algumas empresas privadas abrem e designam os funcionários para trabalhar como dia de solidariedade.",
     planning:
-      "Confirm directly with French offices, banks, or suppliers whether they observe Lundi de Pentecôte as a day off or designate it as their Journée de solidarité.",
+      "Confirme diretamente com escritórios, bancos e fornecedores franceses se eles observam o Lundi de Pentecôte como folga ou o designam como Journée de solidarité.",
   },
   "de:whit-monday": {
     summary:
-      "Whit Monday (Pfingstmontag) is a German federal holiday 50 days after Easter. Live countdown and five-year dates.",
+      "A Segunda-feira de Pentecostes (Pfingstmontag) é um feriado federal na Alemanha, 50 dias após a Páscoa. Contagem regressiva ao vivo e datas de cinco anos.",
     about:
-      "In Germany, Pfingstmontag (Whit Monday) falls 50 days after Easter Sunday and is a mandatory statutory public holiday across every federal state.",
+      "Na Alemanha, o Pfingstmontag (Segunda-feira de Pentecostes) cai 50 dias após o Domingo de Páscoa e é feriado público legal obrigatório em todos os estados federais.",
     history:
-      "Marking the second day of Pentecost (Pfingsten), Pfingstmontag has remained protected uniformly in all sixteen Bundesländer, often opening a week or two of school Pfingstferien in southern states like Bavaria and Baden-Württemberg.",
+      "Marcando o segundo dia de Pentecostes (Pfingsten), o Pfingstmontag permanece protegido de forma uniforme nos dezesseis estados, muitas vezes abrindo uma ou duas semanas de férias escolares (Pfingstferien) em estados do sul, como Baviera e Baden-Württemberg.",
     observance:
-      "There is no optional 'solidarity day' exception in Germany: shops, banks, schools, and public offices close nationwide on Pfingstmontag.",
+      "Não há exceção opcional de 'dia de solidariedade' na Alemanha: lojas, bancos, escolas e repartições públicas fecham em todo o país no Pfingstmontag.",
     planning:
-      "Plan around retail closures on both Whit Sunday and Whit Monday in Germany, and expect peak Autobahn holiday traffic in southern Germany.",
+      "Planeje-se para o fechamento do comércio no Domingo e na Segunda-feira de Pentecostes na Alemanha, e espere pico de trânsito de feriado nas autobahns do sul do país.",
   },
 
   /* ---------------- All Saints' Day (FR, IT) ---------------- */
   "fr:all-saints-day": {
     summary:
-      "All Saints' Day (Toussaint) on November 1 is a French public holiday. Live countdown and five-year dates for France.",
+      "O Dia de Todos os Santos (Toussaint), em 1º de novembro, é um feriado público na França. Contagem regressiva ao vivo e datas de cinco anos para a França.",
     about:
-      "In France, November 1—known locally as La Toussaint—is one of the eleven statutory jours fériés, dedicated to honouring saints and remembering deceased relatives.",
+      "Na França, 1º de novembro — conhecido localmente como La Toussaint — é um dos onze feriados legais (jours fériés), dedicado a homenagear os santos e lembrar os parentes falecidos.",
     history:
-      "Rooted in early Christian commemorations fixed to November 1 in the eighth and ninth centuries, La Toussaint became integrated into the French autumn school calendar (vacances de la Toussaint).",
+      "Enraizado nas comemorações cristãs antigas fixadas em 1º de novembro nos séculos 8 e 9, o La Toussaint passou a integrar o calendário escolar de outono francês (vacances de la Toussaint).",
     observance:
-      "French law does not shift November 1 if it falls on a weekend. Families traditionally visit cemeteries to place potted chrysanthemums on graves ahead of or on November 1.",
+      "A lei francesa não transfere 1º de novembro quando cai em fim de semana. As famílias tradicionalmente visitam cemitérios para colocar crisântemos em vasos nos túmulos antes ou no dia 1º de novembro.",
     planning:
-      "French town halls, banks, and post offices close on November 1, while florists and cemetery areas see heavy local foot traffic.",
+      "Prefeituras, bancos e correios franceses fecham em 1º de novembro, enquanto floriculturas e as áreas dos cemitérios recebem muito movimento local.",
   },
   "it:all-saints-day": {
     summary:
-      "All Saints' Day (Tutti i Santi) on November 1 is an Italian national holiday. Live countdown and five-year dates.",
+      "O Dia de Todos os Santos (Tutti i Santi), em 1º de novembro, é um feriado nacional na Itália. Contagem regressiva ao vivo e datas de cinco anos.",
     about:
-      "In Italy, November 1 is Festa di Ognissanti (or Tutti i Santi), a nationwide civil and Catholic public holiday recognised under Italian law.",
+      "Na Itália, 1º de novembro é a Festa di Ognissanti (ou Tutti i Santi), feriado civil e católico nacional reconhecido pela lei italiana.",
     history:
-      "Fixed to November 1 by Pope Gregory IV in the ninth century, Ognissanti precedes the Commemoration of the Dead (Il Giorno dei Morti) on November 2, which is not a public holiday itself.",
+      "Fixado em 1º de novembro pelo Papa Gregório IV no século 9, o Ognissanti antecede a Comemoração dos Mortos (Il Giorno dei Morti) em 2 de novembro, que não é feriado público.",
     observance:
-      "When November 1 falls on Saturday or Sunday in Italy, no substitute Monday off is granted. On weekdays, schools, public offices, and most businesses close nationwide.",
+      "Quando 1º de novembro cai em sábado ou domingo na Itália, não é concedida segunda-feira substituta. Em dias úteis, escolas, repartições públicas e a maioria das empresas fecham em todo o país.",
     planning:
-      "Expect busy cemetery roads on November 1 and 2 across Italy, alongside holiday-level public transport timetables on November 1.",
+      "Espere estradas movimentadas para os cemitérios em 1º e 2 de novembro em toda a Itália, além de horários de transporte público de feriado no dia 1º.",
   },
 
   /* ---------------- India Republic Day (separates IN from IT) ---------------- */
   "republic-day-in": {
     summary:
-      "Republic Day in India on January 26 celebrates the 1950 Constitution. Live countdown and five-year calendar for India.",
+      "O Dia da República na Índia, em 26 de janeiro, celebra a Constituição de 1950. Contagem regressiva ao vivo e calendário de cinco anos para a Índia.",
     about:
-      "Republic Day is one of India's three national public holidays, celebrated annually on January 26 to honour the date in 1950 when the Constitution of India came into effect and replaced the Government of India Act 1935.",
+      "O Dia da República é um dos três feriados públicos nacionais da Índia, celebrado anualmente em 26 de janeiro para homenagear a data de 1950 em que a Constituição da Índia entrou em vigor e substituiu o Government of India Act de 1935.",
     history:
-      "January 26 was chosen specifically because the Indian National Congress had proclaimed Purna Swaraj (complete independence) on January 26, 1930. The main ceremony features the Republic Day parade along Kartavya Path in New Delhi.",
+      "26 de janeiro foi escolhido porque o Congresso Nacional Indiano havia proclamado o Purna Swaraj (independência completa) em 26 de janeiro de 1930. A cerimônia principal tem o desfile do Dia da República ao longo do Kartavya Path, em Nova Délhi.",
     observance:
-      "Observed nationwide across all Indian states and union territories on January 26 without weekend substitution, Republic Day is mandatory under national holiday rules for government agencies, schools, banks, and courts.",
+      "Observado em todos os estados e territórios da união indianos em 26 de janeiro, sem substituição de fim de semana, o Dia da República é obrigatório pelas regras nacionais de feriados para órgãos do governo, escolas, bancos e tribunais.",
     planning:
-      "Central and state government offices, scheduled banks, and Indian stock exchanges (NSE/BSE) close on January 26, with major traffic restrictions and security perimeters in central New Delhi during morning parade hours.",
+      "Órgãos do governo central e estadual, bancos e as bolsas indianas (NSE/BSE) fecham em 26 de janeiro, com grandes restrições de trânsito e perímetros de segurança no centro de Nova Délhi durante o desfile da manhã.",
   },
 };

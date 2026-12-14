@@ -71,45 +71,45 @@ const related = getRulesForCountry(country.code)
 const faqs = [
   {
     question: next
-      ? `When is ${rule.name} in ${next.year}?`
-      : `When is ${rule.name}?`,
+      ? `Quando é ${rule.name} em ${next.year}?`
+      : `Quando é ${rule.name}?`,
     answer: next
-      ? `${rule.name} falls on ${formatWeekday(next.date)}, ${formatDateLong(next.date)}.${
+      ? `${rule.name} cai em ${formatWeekday(next.date)}, ${formatDateLong(next.date)}.${
           next.observedDate
-            ? ` Because that is a weekend, the observed public holiday is ${formatWeekday(
+            ? ` Como é um fim de semana, o feriado público observado é ${formatWeekday(
                 next.observedDate,
               )}, ${formatDateLong(next.observedDate)}.`
             : ""
         }`
-      : `The next confirmed date for ${rule.name} has not been published yet. The page will list it as soon as the calendar is confirmed.`,
+      : `A próxima data confirmada para ${rule.name} ainda não foi publicada. A página será atualizada assim que o calendário for confirmado.`,
   },
   {
-    question: `How many days until ${rule.name}?`,
+    question: `Quantos dias até ${rule.name}?`,
     answer:
       daysAway === null
-        ? "The countdown starts once the next date is confirmed."
+        ? "A contagem começa quando a próxima data é confirmada."
         : daysAway === 0
-          ? `${rule.name} is today.`
+          ? `${rule.name} é hoje.`
           : daysAway === 1
-            ? `${rule.name} is tomorrow.`
-            : `${rule.name} is ${daysAway} calendar days away. The live countdown on this page also shows the hours, minutes and seconds remaining until local midnight at the start of the holiday.`,
+            ? `${rule.name} é amanhã.`
+            : `${rule.name} está a ${daysAway} dias de calendário. A contagem regressiva ao vivo nesta página também mostra as horas, minutos e segundos restantes até a meia-noite local no início do feriado.`,
   },
   {
-    question: `Is ${rule.name} a public holiday in ${country.name}?`,
-    answer: `Yes. ${rule.name} is listed as a ${rule.type.toLowerCase()} holiday in ${country.name}. Government offices, banks and many businesses may close or run reduced hours.`,
+    question: `${rule.name} é um feriado público em ${country.name}?`,
+    answer: `Sim. ${rule.name} está listado como um feriado ${rule.type.toLowerCase()} em ${country.name}. Escritórios governamentais, bancos e muitos negócios podem fechar ou operar com horários reduzidos.`,
   },
   {
-    question: "Why is an observed date different from the actual date?",
+    question: "Por que uma data observada é diferente da data real?",
     answer:
       country.observedRule === "us-federal"
-        ? "In the United States a Saturday holiday is observed on the preceding Friday and a Sunday holiday on the following Monday. The observed date is the weekday when federal offices are closed."
+        ? "Nos Estados Unidos, um feriado de sábado é observado na sexta-feira anterior e um feriado de domingo é observado na segunda-feira seguinte. A data observada é o dia da semana quando os escritórios federais fecham."
         : country.observedRule === "next-weekday"
-          ? `In ${country.name} a weekend holiday is moved to the next available weekday, and a second holiday can move again so two holidays do not share a day.`
-          : `${country.name} does not move this holiday off a weekend for the national calendar shown here, so the observed date is the same as the actual date.`,
+          ? `Em ${country.name}, um feriado no fim de semana é movido para o próximo dia útil disponível, e um segundo feriado pode se mover novamente para que dois feriados não compartilhem um dia.`
+          : `${country.name} não move este feriado para fora do fim de semana no calendário nacional mostrado aqui, então a data observada é a mesma que a data real.`,
   },
   {
-    question: `How do I count working days around ${rule.name}?`,
-    answer: `Open the business days calculator with ${country.name} selected and the holiday exclusion turned on. It removes weekends and the observed public holiday dates, so you get the number of working days in any range.`,
+    question: `Como contar dias úteis ao redor de ${rule.name}?`,
+    answer: `Abra a calculadora de dias úteis com ${country.name} selecionado e a exclusão de feriados ativada. Ela remove fins de semana e as datas de feriado público observadas, obtendo o número de dias úteis em qualquer intervalo.`,
   },
 ];
 
@@ -138,15 +138,15 @@ const eventSchema = next
   title={seoTitle}
   description={seoDescription}
   keywords={[
-    `days until ${rule.name.toLowerCase()}`,
+    `dias até ${rule.name.toLowerCase()}`,
     `${rule.name} ${headlineYear}`,
-    `${rule.name} countdown`,
+    `contagem regressiva ${rule.name}`,
     `${rule.name} ${country.name}`,
   ]}
   faqs={faqs}
   breadcrumbs={[
-    { name: "Home", url: "/" },
-    { name: "Holiday Countdowns", url: "/holidays" },
+    { name: "Início", url: "/" },
+    { name: "Contagens Regressivas de Feriados", url: "/holidays" },
     { name: country.name, url: `/holidays/${country.slug}` },
     { name: rule.name, url: `/holidays/${country.slug}/${rule.slug}` },
   ]}
@@ -166,8 +166,8 @@ const eventSchema = next
     <main class="max-w-5xl mx-auto px-4 py-8 flex-1 w-full">
       <Breadcrumbs
         items={[
-          { name: "Home", href: "/" },
-          { name: "Holiday Countdowns", href: "/holidays" },
+          { name: "Início", href: "/" },
+          { name: "Contagens Regressivas de Feriados", href: "/holidays" },
           { name: country.name, href: `/holidays/${country.slug}` },
           { name: rule.name },
         ]}
@@ -202,15 +202,15 @@ const eventSchema = next
               <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-5 mb-5 border-b border-hairline">
                 <div>
                   <span class="text-[10px] font-mono uppercase tracking-wider text-mute block mb-1">
-                    Next occurrence
+                    Próxima ocorrência
                   </span>
                   <p class="text-2xl font-bold text-ink font-display">
                     {formatWeekday(next.date)}, {formatDateLong(next.date)}
                   </p>
                   <p class="text-xs text-mute mt-1 font-mono">
                     {next.observedDate
-                      ? `Observed ${formatWeekday(next.observedDate)}, ${formatDateShort(next.observedDate)}`
-                      : "No weekday substitution needed"}
+                      ? `Observado ${formatWeekday(next.observedDate)}, ${formatDateShort(next.observedDate)}`
+                      : "Nenhuma substituição de dia útil necessária"}
                   </p>
                 </div>
                 <div class="text-left md:text-right">
@@ -218,20 +218,20 @@ const eventSchema = next
                     {daysAway ?? 0}
                   </p>
                   <span class="text-[11px] text-mute uppercase font-mono tracking-wider">
-                    {daysAway === 1 ? "day to go" : "days to go"}
+                    {daysAway === 1 ? "dia para ir" : "dias para ir"}
                   </span>
                 </div>
               </div>
 
               <LiveCountdown
                 target={next.date}
-                label={`Countdown to ${rule.name}`}
+                label={`Contagem regressiva para ${rule.name}`}
                 initialDays={daysAway ?? 0}
               />
 
               {daysAway === 0 && nextYearOccurrence && (
                 <p class="mt-4 pt-4 border-t border-hairline text-xs text-body">
-                  {rule.name} is today. The next occurrence is{" "}
+                  {rule.name} é hoje. A próxima ocorrência é{" "}
                   {formatWeekday(nextYearOccurrence.date)},{" "}
                   {formatDateLong(nextYearOccurrence.date)}.
                 </p>
@@ -241,7 +241,7 @@ const eventSchema = next
             <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-8">
               <div class="lg:col-span-2 card">
                 <h2 class="text-lg font-bold text-ink font-display tracking-tight mb-4">
-                  Next five years
+                  Próximos cinco anos
                 </h2>
                 <div class="overflow-x-auto">
                   <table class="w-full text-sm">
@@ -281,30 +281,29 @@ const eventSchema = next
                 </div>
                 {upcoming.length === 0 && (
                   <p class="text-sm text-mute py-3">
-                    Future dates for this holiday have not been confirmed yet.
-                    Fixed-date holidays are generated automatically; lunar dates
-                    are added when official calendars are published.
+                    Datas futuras para este feriado ainda não foram confirmadas.
+                    Feriados de data fixa são gerados automaticamente; datas lunares
+                    são adicionadas quando calendários oficiais são publicados.
                   </p>
                 )}
                 <p class="text-[11px] text-mute mt-3 leading-relaxed">
-                  Dates are generated from the holiday's recurrence rule. The
-                  observed column shows the weekday used when the holiday falls on
-                  a weekend.
+                  Datas são geradas a partir da regra de recorrência do feriado. A
+                  coluna observada mostra o dia da semana usado quando o feriado cair em um fim de semana.
                 </p>
               </div>
 
               <div class="card">
-                <h2 class="text-sm font-semibold text-ink mb-3">Count it your way</h2>
+                <h2 class="text-sm font-semibold text-ink mb-3">Conte assim</h2>
                 <div class="space-y-2.5">
                   <a
                     href={`/business-days/${country.businessSlug}/`}
                     class="block p-3 rounded-md border border-hairline hover:border-link/40 transition-colors group"
                   >
                     <span class="block text-xs font-medium text-ink group-hover:text-link transition-colors">
-                      Business days until {rule.name}
+                      Dias úteis até ${rule.name}
                     </span>
                     <span class="block text-[11px] text-mute mt-0.5">
-                      Excludes weekends and observed holidays
+                      Exclui fins de semana e feriados observados
                     </span>
                   </a>
                   <a
@@ -312,10 +311,10 @@ const eventSchema = next
                     class="block p-3 rounded-md border border-hairline hover:border-link/40 transition-colors group"
                   >
                     <span class="block text-xs font-medium text-ink group-hover:text-link transition-colors">
-                      Add the countdown to a date
+                      Adicionar a contagem a uma data
                     </span>
                     <span class="block text-[11px] text-mute mt-0.5">
-                      Open the same offset in Add / Subtract
+                      Abrir o mesmo deslocamento em Adicionar / Subtrair
                     </span>
                   </a>
                   <a
@@ -323,10 +322,10 @@ const eventSchema = next
                     class="block p-3 rounded-md border border-hairline hover:border-link/40 transition-colors group"
                   >
                     <span class="block text-xs font-medium text-ink group-hover:text-link transition-colors">
-                      All {country.name} holidays
+                      Todos os feriados de ${country.name}
                     </span>
                     <span class="block text-[11px] text-mute mt-0.5">
-                      Browse the full calendar by month
+                      Navegue pelo calendário completo por mês
                     </span>
                   </a>
                 </div>
@@ -351,7 +350,7 @@ const eventSchema = next
       <section class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-8">
         <div class="card">
           <h2 class="text-lg font-bold text-ink font-display tracking-tight mb-3">
-            About {rule.name} in {country.name}
+            Sobre ${rule.name} em ${country.name}
           </h2>
           <p class="text-sm leading-relaxed text-body">{content.about}</p>
           {content.history && (
@@ -360,7 +359,7 @@ const eventSchema = next
           {content.observance && (
             <div class="mt-4 pt-3 border-t border-hairline">
               <h3 class="text-sm font-semibold text-ink mb-1.5">
-                How {rule.name} is observed in {country.name}
+                Como {rule.name} é observado em {country.name}
               </h3>
               <p class="text-sm leading-relaxed text-body">{content.observance}</p>
             </div>
@@ -369,7 +368,7 @@ const eventSchema = next
 
         <div class="card">
           <h2 class="text-lg font-bold text-ink font-display tracking-tight mb-3">
-            How {country.name} schedules {rule.name}
+            Como ${country.name} agenda ${rule.name}
           </h2>
           <p class="text-sm leading-relaxed text-body">
             {
@@ -403,7 +402,7 @@ const eventSchema = next
         related.length > 0 && (
           <section class="mb-8">
             <h2 class="text-lg font-bold text-ink font-display tracking-tight mb-4">
-              Related countdowns in {country.name}
+              Contagens regressivas relacionadas em {country.name}
             </h2>
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
               {related.map(({ rule: item, next: itemNext }) => (
@@ -428,12 +427,12 @@ const eventSchema = next
       }
 
       <section class="card" aria-labelledby="holiday-faq">
-        <span class="mono-eyebrow text-mute block mb-2">FAQ</span>
+        <span class="mono-eyebrow text-mute block mb-2">Perguntas Frequentes</span>
         <h2
           id="holiday-faq"
           class="text-xl font-bold text-ink font-display tracking-tight mb-4"
         >
-          {rule.name} questions
+          {rule.name} - Perguntas
         </h2>
         <dl class="divide-y divide-hairline">
           {faqs.map((faq) => (

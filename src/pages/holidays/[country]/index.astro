@@ -46,40 +46,40 @@ const nextOccurrence = getCountryHolidayOverview(country.code, today)
 
 const FAQS = [
   {
-    question: `What are the public holidays in ${country.name}?`,
-    answer: `${country.name} has ${getOccurrencesForCountry(country.code, currentYear).length} public holidays in ${currentYear}. The full calendar is listed by month on this page, with observed dates shown wherever a holiday falls on a weekend.`,
+    question: `Quais são os feriados públicos em ${country.name}?`,
+    answer: `${country.name} tem ${getOccurrencesForCountry(country.code, currentYear).length} feriados públicos em ${currentYear}. O calendário completo está listado por mês nesta página, com datas observadas mostradas sempre que um feriado cair em fim de semana.`,
   },
   {
-    question: `Are weekend holidays moved in ${country.name}?`,
+    question: `Feriados nos fins de semana são movidos em ${country.name}?`,
     answer:
       country.observedRule === "us-federal"
-        ? "Yes. A Saturday holiday is observed on the preceding Friday and a Sunday holiday on the following Monday."
+        ? "Sim. Um feriado de sábado é observado na sexta-feira anterior e um feriado de domingo é observado na segunda-feira seguinte."
         : country.observedRule === "next-weekday"
-          ? "Yes. A weekend holiday is observed on the next available weekday, and a second holiday can move again to avoid a collision."
-          : `No. ${country.name} does not move public holidays off a weekend for the national calendar shown here.`,
+          ? "Sim. Um feriado no fim de semana é observado no próximo dia útil disponível, e um segundo feriado pode se mover novamente para evitar colisão."
+          : `Não. ${country.name} não move feriados públicos para fora do fim de semana no calendário nacional mostrado aqui.`,
   },
   {
-    question: "How many days until the next holiday?",
+    question: "Quantos dias até o próximo feriado?",
     answer: nextOccurrence
-      ? `The next holiday is ${nextOccurrence.definition.name} on ${formatDateShort(nextOccurrence.date)}, which is ${relativeDayLabel(nextOccurrence.date, today).toLowerCase()}. Open its page for a live countdown.`
-      : "The next holiday date has not been published yet.",
+      ? `O próximo feriado é ${nextOccurrence.definition.name} em ${formatDateShort(nextOccurrence.date)}, que é ${relativeDayLabel(nextOccurrence.date, today).toLowerCase()}. Abra sua página para uma contagem regressiva ao vivo.`
+      : "A data do próximo feriado ainda não foi publicada.",
   },
 ];
 ---
 
 <Layout
-  title={`${country.name} Public Holidays ${currentYear}`}
-  description={`Public holiday calendar for ${country.name}. See every holiday, the weekday, the observed date and a live countdown for ${currentYear} and beyond.`}
+  title={`${country.name} Feriados Públicos ${currentYear}`}
+  description={`Calendário de feriados públicos de ${country.name}. Veja todos os feriados, o dia da semana, a data observada e uma contagem regressiva ao vivo para ${currentYear} e além.`}
   keywords={[
-    `${country.name} holidays`,
-    `${country.name} public holidays`,
-    `${country.name} holiday calendar`,
-    `next holiday ${country.name}`,
+    `feriados ${country.name}`,
+    `feriados públicos ${country.name}`,
+    `calendário de feriados ${country.name}`,
+    `próximo feriado ${country.name}`,
   ]}
   faqs={FAQS}
   breadcrumbs={[
-    { name: "Home", url: "/" },
-    { name: "Holiday Countdowns", url: "/holidays" },
+    { name: "Início", url: "/" },
+    { name: "Contagens Regressivas de Feriados", url: "/holidays" },
     { name: country.name, url: `/holidays/${country.slug}` },
   ]}
 >
@@ -89,8 +89,8 @@ const FAQS = [
     <main class="max-w-5xl mx-auto px-4 py-8 flex-1 w-full">
       <Breadcrumbs
         items={[
-          { name: "Home", href: "/" },
-          { name: "Holiday Countdowns", href: "/holidays" },
+          { name: "Início", href: "/" },
+          { name: "Contagens Regressivas de Feriados", href: "/holidays" },
           { name: country.name },
         ]}
       />
@@ -105,13 +105,13 @@ const FAQS = [
           <span class="mono-eyebrow text-mute">{country.name}</span>
         </div>
         <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-ink font-display mb-2.5">
-          {country.name} Public Holidays
+          Feriados Públicos de {country.name}
         </h1>
         <p class="text-sm sm:text-base text-body leading-relaxed max-w-2xl">
-          Every public holiday in {country.name}, grouped by month. Open any
-          holiday for a live countdown and the next five years of dates.
+          Todos os feriados públicos em {country.name}, agrupados por mês. Abra qualquer
+          feriado para uma contagem regressiva ao vivo e os próximos cinco anos de datas.
           {country.observedRule !== "none" &&
-            " Observed dates are shown where a holiday falls on a weekend."}
+            " Datas observadas são mostradas onde um feriado cair em fim de semana."}
         </p>
       </section>
 
@@ -150,7 +150,7 @@ const FAQS = [
               </h2>
               {months.length === 0 ? (
                 <p class="card text-sm text-mute">
-                  No published holiday dates for {year} yet.
+                  Nenhuma data de feriado publicada para {year} ainda.
                 </p>
               ) : (
                 <div class="space-y-4">
@@ -208,20 +208,19 @@ const FAQS = [
 
       <section class="card mt-10">
         <h2 class="text-lg font-bold text-ink font-display tracking-tight mb-3">
-          Counting working days around {country.name} holidays
+          Contando dias úteis ao redor dos feriados de {country.name}
         </h2>
         <p class="text-sm leading-relaxed text-body max-w-3xl">
-          Need to know how many working days a project has around these dates? The
-          <a href={`/business-days/${country.businessSlug}/`} class="text-link hover:text-link-deep underline underline-offset-2">
-            business days calculator
+          Precisa saber quantos dias úteis um projeto tem ao redor dessas datas? A
+          <a href={`/business-dias/${country.businessSlug}/`} class="text-link hover:text-link-deep underline underline-offset-2">
+            calculadora de dias úteis
           </a>
-          excludes weekends and the {country.adjective.toLowerCase()} public
-          holidays shown on this page, including the observed weekday. You can
-          also
+          exclui fins de semana e os feriados públicos {country.adjective.toLowerCase()}
+          mostrados nesta página, incluindo o dia útil observado. Você também pode
           <a href={`/add-subtract/`} class="text-link hover:text-link-deep underline underline-offset-2">
-            add or subtract days
+            adicionar ou subtrair dias
           </a>
-          from any holiday date.
+          a partir de qualquer data de feriado.
         </p>
       </section>
     </main>
