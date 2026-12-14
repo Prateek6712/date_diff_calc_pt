@@ -2246,21 +2246,21 @@ existe e é contado como qualquer outra data, e um período inclusivo adiciona o
   // Simplified holiday data for demo - in production this would come from an API
   const SIMPLE_HOLIDAYS: Record<string, { name: string; date: string }[]> = {
     US: [
-      { name: "New Year's Day", date: "2026-01-01" },
-      { name: "Martin Luther King Jr. Day", date: "2026-01-19" },
-      { name: "Presidents' Day", date: "2026-02-16" },
+      { name: "Ano Novo", date: "2026-01-01" },
+      { name: "Dia de Martin Luther King Jr.", date: "2026-01-19" },
+      { name: "Dia dos Presidentes", date: "2026-02-16" },
       { name: "Memorial Day", date: "2026-05-25" },
-      { name: "Independence Day", date: "2026-07-04" },
-      { name: "Labor Day", date: "2026-09-07" },
-      { name: "Columbus Day", date: "2026-10-12" },
-      { name: "Veterans Day", date: "2026-11-11" },
-      { name: "Thanksgiving", date: "2026-11-26" },
-      { name: "Christmas Day", date: "2026-12-25" },
+      { name: "Independência dos EUA", date: "2026-07-04" },
+      { name: "Dia do Trabalho", date: "2026-09-07" },
+      { name: "Dia de Columbus", date: "2026-10-12" },
+      { name: "Dia dos Veteranos", date: "2026-11-11" },
+      { name: "Dia de Ação de Graças", date: "2026-11-26" },
+      { name: "Natal", date: "2026-12-25" },
     ],
     BR: [
       { name: "Confraternização Universal", date: "2026-01-01" },
       { name: "Carnaval", date: "2026-02-17" },
-      { name: "Sexta-feira Santo", date: "2026-04-03" },
+      { name: "Sexta-feira Santa", date: "2026-04-03" },
       { name: "Páscoa", date: "2026-04-05" },
       { name: "Tiradentes", date: "2026-04-21" },
       { name: "Dia do Trabalho", date: "2026-05-01" },
@@ -2271,17 +2271,17 @@ existe e é contado como qualquer outra data, e um período inclusivo adiciona o
       { name: "Nossa Senhora Aparecida", date: "2026-10-12" },
       { name: "Feriado Constitucional", date: "2026-11-02" },
       { name: "Proclamação da República", date: "2026-11-15" },
-      { name: "Christmas Day", date: "2026-12-25" },
+      { name: "Natal", date: "2026-12-25" },
     ],
     GB: [
-      { name: "New Year's Day", date: "2026-01-01" },
-      { name: "Good Friday", date: "2026-04-03" },
-      { name: "Easter Monday", date: "2026-04-06" },
-      { name: "Early May Bank Holiday", date: "2026-05-04" },
-      { name: "Spring Bank Holiday", date: "2026-05-25" },
-      { name: "Summer Bank Holiday", date: "2026-08-31" },
-      { name: "Christmas Day", date: "2026-12-25" },
-      { name: "Boxing Day", date: "2026-12-26" },
+      { name: "Ano Novo", date: "2026-01-01" },
+      { name: "Sexta-feira Santa", date: "2026-04-03" },
+      { name: "Segunda-feira de Páscoa", date: "2026-04-06" },
+      { name: "Feriado Bancário de Maio", date: "2026-05-04" },
+      { name: "Feriado Bancário de Primavera", date: "2026-05-25" },
+      { name: "Feriado Bancário de Verão", date: "2026-08-31" },
+      { name: "Natal", date: "2026-12-25" },
+      { name: "Dia de Boxing", date: "2026-12-26" },
     ],
   };
 
@@ -2342,7 +2342,7 @@ existe e é contado como qualquer outra data, e um período inclusivo adiciona o
         countdownText = `Em ${diffDays} dias`;
       }
 
-      const dateFormatted = new Intl.DateTimeFormat("en-US", {
+      const dateFormatted = new Intl.DateTimeFormat("pt-BR", {
         month: "long",
         day: "numeric",
         year: "numeric",

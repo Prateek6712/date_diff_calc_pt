@@ -1,7 +1,5 @@
-import type { CountryCode, CountryInfo } from "../lib/holidayTypes";
-
-export const COUNTRIES: Record<CountryCode, CountryInfo> = {
-  BR: {
+const countries = {
+BR: {
     code: "BR",
     slug: "br",
     businessSlug: "br",
@@ -32,19 +30,19 @@ export const COUNTRIES: Record<CountryCode, CountryInfo> = {
     shortName: "US",
     flag: "🇺🇸",
     flagUrl: "/flags/us.svg",
-    adjective: "Federal dos EUA",
+    adjective: "US Federal",
     observedRule: "us-federal",
-    businessSeoTitle: "Calculadora de Dias Úteis e Feriados dos EUA",
+    businessSeoTitle: "Calculadora de Dias Úteis e Feriados nos EUA",
     businessSeoDescription: (year: number) =>
-      `Contar dias úteis nos Estados Unidos entre duas datas, excluindo fins de semana e feriados federais dos EUA usando datas observadas. Veja dias de trabalho restantes em ${year}.`,
+      `Contar dias úteis nos EUA entre duas datas, excluindo finais de semana e feriados federais dos EUA usando datas observadas. Veja dias de trabalho restantes em ${year}.`,
     businessGuide: {
       heading: "Como os feriados federais dos EUA afetam a contagem",
       intro:
-        "O calendário federal dos Estados Unidos inclui onze feriados públicos anuais, desde o Dia de Ano Novo e o Dia de Martin Luther King Jr. até o Dia de Ação de Graças e o Natal.",
+        "O calendário federal dos Estados Unidos inclui onze feriados públicos previstos no Título 5 do Código dos EUA. Agências federais, o Serviço Postal e as principais bolsas de valores fecham no dia.",
       rules:
-        "De acordo com as regras federais, um feriado que cair em sábado é observado na sexta-feira anterior, e um feriado que cair em domingo é observado no dia útil seguinte. Ao calcular dias úteis, esta ferramenta exclui o dia da semana observado em vez da data do fim de semana.",
+        "Pelas regras federais, se um feriado cair em sábado, os órgãos federais fecham na sexta-feira; se cair em domingo, fecham na segunda-feira. Empregadores privados e redes de varejo costumam abrir no feriado, enquanto bancos e tribunais ficam fechados.",
       scheduleNote:
-        "Agências federais, o Serviço Postal dos EUA e os mercados de valores fecham em todos os onze feriados federais, enquanto muitos empregadores privados e bancos de varejo também seguem o calendário da Reserva Federal. Observâncias estaduais como o Dia dos Patriotas ou dias eleitorais locais não são incluídas automaticamente.",
+        "Agências federais, o Serviço Postal dos EUA e os mercados de valores mobiliários fecham nos feriados federais. Muitos empregadores e bancos também seguem o calendário do Federal Reserve."
     },
   },
   GB: {
@@ -55,19 +53,19 @@ export const COUNTRIES: Record<CountryCode, CountryInfo> = {
     shortName: "UK",
     flag: "🇬🇧",
     flagUrl: "/flags/gb.svg",
-    adjective: "Bancário do Reino Unido",
+    adjective: "UK Bank",
     observedRule: "next-weekday",
     businessSeoTitle: "Calculadora de Dias Úteis e Feriados do Reino Unido",
     businessSeoDescription: (year: number) =>
-      `Contar dias úteis no Reino Unido entre duas datas, excluindo fins de semana e feriados públicos do Reino Unido usando datas observadas. Veja dias de trabalho restantes em ${year}.`,
+      `Contar dias úteis no Reino Unido entre duas datas, excluindo finais de semana e feriados públicos do Reino Unido usando datas observadas. Veja dias de trabalho restantes em ${year}.`,
     businessGuide: {
       heading: "Como os feriados bancários do Reino Unido afetam a contagem",
       intro:
-        "O calendário padrão da Inglaterra e da Paés do Gales cobre oito feriados bancários anuais: Dia de Ano Novo, Sexta-feira Santa, Segunda-feira de Páscoa, dois feriados bancários de maio, o Feriado Bancário de Verão de Agosto, Natal e Boxing Day.",
+        "O calendário padrão da Inglaterra e Gales cobre oito feriados bancários anuais: Ano Novo, Sexta-feira Santa, Segunda-feira de Páscoa, dois feriados de Maio, o feriado de Agosto e o feriado de Natal, além do feriado de Boxing Day.",
       rules:
-        "Sempre que um feriado bancário fixo do Reino Unido cair em sábado ou domingo, um dia substituto é movido para o próximo dia útil disponível. Se Natal e Boxing Day caírem ambos em fim de semana, dois dias úteis consecutivos são atribuídos (como segunda e terça-feira) para que nenhum feriado seja perdido.",
+        "Sempre que um feriado bancário fixo cair em sábado ou domingo, é transferido para o próximo dia útil disponível. Se Natal e Boxing Day caírem em fim de semana, dois dias úteis consecutivos são designados como feriados substitutos.",
       scheduleNote:
-        "Bancos, departamentos governamentais e a maioria das escritórios corporativos fecham nos feriados bancários. A Escócia e a Nova Irlanda observam datas regionais adicionais, como o Dia de Santa André ou a Batalha do Boyne, que podem ser tratados ajustando os dias não trabalháveis.",
+        "Bancos de compensação, escritórios governamentais e a maioria dos escritórios corporativos fecham nos feriados bancários. Na Escócia, 2 de janeiro também é um feriado bancário separado (movido para terça-feira quando 1º ou 2 de janeiro coincidem com o fim de semana), como parte das comemorações do Hogmanay."
     },
   },
   CA: {
@@ -78,19 +76,19 @@ export const COUNTRIES: Record<CountryCode, CountryInfo> = {
     shortName: "Canada",
     flag: "🇨🇦",
     flagUrl: "/flags/ca.svg",
-    adjective: "Estatutária Canadense",
+    adjective: "Canadian Statutory",
     observedRule: "next-weekday",
     businessSeoTitle: "Calculadora de Dias Úteis e Feriados do Canadá",
     businessSeoDescription: (year: number) =>
-      `Contar dias úteis no Canadá entre duas datas, excluindo fins de semana e feriados estatutários canadenses. Veja dias de trabalho restantes em ${year}.`,
+      `Contar dias úteis no Canadá entre duas datas, excluindo finais de semana e feriados estatutários canadenses. Veja dias de trabalho restantes em ${year}.`,
     businessGuide: {
       heading: "Como os feriados estatutários canadenses afetam a contagem",
       intro:
-        "O Canadá mescla feriados estatutários federais em todo o país—como o Dia de Ano Novo, Sexta-feira Santa, Dia da Independência Canadense, Dia do Trabalho, Opgan do Colheito e Natal—com feriados cívicos e provinciais amplamente observados, incluindo Family Day e Victoria Day.",
+        "O Canadá combina feriados nacionais federais - como Ano Novo, Sexta-feira Santa, Dia de Canada, Dia do Trabalho, Dia de Ação de Graças e Natal - com feriados civis e provinciais como Dia da Família, Feriado Cívico e o Dia Nacional da Verdade e Reconciliação.",
       rules:
-        "Quando o Dia de Ano Novo, Aniversário do Canadá, Dia da Remembrança, Natal ou Boxing Day cair em fim de semana, os ambientes feederais e bancos observam um feriado substituto no próximo dia útil disponível, adiantando Boxing Day se Natal já tiver reclamado segunda-feira.",
+        "Quando Ano Novo, Dia de Canada, Dia de Lembrança, Natal ou Boxe de Natal caem em fim de semana, os servidores federais e bancos observam o feriado no próximo dia útil. As regras provinciais definem se o setor privado folga na segunda-feira.",
       scheduleNote:
-        "Como as normas de emprego no Canadá são divididas entre indústrias federais e dez províncias mais três territórios, certos feriados como Family Day, Civic Holiday ou National Day for Truth and Reconciliation variam por província e empregador.",
+        "As normas de emprego no Canadá são divididas entre setores federais e dez províncias mais três territórios, resultando em variações nos feriados como o Dia da Família, o Feriado Cívico ou o Dia Nacional da Verdade e Reconciliação."
     },
   },
   AU: {
@@ -101,7 +99,7 @@ export const COUNTRIES: Record<CountryCode, CountryInfo> = {
     shortName: "Australia",
     flag: "🇦🇺",
     flagUrl: "/flags/au.svg",
-    adjective: "Nacional Australiana",
+    adjective: "Australian National",
     observedRule: "next-weekday",
     businessSeoTitle: "Calculadora de Dias Úteis e Feriados da Austrália",
     businessSeoDescription: (year: number) =>
@@ -109,11 +107,11 @@ export const COUNTRIES: Record<CountryCode, CountryInfo> = {
     businessGuide: {
       heading: "Como os feriados públicos australianos afetam a contagem",
       intro:
-        "O quadro nacional de feriados públicos australianos inclui o Dia de Ano Novo, Australia Day, Sexta-feira Santa, Segunda-feira de Páscoa, ANZAC Day, Aniversário do Rei, Natal e Boxing Day.",
+        "O calendário nacional de feriados públicos da Austrália inclui Ano Novo, Dia da Austrália, Sexta-feira Santa, Segunda-feira de Páscoa, Dia do ANZAC, Aniversário do Rei, Natal e Boxing Day.",
       rules:
-        "A maioria dos feriados fixos australianos—exceto ANZAC Day—recebe um feriado público de dia útil substituto ou adicional quando caem em sábado ou domingo, garantindo dias substitutos consecutivos quando Natal e Boxing Day se sobreponham ao fim de semana.",
+        "A maioria dos feriados fixos na Austrália - exceto o Dia do ANZAC - recebe um feriado substituto ou adicional quando cai em sábado ou domingo, garantindo dois dias consecutivos quando Natal e Boxing Day se sobrepõem ao fim de semana.",
       scheduleNote:
-        "Diferentes estados e territórios australianos adicionam datas regionais, como Melbourne Cup Day na Vitória ou datas distintas de Aniversário do Rei no Queensland e na Austrália Ocidental, então verifique os gabinetes estaduais para prazos de folha de pagamento ou tribunal.",
+        "Cada estado e território australiano adiciona feriados regionais como o Melbourne Cup Day na Victoria ou datas diferentes do Aniversário do Rei em Queensland e Austrália Ocidental, exigindo verificação dos gazetários estaduais para prazos de folha ou corte."
     },
   },
   FR: {
@@ -124,7 +122,7 @@ export const COUNTRIES: Record<CountryCode, CountryInfo> = {
     shortName: "France",
     flag: "🇫🇷",
     flagUrl: "/flags/fr.svg",
-    adjective: "Nacional Francesa",
+    adjective: "French National",
     observedRule: "none",
     businessSeoTitle: "Calculadora de Dias Úteis e Feriados da França",
     businessSeoDescription: (year: number) =>
@@ -132,11 +130,11 @@ export const COUNTRIES: Record<CountryCode, CountryInfo> = {
     businessGuide: {
       heading: "Como os feriados públicos franceses (jours fériés) afetam a contagem",
       intro:
-        "A França metropolitana reconhece onze feriados públicos estatutários (jours fériés), combinando aniversários civis como o Dia da Bastilha, Dia da Vitória e Armistício com festas cristãs móveis ligadas à Páscoa.",
+        "A França reconhece onze feriados públicos (jours fériés) no Código do Trabalho, combinando aniversários civis como o Dia da Bastilha com feriados móveis cristãos ligados à Páscoa.",
       rules:
-        "A França não desloca feriados públicos no fim de semana para segunda-feira ou sexta-feira anterior. Se o Dia da Bastilha ou a Assunção caírem em sábado ou domingo, nenhum dia útil substituto é concedido automaticamente, então a contagem de dias úteis só diminui quando o feriado cair de segunda a sexta.",
+        "A França não transfere feriados públicos para segunda-feira quando caem em fim de semana. Se o Bastille Day ou o Dia da Assunção caírem em sábado ou domingo, não há substituição automática, e a redução de dias úteis ocorre apenas quando o feriado cai de segunda a sexta-feira.",
       scheduleNote:
-        "Maio na França frequentemente concentra Labore Day, Dia da Vitória, Quinta-feira da Ascensão e Segunda-feira de Pentecostes em algumas semanas, criando 'faire le pont' dias de ponte populares onde escritórios tomam um sexta-feira extra—embora apenas datas estatutárias sejam excluídas automaticamente.",
+        "Maio na França frequentemente concentra o Dia do Trabalho, o Dia da Vitória, o Dia de Ascensão e a Segunda-feira de Pentecostes em poucos dias, criando popularmente 'faire le pont' - dias de feriado prolongados em que muitos funcionários tiram sexta-feira de folga."
     },
   },
   DE: {
@@ -147,7 +145,7 @@ export const COUNTRIES: Record<CountryCode, CountryInfo> = {
     shortName: "Germany",
     flag: "🇩🇪",
     flagUrl: "/flags/de.svg",
-    adjective: "Federal Alemã",
+    adjective: "German Federal",
     observedRule: "none",
     businessSeoTitle: "Calculadora de Dias Úteis e Feriados da Alemanha",
     businessSeoDescription: (year: number) =>
@@ -155,11 +153,11 @@ export const COUNTRIES: Record<CountryCode, CountryInfo> = {
     businessGuide: {
       heading: "Como os feriados federais alemães (Feiertage) afetam a contagem",
       intro:
-        "A Alemanha observa nove feriados públicos em todo o país através de todos os dezesseis Bundesländer: Dia de Ano Novo, Sexta-feira Santa, Segunda-feira de Páscoa, Tag der Arbeit, Quinta-feira da Ascensão, Segunda-feira de Pentecostes, German Unity Day, Natal e o segundo dia de Natal.",
+        "A Alemanha observa nove feriados públicos nacionais em todos os dezesseis estados federais: Ano Novo, Sexta-feira Santa, Segunda-feira de Páscoa, Dia do Trabalho, Dia da Ascensão, Segunda-feira de Pentecostes, Dia da Unidade Alemã e os dois dias de Natal.",
       rules:
-        "De acordo com a lei alemã, os feriados públicos permanecem fixos na data real do calendário sem transferência para fim de semana. Quando o German Unity Day ou Natal cair em sábado ou domingo, os escritórios não fecham na segunda-feira em substituição.",
+        "A lei alemã não transfere feriados públicos para segunda-feira quando caem em fim de semana. Lojas e supermercados permanecem fechados em 25 e 26 de dezembro por leis estaduais de fechamento do comércio.",
       scheduleNote:
-        "Vários feriados cristãos e regionais adicionais—incluindo Epifania, Corpo de Deus, Todos os Santos e Dia da Reforma—apenas se aplicam em estados específicos da Alemanha como Baviera, Baden-Württemberg ou Renânia do Norte-Vestfália.",
+        "Várias festas cristãs e regionais - como Epifania, Corpus Christi, Todos os Santos e a Reforma - são observadas apenas em alguns estados, como Baviera, Baden-Württemberg e Renânia do Norte-Vestfália."
     },
   },
   IT: {
@@ -170,7 +168,7 @@ export const COUNTRIES: Record<CountryCode, CountryInfo> = {
     shortName: "Italy",
     flag: "🇮🇹",
     flagUrl: "/flags/it.svg",
-    adjective: "Nacional Italiana",
+    adjective: "Italian National",
     observedRule: "none",
     businessSeoTitle: "Calculadora de Dias Úteis e Feriados da Itália",
     businessSeoDescription: (year: number) =>
@@ -178,11 +176,11 @@ export const COUNTRIES: Record<CountryCode, CountryInfo> = {
     businessGuide: {
       heading: "Como os feriados nacionais italianos afetam a contagem",
       intro:
-        "A Itália observa doze feriados públicos nacionais em marcos civis—Dia da Liberdade, Dia do Trabalho e Festa della República—e festas católicas como Epifania, Ferragosto, Todos os Santos, Immaculada Conceição, Natal e San Estêvão.",
+        "A Itália observa doze feriados nacionais que combinam marcos civis - como o Dia da Liberdade e o Dia do Trabalho - com feriados católicos como Epifania, Ferragosto, Todos os Santos, a Imaculada Conceição, o Natal e o Dia de Santo Estêvão.",
       rules:
-        "Os feriados estatutários italianos não são deslocados para um dia da semana próximo quando caem em fim de semana, então apenas feriados que cairem de segunda a sexta reduzem a contagem de dias úteis.",
+        "Os feriados italianos são fixos em suas datas de calendário, sem transferência para segunda-feira quando caem em fim de semana. A redução de dias úteis ocorre apenas quando o feriado cai de segunda a sexta-feira.",
       scheduleNote:
-        "Além do calendário nacional, grandes cidades italianas fecham escritórios nos feriados das suas santa patronagens—como San Giovanni em Turim e Florença, ou Santos Pedro e Paulo em Roma no dia 29 de junho—e muitos negócios desaceleram em torno de meados de agosto no Ferragosto.",
+        "Em agosto, a maioria das empresas italianas reduz suas operações para o Ferragosto, feriado em 15 de agosto que coincide com a Assunção. Muitas cidades e praias ficam movimentadas durante esse período."
     },
   },
   IN: {
@@ -193,19 +191,19 @@ export const COUNTRIES: Record<CountryCode, CountryInfo> = {
     shortName: "India",
     flag: "🇮🇳",
     flagUrl: "/flags/in.svg",
-    adjective: "Gazeteada Indiana",
+    adjective: "Indian Gazetted",
     observedRule: "none",
     businessSeoTitle: "Calculadora de Dias Úteis e Feriados da Índia",
     businessSeoDescription: (year: number) =>
-      `Contar dias úteis na Índia entre duas datas, excluindo fins de semana e feriados gazetados indianos. Veja dias de trabalho restantes em ${year}.`,
+      `Contar dias úteis na Índia entre duas datas, excluindo fins de semana e feriados oficiais gazetted. Veja dias de trabalho restantes em ${year}.`,
     businessGuide: {
-      heading: "Como os feriados gazetados indianos afetam a contagem",
+      heading: "Como os feriados oficiais indianos afetam a contagem",
       intro:
-        "O calendário central da Índia abrange três feriados nacionais fixos—Dia da República, Dia da Independência e Gandhi Jayanti—junto com principais feriados hindus, islâmicos, sikh, jain, budistas e cristãos gazetados cujas datas mudam anualmente por calendários lunares.",
+        "O calendário central da Índia inclui três feriados nacionais fixos - Dia da República, Dia da Independência e o Dia de Gandhi - além de feriados gazetted hindus, islâmicos, siques, jainistas, budistas e cristãos, cujas datas variam anualmente conforme o calendário lunar.",
       rules:
-        "Os feriados gazetados centrais na Índia são observados na data exata do calendário sem transferência para fim de semana, então uma festa que cair em domingo não é automaticamente transferida para segunda-feira.",
+        "Os feriados gazetted no nível central da Índia são observados em suas datas exatas sem transferência para o próximo dia útil, mesmo que caiam em domingo.",
       scheduleNote:
-        "Enquanto os escritórios federais do governo central seguem a lista principal de gazetados, os bancos indianos seguem calendários específicos por estado para títulos negociáveis e negócios privados frequentemente combinam meias jornadas de sábado ou sábados alternados com feriados de festival estaduais.",
+        "Embora os órgãos governamentais federais sigam o calendário nacional, bancos e empresas privadas seguem calendários estaduais específicos e muitas vezes combinam meias-noites de sábado com feriados estaduais."
     },
   },
   PT: {
@@ -218,49 +216,27 @@ export const COUNTRIES: Record<CountryCode, CountryInfo> = {
     flagUrl: "/flags/pt.svg",
     adjective: "Portuguesa",
     observedRule: "none",
-    businessSeoTitle: "Calculadora de Dias úteis em Portugal",
+    businessSeoTitle: "Calculadora de Dias Úteis em Portugal",
     businessSeoDescription: (year: number) =>
       `Contar dias úteis em Portugal entre duas datas, excluindo fins de semana e feriados portugueses usando datas observadas. Veja dias de trabalho restantes em ${year}.`,
     businessGuide: {
       heading: "Como os feriados portugueses afetam a contagem",
       intro:
-        "O calendário de feriados nacionais de Portugal inclui feriados nacionais ao longo do ano, como o Dia de Ano Novo, o Dia do Trabalho, o Dia de Portugal e o Natal.",
+        "O calendário de feriados nacionais de Portugal inclui feriados como Ano Novo, Dia do Trabalho, Dia de Portugal e Natal ao longo do ano, com feriados regionais e municipais variando por distrito.",
       rules:
-        "Segundo regras gerais, se um feriado cair em sábado, é observado na sexta-feira anterior. Se cair em domingo, é observado na segunda-feira seguinte. Os feriados regionais e municipais variam por distrito e podem não ser incluídos automaticamente.",
+        "Quando um feriado cai em sábado no Portugal, é observado na sexta-feira anterior; quando cai em domingo, é observado na segunda-feira seguinte. Feriados regionais e municipais podem não ser incluídos automaticamente.",
       scheduleNote:
-        "Agências federais, os Correios e os mercados financeiros fecham nos feriados nacionais. Empresas privadas e bancos também podem seguir o calendário do Banco de Portugal, mas feriados regionais e locais não são padronizados nacionalmente.",
+        "Agências federais, os Correios e os mercados financeiros fecham nos feriados nacionais. Empresas privadas e bancos podem seguir o calendário do Banco de Portugal, mas feriados regionais e locais não são padronizados nacionalmente."
     },
   },
 };
 
-export const COUNTRY_LIST = Object.values(COUNTRIES);
+export const COUNTRIES = countries;
+export const COUNTRY_LIST = Object.values(countries);
 
-export const COUNTRY_BY_SLUG: Record<string, CountryInfo> = Object.fromEntries(
-  COUNTRY_LIST.map((country) => [country.slug, country]),
-);
-
-export const COUNTRY_BY_BUSINESS_SLUG: Record<string, CountryInfo> = Object.fromEntries(
-  COUNTRY_LIST.map((country) => [country.businessSlug, country]),
-);
-
-/**
- * Resolve a country from any URL-friendly value. Accepts the ISO code (`BR`),
- * the holiday slug (`br`) and the business-days slug (`br`), so old links and
- * parameterized deep links keep working.
- */
-export function resolveCountryParam(
-  value: string | null | undefined,
-): CountryInfo | undefined {
-  if (!value) return undefined;
-  const normalized = value.trim().toLowerCase();
-  return COUNTRY_LIST.find(
-    (country) =>
-      country.code.toLowerCase() === normalized ||
-      country.slug.toLowerCase() === normalized ||
-      country.businessSlug.toLowerCase() === normalized,
+export function resolveCountryParam(param: string | null | undefined): (typeof COUNTRIES)[keyof typeof COUNTRIES] | undefined {
+  if (!param) return undefined;
+  return Object.values(COUNTRIES).find(
+    (country) => country.slug === param || country.code === param
   );
-}
-
-export function isCountryCode(value: unknown): value is CountryCode {
-  return typeof value === "string" && value in COUNTRIES;
 }

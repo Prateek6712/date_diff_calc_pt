@@ -190,7 +190,7 @@ const eventSchema = next
         <p class="text-sm sm:text-base text-body leading-relaxed max-w-2xl">
           {content.summary}
           {rule.localName && (
-            <> In {country.name}, it is locally known as <span class="italic">{rule.localName}</span>.</>
+            <> Em {country.name}, é conhecido localmente como <span class="italic">{rule.localName}</span>.</>
           )}
         </p>
       </section>
@@ -335,13 +335,13 @@ const eventSchema = next
         ) : (
           <section class="card-elevated mb-6">
             <h2 class="text-lg font-bold text-ink font-display mb-2">
-              Next date to be confirmed
+              Próxima data a ser confirmada
             </h2>
             <p class="text-sm text-body leading-relaxed max-w-2xl">
-              {rule.name} follows a lunar or religious calendar, so its date is
-              confirmed closer to the event. Fixed-date and rule-based holidays
-              are generated automatically, but this page will not invent a date
-              that has not been published.
+              {rule.name} segue um calendário lunar ou religioso, então sua data é
+              confirmada mais próximo do evento. Feriados de data fixa e baseados em
+              regra são gerados automaticamente, mas esta página não inventa uma data
+              que não foi publicada.
             </p>
           </section>
         )
@@ -373,23 +373,23 @@ const eventSchema = next
           <p class="text-sm leading-relaxed text-body">
             {
               rule.rule.kind === "fixed" &&
-                `In ${country.name}, ${rule.name} is a fixed-date ${rule.type.toLowerCase()} holiday falling on the same calendar date each year, so its weekday advances across the week from year to year.`
+                `Em ${country.name}, ${rule.name} é um feriado de data fixa ${rule.type.toLowerCase()}, caindo na mesma data do calendário a cada ano, então seu dia da semana avança ao longo da semana de ano para ano.`
             }
             {
               rule.rule.kind === "nth-weekday" &&
-                `In ${country.name}, ${rule.name} follows a weekday recurrence rule rather than a fixed day of the month, keeping the ${rule.type.toLowerCase()} holiday on the same weekday every year.`
+                `Em ${country.name}, ${rule.name} segue uma regra de recorrência por dia da semana em vez de um dia fixo do mês, mantendo o feriado ${rule.type.toLowerCase()} no mesmo dia da semana a cada ano.`
             }
             {
               rule.rule.kind === "before-date" &&
-                `In ${country.name}, ${rule.name} is anchored to a fixed calendar cutoff, taking the required weekday on or immediately before that anchor date each year.`
+                `Em ${country.name}, ${rule.name} está ancorado a um corte de calendário fixo, tomando o dia da semana requerido em ou imediatamente antes dessa data-alvo a cada ano.`
             }
             {
               rule.rule.kind === "easter" &&
-                `In ${country.name}, ${rule.name} is tied to the Western Easter cycle, moving between late March and late April depending on the spring full moon.`
+                `Em ${country.name}, ${rule.name} está ligado ao ciclo ocidental da Páscoa, movendo-se entre o final de março e o final de abril dependendo da lua cheia de primavera.`
             }
             {
               rule.rule.kind === "explicit" &&
-                `In ${country.name}, ${rule.name} follows a lunar or religious calendar confirmed in published official schedules, so dates are recorded directly for each confirmed year.`
+                `Em ${country.name}, ${rule.name} segue um calendário lunar ou religioso confirmado em programação oficial publicada, então as datas são registradas diretamente para cada ano confirmado.`
             }
           </p>
           {content.planning && (
@@ -417,7 +417,7 @@ const eventSchema = next
                     {formatDateShort(itemNext!.date)}
                   </p>
                   <p class="text-xs text-link mt-1.5">
-                    {diffCalendarDays(today, itemNext!.date)} days away
+                    {diffCalendarDays(today, itemNext!.date)} dias
                   </p>
                 </a>
               ))}

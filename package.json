@@ -12,6 +12,7 @@
     "test": "tsx --test src/lib/__tests__/dateMath.test.ts src/lib/__tests__/holidayEngine.test.ts",
     "deploy": "npm run build && wrangler pages deploy dist --project-name=date-diff-calc",
     "deploy:prod": "npm run build && wrangler pages deploy dist --project-name=onlinedayscalculator --env production",
+    "deploy:preview": "npm run build && wrangler pages deploy dist --project-name=date-diff-calc",
     "astro": "astro"
   },
   "dependencies": {

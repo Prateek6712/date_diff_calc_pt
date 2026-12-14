@@ -495,4 +495,112 @@ export const SHARED_HOLIDAY_CONTENT: Record<string, HolidayContent> = {
     planning:
       "Órgãos do governo central e estadual, bancos e as bolsas indianas (NSE/BSE) fecham em 26 de janeiro, com grandes restrições de trânsito e perímetros de segurança no centro de Nova Délhi durante o desfile da manhã.",
   },
+
+  /* ---------------- Portugal holidays ---------------- */
+  "pt:new-years-day": {
+    summary:
+      "O Dia de Ano Novo (Ano Novo), em 1º de janeiro, é um feriado público em Portugal. Contagem regressiva ao vivo, datas dos próximos cinco anos e regras de observância portuguesas.",
+    about:
+      "Em Portugal, 1º de janeiro é um feriado público nacional comemorado em todo o país pela Decreto-Lei n.º 7/99.",
+    history:
+      "1º de janeiro foi estabelecido como feriado público em Portugal desde o século 19, tradição hereditária dos domínios portugueses.",
+    observance:
+      "Em Portugal, o Ano Novo é um feriado fixo, não há substituição de fim de semana. Escritórios públicos, bancos e escolas fecham em todo o país.",
+    planning:
+      "Empresas e bancos portugueses fecham em 1º de janeiro. Reserve viagens e verifique horários de funcionamento de lojas e serviços.",
+  },
+  "pt:good-friday": {
+    summary:
+      "A Sexta-feira Santa (Sexta-Feira Santa) é um feriado público em Portugal. Contagem regressiva ao vivo, datas dos próximos cinco anos e regras de observância.",
+    about:
+      "Em Portugal, a Sexta-feira Santa é um feriado público nacional, comemorada dois dias antes do Domingo de Páscoa.",
+    history:
+      "A tradição da Sexta-feira Santa como feriado remonta ao período católico em Portugal, consolidada na legislação pública.",
+    observance:
+      "A Sexta-feira Santa não é transferida em Portugal. Bancos, escritórios governamentais e escolas fecham no dia.",
+    planning:
+      "Muitas empresas e bancos fecham. Reserve verificações de serviços essenciais se precisar de atendimento específico.",
+  },
+  "pt:labor-day": {
+    summary:
+      "O Dia do Trabalho (1º de maio) é um feriado público em Portugal. Contagem regressiva ao vivo, datas dos próximos cinco anos e regras de observância.",
+    about:
+      "Em Portugal, o Dia do Trabalho em 1º de maio é um feriado público nacional, comemorado por toda a União Europeia.",
+    history:
+      "1º de maio foi estabelecido como feriado em Portugal em 1919, inspirado nos comemorativos internacionais do movimento operário.",
+    observance:
+      "Em Portugal, o Dia do Trabalho é um feriado fixo. Escritórios públicos, bancos e empresas fecham em todo o país.",
+    planning:
+      "Muitas comemorações sindicais e eventos públicos ocorrem em 1º de maio. Evite agendar atividades comerciais ou serviços essenciais neste dia.",
+  },
+  "pt:portugal-day": {
+    summary:
+      "O Dia de Portugal e dos Enfantamentos, em 10 de junho, é um feriado nacional. Contagem regressiva ao vivo, datas dos próximos cinco anos e regras de observância.",
+    about:
+      "Em Portugal, 10 de junho é o Dia de Portugal e dos Enfantamentos, comemorando a bandeira portuguesa e o descobrimento do país por Vasco da Gama em 1498.",
+    history:
+      "10 de junho foi escolhido como Dia de Portugal em 1911, em homenagem ao dia em que Vasco da Gama chegou à Índia em 1498. O 'Enfantamentos' faz referência aos países ultramarinos colonizados.",
+    observance:
+      "Em Portugal, o Dia de Portugal é um feriado nacional em todo o território. Escritórios públicos, bancos e escolas fecham.",
+    planning:
+      "Celebrações cívicas, desfiles e festivais ocorrem em todo o país, especialmente em Lisboa. Evite agendar atividades neste dia.",
+  },
+  "pt:assumption-day": {
+    summary:
+      "A Assunção de Nossa Senhora, em 15 de agosto, é um feriado público em Portugal. Contagem regressiva ao vivo, datas dos próximos cinco anos e regras de observância.",
+    about:
+      "Em Portugal, a Assunção de Nossa Senhora em 15 de agosto é um feriado público nacional, celebrado especialmente nas regiões do Algarve e Aveiro.",
+    history:
+      "A Assunção foi estabelecida como feriado público em Portugal no século 20, como parte das celebrações católicas do Ano de los Munduxis (1950).",
+    observance:
+      "Em Portugal, a Assunção é um feriado fixo. Bancos, escritórios e escolas fecham em todo o país. No Algarve, muitas empresas também fecham ou abrem com horário reduzido.",
+    planning:
+      "Dia de pico de turismo no Algarve. Evite agendar atividades no final de agosto, especialmente no sul do país.",
+  },
+  "pt:all-saints-day": {
+    summary:
+      "O Dia de Todos os Santos, em 1º de novembro, é feriado público em Portugal. Contagem regressiva ao vivo, datas dos próximos cinco anos e regras de observância.",
+    about:
+      "Em Portugal, o Dia de Todos os Santos em 1º de novembro é um feriado público nacional para lembrar e homenagear os defuntos.",
+    history:
+      "A celebração do Dia de Todos os Santos remonta à Idade Média em Portugal, consolidada como feriado cultural e religioso.",
+    observance:
+      "Em Portugal, o Dia de Todos os Santos é um feriado fixo. Bancos e escritórios públicos fecham em todo o país.",
+    planning:
+      "Famílias visitam cemitérios para homenagear os entes queridos. Evite agendar atividades comerciais neste dia.",
+  },
+  "pt:armistice-day": {
+    summary:
+      "O Dia do Armistício, em 11 de novembro, é um feriado público em Portugal. Contagem regressiva ao vivo, datas dos próximos cinco anos e regras de observância.",
+    about:
+      "Em Portugal, o Dia do Armistício em 11 de novembro comemora o fim da Primeira Guerra Mundial em 1918.",
+    history:
+      "11 de novembro foi estabelecido como feriado em Portugal em 1919, como memória do armistício de 1918.",
+    observance:
+      "Em Portugal, o Dia do Armistício é um feriado fixo. Cerimônias oficiais acontecem em todo o país, especialmente em Lisboa.",
+    planning:
+      "Eventos comemorativos e cerimônias militares são realizados. Bancos e escritórios fecham.",
+  },
+  "pt:christmas": {
+    summary:
+      "O Natal, em 25 de dezembro, é um feriado público em Portugal. Contagem regressiva ao vivo, datas dos próximos cinco anos e regras de observância.",
+    about:
+      "Em Portugal, o Natal em 25 de dezembro é um feriado público nacional, celebrado por família e com muitas tradições como a comidinha de Natal e os reis magos.",
+    history:
+      "O Natal foi estabelecido como feriado público em Portugal no século 19, tradição trazida pelos colonizadores portugueses e influenciada pelo catolicismo.",
+    observance:
+      "Em Portugal, o Natal é um feriado fixo. Bancos, escritórios e escolas fecham em todo o país. A Epifania em 6 de janeiro também é um dia de celebração importante.",
+    planning:
+      "É o maior período de fechamento comercial no ano. Lojas e supermercados têm horários limitados antes e depois do Natal.",
+  },
+  "independence-day-in": {
+    summary:
+      "A Independência da Índia, em 15 de agosto, celebra o fim do domínio britânico. Contagem regressiva ao vivo, calendário de cinco anos para a Índia.",
+    about:
+      "A Independência da Índia em 15 de agosto é um feriado nacional, comemorando o fim do domínio colonial britânico em 1947.",
+    history:
+      "15 de agosto foi escolhido como Dia da Independência da Índia por Mahatma Gandhi e o Congresso Nacional Indiano, em homenagem à revolta de 1857. A data foi oficializada como feriado federal em 1950.",
+    planning:
+      "Órgãos do governo, bancos e escolas fecham em toda a Índia. Eventos cívicos e desfiles são realizados em Nova Délhi e outras cidades maiores.",
+  },
 };

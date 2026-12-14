@@ -125,33 +125,33 @@ const BR: HolidayRuleDefinition[] = [
 /* ------------------------------------------------------------------ */
 
 const US: HolidayRuleDefinition[] = [
-  h("US", "new-years-day", "New Year's Day", fixed(1, 1), { type: "Federal" }),
-  h("US", "mlk-day", "Martin Luther King Jr. Day", nth(1, 1, 3), {
+  h("US", "new-years-day", "Ano Novo", fixed(1, 1), { type: "Federal" }),
+  h("US", "mlk-day", "Dia de Martin Luther King Jr.", nth(1, 1, 3), {
     type: "Federal",
   }),
-  h("US", "presidents-day", "Presidents' Day", nth(2, 1, 3), { type: "Federal" }),
-  h("US", "memorial-day", "Memorial Day", nth(5, 1, -1), { type: "Federal" }),
-  h("US", "juneteenth", "Juneteenth National Independence Day", fixed(6, 19), {
+  h("US", "presidents-day", "Dia dos Presidentes", nth(2, 1, 3), { type: "Federal" }),
+  h("US", "memorial-day", "Dia do Memorial", nth(5, 1, -1), { type: "Federal" }),
+  h("US", "juneteenth", "Dia Nacional de Independência de Juneteenth", fixed(6, 19), {
     type: "Federal",
     shortName: "Juneteenth",
     aliases: ["juneteenth national independence day", "freedom day"],
   }),
-  h("US", "independence-day", "Independence Day", fixed(7, 4), {
+  h("US", "independence-day", "Independência dos EUA", fixed(7, 4), {
     type: "Federal",
     contentId: "independence-day-us",
     aliases: ["fourth of july", "4th of july"],
   }),
-  h("US", "labor-day", "Labor Day", nth(9, 1, 1), {
+  h("US", "labor-day", "Dia do Trabalho", nth(9, 1, 1), {
     type: "Federal",
     contentId: "labor-day-us",
   }),
-  h("US", "columbus-day", "Columbus Day", nth(10, 1, 2), { type: "Federal" }),
-  h("US", "veterans-day", "Veterans Day", fixed(11, 11), { type: "Federal" }),
-  h("US", "thanksgiving", "Thanksgiving Day", nth(11, 4, 4), {
+  h("US", "columbus-day", "Dia de Columbus", nth(10, 1, 2), { type: "Federal" }),
+  h("US", "veterans-day", "Dia dos Veteranos", fixed(11, 11), { type: "Federal" }),
+  h("US", "thanksgiving", "Dia de Ação de Graças", nth(11, 4, 4), {
     type: "Federal",
     contentId: "thanksgiving-us",
   }),
-  h("US", "christmas", "Christmas Day", fixed(12, 25), {
+  h("US", "christmas", "Natal", fixed(12, 25), {
     type: "Federal",
     contentId: "christmas",
     aliases: ["christmas"],
@@ -163,29 +163,29 @@ const US: HolidayRuleDefinition[] = [
 /* ------------------------------------------------------------------ */
 
 const GB: HolidayRuleDefinition[] = [
-  h("GB", "new-years-day", "New Year's Day", fixed(1, 1), {
+  h("GB", "new-years-day", "Ano Novo", fixed(1, 1), {
     type: "Bank Holiday",
   }),
-  h("GB", "good-friday", "Good Friday", easter(-2), {
+  h("GB", "good-friday", "Sexta-Feira Santa", easter(-2), {
     type: "Bank Holiday",
   }),
-  h("GB", "easter-monday", "Easter Monday", easter(1), {
+  h("GB", "easter-monday", "Segunda-Feira de Páscoa", easter(1), {
     type: "Bank Holiday",
   }),
-  h("GB", "early-may-bank-holiday", "Early May Bank Holiday", nth(5, 1, 1), {
+  h("GB", "early-may-bank-holiday", "Fins de Semana de Maio", nth(5, 1, 1), {
     type: "Bank Holiday",
   }),
-  h("GB", "spring-bank-holiday", "Spring Bank Holiday", nth(5, 1, -1), {
+  h("GB", "spring-bank-holiday", "Fins de Semana de Primavera", nth(5, 1, -1), {
     type: "Bank Holiday",
   }),
-  h("GB", "summer-bank-holiday", "Summer Bank Holiday", nth(8, 1, -1), {
+  h("GB", "summer-bank-holiday", "Fins de Semana de Verão", nth(8, 1, -1), {
     type: "Bank Holiday",
   }),
-  h("GB", "christmas", "Christmas Day", fixed(12, 25), {
+  h("GB", "christmas", "Natal", fixed(12, 25), {
     type: "Bank Holiday",
     contentId: "christmas",
   }),
-  h("GB", "boxing-day", "Boxing Day", fixed(12, 26), {
+  h("GB", "boxing-day", "Dia da Caixa", fixed(12, 26), {
     type: "Bank Holiday",
     contentId: "boxing-day",
   }),
@@ -196,41 +196,41 @@ const GB: HolidayRuleDefinition[] = [
 /* ------------------------------------------------------------------ */
 
 const CA: HolidayRuleDefinition[] = [
-  h("CA", "new-years-day", "New Year's Day", fixed(1, 1), {
+  h("CA", "new-years-day", "Ano Novo", fixed(1, 1), {
     type: "Statutory",
   }),
-  h("CA", "family-day", "Family Day", nth(2, 1, 3), {
+  h("CA", "family-day", "Dia da Família", nth(2, 1, 3), {
     type: "Statutory",
   }),
-  h("CA", "good-friday", "Good Friday", easter(-2), {
+  h("CA", "good-friday", "Sexta-Feira Santa", easter(-2), {
     type: "Statutory",
   }),
-  h("CA", "victoria-day", "Victoria Day", beforeDate(5, 25, 1), {
+  h("CA", "victoria-day", "Dia de Victoria", beforeDate(5, 25, 1), {
     type: "Statutory",
   }),
-  h("CA", "canada-day", "Canada Day", fixed(7, 1), {
+  h("CA", "canada-day", "Dia do Canadá", fixed(7, 1), {
     type: "Statutory",
   }),
-  h("CA", "labour-day", "Labour Day", nth(9, 1, 1), {
+  h("CA", "labour-day", "Dia do Trabalho", nth(9, 1, 1), {
     type: "Statutory",
     contentId: "labour-day-ca",
   }),
-  h("CA", "truth-and-reconciliation", "National Day for Truth and Reconciliation", fixed(9, 30), {
+  h("CA", "truth-and-reconciliation", "Dia Nacional de Verdade e Reconciliação", fixed(9, 30), {
     type: "Federal",
-    shortName: "Truth and Reconciliation",
+    shortName: "Verdade e Reconciliação",
   }),
-  h("CA", "thanksgiving", "Thanksgiving Day", nth(10, 1, 2), {
+  h("CA", "thanksgiving", "Dia de Ação de Graças", nth(10, 1, 2), {
     type: "Statutory",
     contentId: "thanksgiving-ca",
   }),
-  h("CA", "remembrance-day", "Remembrance Day", fixed(11, 11), {
+  h("CA", "remembrance-day", "Dia da Memória", fixed(11, 11), {
     type: "Federal",
   }),
-  h("CA", "christmas", "Christmas Day", fixed(12, 25), {
+  h("CA", "christmas", "Natal", fixed(12, 25), {
     type: "Statutory",
     contentId: "christmas",
   }),
-  h("CA", "boxing-day", "Boxing Day", fixed(12, 26), {
+  h("CA", "boxing-day", "Dia da Caixa", fixed(12, 26), {
     type: "Federal",
     contentId: "boxing-day",
   }),
@@ -241,30 +241,30 @@ const CA: HolidayRuleDefinition[] = [
 /* ------------------------------------------------------------------ */
 
 const AU: HolidayRuleDefinition[] = [
-  h("AU", "new-years-day", "New Year's Day", fixed(1, 1), {
+  h("AU", "new-years-day", "Ano Novo", fixed(1, 1), {
     type: "National",
   }),
-  h("AU", "australia-day", "Australia Day", fixed(1, 26), {
+  h("AU", "australia-day", "Dia da Austrália", fixed(1, 26), {
     type: "National",
   }),
-  h("AU", "good-friday", "Good Friday", easter(-2), {
+  h("AU", "good-friday", "Sexta-Feira Santa", easter(-2), {
     type: "National",
   }),
-  h("AU", "easter-monday", "Easter Monday", easter(1), {
+  h("AU", "easter-monday", "Segunda-Feira de Páscoa", easter(1), {
     type: "National",
   }),
-  h("AU", "anzac-day", "ANZAC Day", fixed(4, 25), {
+  h("AU", "anzac-day", "Dia ANZAC", fixed(4, 25), {
     type: "National",
     observed: false,
   }),
-  h("AU", "kings-birthday", "King's Birthday", nth(6, 1, 2), {
+  h("AU", "kings-birthday", "Aniversário do Rei", nth(6, 1, 2), {
     type: "National",
   }),
-  h("AU", "christmas", "Christmas Day", fixed(12, 25), {
+  h("AU", "christmas", "Natal", fixed(12, 25), {
     type: "National",
     contentId: "christmas",
   }),
-  h("AU", "boxing-day", "Boxing Day", fixed(12, 26), {
+  h("AU", "boxing-day", "Dia da Caixa", fixed(12, 26), {
     type: "National",
     contentId: "boxing-day",
   }),
@@ -275,59 +275,59 @@ const AU: HolidayRuleDefinition[] = [
 /* ------------------------------------------------------------------ */
 
 const FR: HolidayRuleDefinition[] = [
-  h("FR", "new-years-day", "New Year's Day", fixed(1, 1), {
+  h("FR", "new-years-day", "Ano Novo", fixed(1, 1), {
     type: "National",
     localName: "Jour de l'An",
     observed: false,
   }),
-  h("FR", "easter-monday", "Easter Monday", easter(1), {
+  h("FR", "easter-monday", "Segunda-Feira de Páscoa", easter(1), {
     type: "National",
     localName: "Lundi de Pâques",
     observed: false,
   }),
-  h("FR", "labor-day", "Labor Day", fixed(5, 1), {
+  h("FR", "labor-day", "Dia do Trabalho", fixed(5, 1), {
     type: "National",
     localName: "Fête du Travail",
     contentId: "labor-day-fr",
     observed: false,
   }),
-  h("FR", "victory-day", "WWII Victory Day", fixed(5, 8), {
+  h("FR", "victory-day", "Dia da Vitória", fixed(5, 8), {
     type: "National",
     localName: "Victoire 1945",
     contentId: "victory-day-fr",
     observed: false,
   }),
-  h("FR", "ascension-day", "Ascension Day", easter(39), {
+  h("FR", "ascension-day", "Ascensão", easter(39), {
     type: "National",
     localName: "Ascension",
     observed: false,
   }),
-  h("FR", "whit-monday", "Whit Monday", easter(50), {
+  h("FR", "whit-monday", "Segunda-Feira de Pentecostes", easter(50), {
     type: "National",
     localName: "Lundi de Pentecôte",
     observed: false,
   }),
-  h("FR", "bastille-day", "Bastille Day", fixed(7, 14), {
+  h("FR", "bastille-day", "Dia da Bastilha", fixed(7, 14), {
     type: "National",
     localName: "Fête Nationale",
     observed: false,
   }),
-  h("FR", "assumption-day", "Assumption Day", fixed(8, 15), {
+  h("FR", "assumption-day", "Assunção", fixed(8, 15), {
     type: "National",
     localName: "Assomption",
     observed: false,
   }),
-  h("FR", "all-saints-day", "All Saints' Day", fixed(11, 1), {
+  h("FR", "all-saints-day", "Dia de Todos os Santos", fixed(11, 1), {
     type: "National",
     localName: "Toussaint",
     observed: false,
   }),
-  h("FR", "armistice-day", "Armistice Day", fixed(11, 11), {
+  h("FR", "armistice-day", "Dia do Armistício", fixed(11, 11), {
     type: "National",
     localName: "Armistice 1918",
     observed: false,
   }),
-  h("FR", "christmas", "Christmas Day", fixed(12, 25), {
+  h("FR", "christmas", "Natal", fixed(12, 25), {
     type: "National",
     localName: "Noël",
     contentId: "christmas",
@@ -340,49 +340,49 @@ const FR: HolidayRuleDefinition[] = [
 /* ------------------------------------------------------------------ */
 
 const DE: HolidayRuleDefinition[] = [
-  h("DE", "new-years-day", "New Year's Day", fixed(1, 1), {
+  h("DE", "new-years-day", "Ano Novo", fixed(1, 1), {
     type: "Federal",
     localName: "Neujahr",
     observed: false,
   }),
-  h("DE", "good-friday", "Good Friday", easter(-2), {
+  h("DE", "good-friday", "Sexta-Feira Santa", easter(-2), {
     type: "Federal",
     localName: "Karfreitag",
     observed: false,
   }),
-  h("DE", "easter-monday", "Easter Monday", easter(1), {
+  h("DE", "easter-monday", "Segunda-Feira de Páscoa", easter(1), {
     type: "Federal",
     localName: "Ostermontag",
     observed: false,
   }),
-  h("DE", "labor-day", "Labor Day", fixed(5, 1), {
+  h("DE", "labor-day", "Dia do Trabalho", fixed(5, 1), {
     type: "Federal",
     localName: "Tag der Arbeit",
     contentId: "labor-day-de",
     observed: false,
   }),
-  h("DE", "ascension-day", "Ascension Day", easter(39), {
+  h("DE", "ascension-day", "Ascensão", easter(39), {
     type: "Federal",
     localName: "Christi Himmelfahrt",
     observed: false,
   }),
-  h("DE", "whit-monday", "Whit Monday", easter(50), {
+  h("DE", "whit-monday", "Segunda-Feira de Pentecostes", easter(50), {
     type: "Federal",
     localName: "Pfingstmontag",
     observed: false,
   }),
-  h("DE", "german-unity-day", "German Unity Day", fixed(10, 3), {
+  h("DE", "german-unity-day", "Unidade da Alemanha", fixed(10, 3), {
     type: "Federal",
     localName: "Tag der Deutschen Einheit",
     observed: false,
   }),
-  h("DE", "christmas", "Christmas Day", fixed(12, 25), {
+  h("DE", "christmas", "Natal", fixed(12, 25), {
     type: "Federal",
     localName: "1. Weihnachtstag",
     contentId: "christmas",
     observed: false,
   }),
-  h("DE", "st-stephens-day", "St. Stephen's Day", fixed(12, 26), {
+  h("DE", "st-stephens-day", "Dia de São Estêvão", fixed(12, 26), {
     type: "Federal",
     localName: "2. Weihnachtstag",
     contentId: "st-stephens-day",
@@ -395,59 +395,59 @@ const DE: HolidayRuleDefinition[] = [
 /* ------------------------------------------------------------------ */
 
 const IT: HolidayRuleDefinition[] = [
-  h("IT", "new-years-day", "New Year's Day", fixed(1, 1), {
+  h("IT", "new-years-day", "Ano Novo", fixed(1, 1), {
     type: "National",
     localName: "Capodanno",
     observed: false,
   }),
-  h("IT", "epiphany", "Epiphany", fixed(1, 6), {
+  h("IT", "epiphany", "Epifania", fixed(1, 6), {
     type: "National",
     localName: "Epifania",
     observed: false,
   }),
-  h("IT", "easter-monday", "Easter Monday", easter(1), {
+  h("IT", "easter-monday", "Segunda-Feira de Páscoa", easter(1), {
     type: "National",
     localName: "Lunedì dell'Angelo",
     observed: false,
   }),
-  h("IT", "liberation-day", "Liberation Day", fixed(4, 25), {
+  h("IT", "liberation-day", "Dia da Liberdade", fixed(4, 25), {
     type: "National",
     localName: "Festa della Liberazione",
     observed: false,
   }),
-  h("IT", "labor-day", "Labor Day", fixed(5, 1), {
+  h("IT", "labor-day", "Dia do Trabalho", fixed(5, 1), {
     type: "National",
     localName: "Festa del Lavoro",
     contentId: "labor-day-it",
     observed: false,
   }),
-  h("IT", "republic-day", "Republic Day", fixed(6, 2), {
+  h("IT", "republic-day", "Dia da República", fixed(6, 2), {
     type: "National",
     localName: "Festa della Repubblica",
     observed: false,
   }),
-  h("IT", "ferragosto", "Ferragosto / Assumption Day", fixed(8, 15), {
+  h("IT", "ferragosto", "Ferragosto / Assunção", fixed(8, 15), {
     type: "National",
     localName: "Ferragosto",
     observed: false,
   }),
-  h("IT", "all-saints-day", "All Saints' Day", fixed(11, 1), {
+  h("IT", "all-saints-day", "Dia de Todos os Santos", fixed(11, 1), {
     type: "National",
     localName: "Tutti i Santi",
     observed: false,
   }),
-  h("IT", "immaculate-conception", "Immaculate Conception", fixed(12, 8), {
+  h("IT", "immaculate-conception", "Imaculada Conceição", fixed(12, 8), {
     type: "National",
     localName: "Immacolata Concezione",
     observed: false,
   }),
-  h("IT", "christmas", "Christmas Day", fixed(12, 25), {
+  h("IT", "christmas", "Natal", fixed(12, 25), {
     type: "National",
     localName: "Natale",
     contentId: "christmas",
     observed: false,
   }),
-  h("IT", "st-stephens-day", "St. Stephen's Day", fixed(12, 26), {
+  h("IT", "st-stephens-day", "Dia de São Estêvão", fixed(12, 26), {
     type: "National",
     localName: "Santo Stefano",
     contentId: "st-stephens-day",
@@ -460,7 +460,7 @@ const IT: HolidayRuleDefinition[] = [
 /* ------------------------------------------------------------------ */
 
 const IN: HolidayRuleDefinition[] = [
-  h("IN", "republic-day", "Republic Day", fixed(1, 26), {
+  h("IN", "republic-day", "Dia da República", fixed(1, 26), {
     type: "National",
     contentId: "republic-day-in",
     observed: false,
@@ -501,7 +501,7 @@ const IN: HolidayRuleDefinition[] = [
     observed: false,
     coverageEnd: 2027,
   }),
-  h("IN", "good-friday", "Good Friday", easter(-2), {
+  h("IN", "good-friday", "Sexta-Feira Santa", easter(-2), {
     type: "Gazetted",
     observed: false,
   }),
@@ -531,7 +531,7 @@ const IN: HolidayRuleDefinition[] = [
     observed: false,
     coverageEnd: 2027,
   }),
-  h("IN", "independence-day", "Independence Day", fixed(8, 15), {
+  h("IN", "independence-day", "Independência da Índia", fixed(8, 15), {
     type: "National",
     contentId: "independence-day-in",
     observed: false,
@@ -575,15 +575,47 @@ const IN: HolidayRuleDefinition[] = [
     observed: false,
     coverageEnd: 2027,
   }),
-  h("IN", "christmas", "Christmas Day", fixed(12, 25), {
+  h("IN", "christmas", "Natal", fixed(12, 25), {
     type: "Gazetted",
     contentId: "christmas",
     observed: false,
   }),
 ];
 
+/* ------------------------------------------------------------------ */
+/* Portugal                                                            */
+/* ------------------------------------------------------------------ */
+
+const PT: HolidayRuleDefinition[] = [
+  h("PT", "new-years-day", "Ano Novo", fixed(1, 1), {
+    type: "Nacional",
+  }),
+  h("PT", "good-friday", "Sexta-Feira Santa", easter(-2), {
+    type: "Nacional",
+  }),
+  h("PT", "labor-day", "Dia do Trabalho", fixed(5, 1), {
+    type: "Nacional",
+  }),
+  h("PT", "portugal-day", "Dia de Portugal", fixed(6, 10), {
+    type: "Nacional",
+  }),
+  h("PT", "assumption-day", "Assunção de Nossa Senhora", fixed(8, 15), {
+    type: "Nacional",
+  }),
+  h("PT", "all-saints-day", "Todos os Santos", fixed(11, 1), {
+    type: "Nacional",
+  }),
+  h("PT", "armistice-day", "Dia do Armistício", fixed(11, 11), {
+    type: "Nacional",
+  }),
+  h("PT", "christmas", "Natal", fixed(12, 25), {
+    type: "Nacional",
+  }),
+];
+
 export const HOLIDAY_RULES: HolidayRuleDefinition[] = [
   ...BR,
+  ...PT,
   ...US,
   ...GB,
   ...CA,
