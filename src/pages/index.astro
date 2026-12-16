@@ -400,7 +400,7 @@ const FAQS = [
                   checked
                 />
                 <span id="exclude-holidays-label">
-                  Excluir feriados federais dos EUA dos dias úteis
+                  Excluir feriados públicos de Brasil dos dias úteis
                 </span>
               </label>
             </div>
@@ -611,7 +611,7 @@ const FAQS = [
           </div>
 
           <!-- Holidays in this range component -->
-          <HolidayList country="US" />
+          <HolidayList country="BR" />
         </section>
       </div>
 
@@ -825,11 +825,11 @@ const FAQS = [
               <h2 class="text-lg font-bold text-ink flex items-center gap-2">
                 <img
                   id="bd-flag"
-                  src="/flags/us.svg"
-                  alt="Bandeira dos Estados Unidos"
+                  src="/flags/br.svg"
+                  alt="Bandeira do Brasil"
                   class="w-6 h-4.5 object-cover rounded-[2px] shadow-2xs border border-hairline/60 shrink-0 inline-block align-middle"
                 />
-                <span id="bd-country-name">Estados Unidos</span> Dias Úteis
+                <span id="bd-country-name">Brasil</span> Dias Úteis
               </h2>
               <p class="text-xs text-mute mt-0.5">
                 Conte dias trabalhados entre duas datas, excluindo fins de semana e
@@ -837,7 +837,7 @@ const FAQS = [
               </p>
             </div>
             <div class="flex items-center gap-2">
-              <CountrySelector />
+              <CountrySelector id="bd-country-select" />
             </div>
           </div>
 
@@ -868,7 +868,7 @@ const FAQS = [
                   checked
                 />
                 <span id="bd-exclude-holidays-label">
-                  Excluir feriados federais dos EUA dos dias úteis
+                  Excluir feriados públicos de Brasil dos dias úteis
                 </span>
               </label>
             </div>
@@ -1025,11 +1025,11 @@ const FAQS = [
               >
                 <img
                   id="hub-flag"
-                  src="/flags/us.svg"
-                  alt="Bandeira dos Estados Unidos"
+                  src="/flags/br.svg"
+                  alt="Bandeira do Brasil"
                   class="w-6 h-4.5 object-cover rounded-[2px] shadow-2xs border border-hairline/60 shrink-0 inline-block align-middle"
                 />
-                <span id="hub-country-name">Estados Unidos</span> Feriados
+                <span id="hub-country-name">Brasil</span> Feriados
                 Nacionais
               </h2>
               <p id="holidays-hub-subtitle" class="text-xs text-mute mt-0.5">
@@ -1091,20 +1091,10 @@ const FAQS = [
             <p>
               Esta página é mais que uma subtração básica. Ela funciona como um
               <strong class="text-ink font-semibold">contador de datas</strong>
-              e uma
-              <strong class="text-ink font-semibold">calculadora de quantos dias</strong>
-              , uma{' '}
-              <strong class="text-ink font-semibold">
-                calculadora de diferença de dias
-              </strong>
-              , uma{' '}
-              <strong class="text-ink font-semibold">
-                calculadora de número de dias
-              </strong>{" "}
-              e uma
-              <strong class="text-ink font-semibold">
-                calculadora de dias úteis
-              </strong>{" "}
+              e uma <strong class="text-ink font-semibold">calculadora de quantos dias</strong>
+              , uma <strong class="text-ink font-semibold">calculadora de diferença de dias</strong>
+              , uma <strong class="text-ink font-semibold">calculadora de número de dias</strong>
+              e uma <strong class="text-ink font-semibold">calculadora de dias úteis</strong>
               em um só lugar. Cada resultado aparece em dias calendário, semanas e
               dias, meses e anos, e em horas, minutos e segundos — então a mesma
               resposta serve para uma dúvida rápida, um prazo legal ou uma planilha
@@ -1264,7 +1254,7 @@ const FAQS = [
           <div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-6">
             <div>
               <h3 class="font-semibold text-ink mb-1.5 text-sm">
-                Calculadora de Diferença de Dias
+                <a href="/" class="text-link hover:text-link-deep">Calculadora de Diferença de Dias</a>
               </h3>
               <p class="text-sm leading-relaxed text-body">
                 Dê qualquer duas datas — 3 de janeiro e 31 de dezembro, a assinatura
@@ -1275,13 +1265,12 @@ const FAQS = [
             </div>
             <div>
               <h3 class="font-semibold text-ink mb-1.5 text-sm">
-                Calculadora de Dias Úteis
+                <a href="/business-dias" class="text-link hover:text-link-deep">Calculadora de Dias Úteis</a>
               </h3>
               <p class="text-sm leading-relaxed text-body">
                 Mantenha a opção de dias trabalhados ativada e o período é recountado
                 com sábados e domingos removidos. Escolha um país e seus feriados
-                públicos também são ignorados, então um projeto que abrange o Natal não
-                conta isso como um dia trabalhado. Use para SLAs, janelas de entrega e
+                públicos também são ignorados. Use para SLAs, janelas de entrega e
                 faturamento.
               </p>
             </div>
@@ -1299,13 +1288,13 @@ const FAQS = [
             </div>
             <div>
               <h3 class="font-semibold text-ink mb-1.5 text-sm">
-                Calculadora de Horas para Dias
+                <a href="/add-subtract" class="text-link hover:text-link-deep">Calculadora de Horas para Dias</a>
               </h3>
               <p class="text-sm leading-relaxed text-body">
-                Não queria fazer a divisão manualmente. Digite o número de horas e a
-                calculadora mostra quantos dias, horas restantes e o total em minutos e
-                segundos. Use para estimativas de projeto, horas de voo, turnos de
-                trabalho e verificações de folha de pagamento.
+                Converta horas para dias automaticamente. A calculadora mostra quantos
+                dias, horas restantes e o total em minutos e segundos. Use para
+                estimativas de projeto, horas de voo, turnos de trabalho e verificações
+                de folha de pagamento.
               </p>
             </div>
             <div>
@@ -1322,13 +1311,13 @@ const FAQS = [
             </div>
             <div>
               <h3 class="font-semibold text-ink mb-1.5 text-sm">
-                Contagem Regressiva de Feriados
+                <a href="/holidays" class="text-link hover:text-link-deep">Contagem Regressiva de Feriados</a>
               </h3>
               <p class="text-sm leading-relaxed text-body">
-                Abra a aba de Feriados ou a página de Feriados Nacionais e escolha seu
-                país. Cada feriado mostra quantos dias, horas e minutos restam, com
-                dicas como Amanhã ou Em 24 dias para deixar o countdown extra claro.
-                Ideal para planejar tempo livre, viagens e fechamentos.
+                Veja exatamente quantos dias, horas e minutos faltam para cada feriado
+                nacional do seu país. Escolha o país e o ano, e cada feriado mostra uma
+                contagem regressiva ao vivo. Ideal para planejar tempo livre, viagens
+                e fechamentos.
               </p>
             </div>
 
@@ -1539,21 +1528,12 @@ existe e é contado como qualquer outra data, e um período inclusivo adiciona o
 </Layout>
 
 <script>
-  // ------------------------------------------------------------------
-  // Embedded country data (serialised from COUNTRIES for client use)
-  // ------------------------------------------------------------------
-  const COUNTRIES = {
-    BR: { code: "BR", name: "Brasil", shortName: "BR" },
-    US: { code: "US", name: "Estados Unidos", shortName: "US" },
-    GB: { code: "GB", name: "Reino Unido", shortName: "UK" },
-    CA: { code: "CA", name: "Canadá", shortName: "Canada" },
-    AU: { code: "AU", name: "Austrália", shortName: "Australia" },
-    FR: { code: "FR", name: "França", shortName: "France" },
-    DE: { code: "DE", name: "Alemanha", shortName: "Germany" },
-    IT: { code: "IT", name: "Itália", shortName: "Italy" },
-    IN: { code: "IN", name: "Índia", shortName: "India" },
-    PT: { code: "PT", name: "Portugal", shortName: "PT" },
-  };
+  import {
+    effectiveDate,
+    getOccurrencesForCountry,
+    getOccurrencesForYears,
+  } from "../lib/holidayEngine";
+  import { countryInfoFor, resolveSelectedCountry } from "../lib/countrySelection";
 
   // ------------------------------------------------------------------
   // Helpers
@@ -1675,58 +1655,41 @@ existe e é contado como qualquer outra data, e um período inclusivo adiciona o
   // Country selector → UI updates
   // ------------------------------------------------------------------
 
-  const initFlag = "/flags/us.svg";
-
-  function setFlag(imgEl: HTMLImageElement | null, countryCode: string) {
-    if (!imgEl) return;
-    const url = `/flags/${countryCode.toLowerCase()}.svg`;
-    const prev = imgEl.src;
-    imgEl.src = url;
-    imgEl.alt = countryCode.toUpperCase();
-    imgEl.classList.remove("opacity-0");
-    if (prev && prev !== url) URL.revokeObjectURL(prev);
-  }
+  let currentCountry = resolveSelectedCountry();
 
   function updateCountryUI(code: string) {
-    const flag = $("#hub-flag") as HTMLImageElement | null;
-    const name = $("#hub-country-name") as HTMLElement | null;
-    const title = $("#holidays-hub-title") as HTMLElement | null;
-    const sub = $("#holidays-hub-subtitle") as HTMLElement | null;
+    const country = countryInfoFor(code);
+    currentCountry = country;
+    const countryName = country.name;
+    const flagSrc = `/flags/${country.code.toLowerCase()}.svg`;
 
-    if (flag) setFlag(flag, code);
-    if (name) name.textContent = COUNTRIES[code]?.name ?? code.toUpperCase();
+    const title = $("#holidays-hub-title") as HTMLElement | null;
     if (title) {
-      const short = COUNTRIES[code]?.shortName ?? code.toUpperCase();
-      title.innerHTML = `<img id="hub-flag" src="/flags/${code.toLowerCase()}.svg" alt="${code.toUpperCase()}" class="w-6 h-4.5 object-cover rounded-[2px] shadow-2xs border border-hairline/60 shrink-0 inline-block align-middle"><span id="hub-country-name">${COUNTRIES[code]?.name ?? code.toUpperCase()}</span> Feriados Nacionais`;
+      title.innerHTML = `<img id="hub-flag" src="${flagSrc}" alt="Bandeira de ${countryName}" class="w-6 h-4.5 object-cover rounded-[2px] shadow-2xs border border-hairline/60 shrink-0 inline-block align-middle"><span id="hub-country-name">${countryName}</span> Feriados Nacionais`;
     }
+
+    const sub = $("#holidays-hub-subtitle") as HTMLElement | null;
     if (sub) {
-      const b = COUNTRIES[code]?.base ?? code.toUpperCase();
-      sub.textContent = `Escolha um ano para ver todos os feriados nacionais de ${b}. Cada linha mostra a contagem regressiva em dias, horas e minutos.`;
+      sub.textContent = `Escolha um ano para ver todos os feriados nacionais de ${countryName}. Cada linha mostra a contagem regressiva em dias, horas e minutos.`;
+    }
+
+    // ── Duration tab: exclusion label follows the selected country ──
+    const excludeLabel = $("#exclude-holidays-label") as HTMLElement | null;
+    if (excludeLabel) {
+      excludeLabel.textContent = `Excluir feriados públicos de ${countryName} dos dias úteis`;
     }
 
     // ── Business Days tab country wiring ──
-    const bdFlag = $("#bd-flag") as HTMLImageElement | null;
-    const bdName = $("#bd-country-name") as HTMLElement | null;
-    const bdTitle = $("#bd-country-name")?.parentElement as HTMLElement | null;
     const bdExcludeLabel = $("#bd-exclude-holidays-label") as HTMLElement | null;
 
-    if (bdFlag) setFlag(bdFlag, code);
-    if (bdName) bdName.textContent = COUNTRIES[code]?.name ?? code.toUpperCase();
-
-    // Update the BD country name in the heading
     const bdHeading = $("#bd-country-name")?.closest("h2") as HTMLElement | null;
     if (bdHeading) {
-      bdHeading.innerHTML = `<img id="bd-flag" src="/flags/${code.toLowerCase()}.svg" alt="${code.toUpperCase()}" class="w-6 h-4.5 object-cover rounded-[2px] shadow-2xs border border-hairline/60 shrink-0 inline-block align-middle"><span id="bd-country-name">${COUNTRIES[code]?.name ?? code.toUpperCase()}</span> Dias Úteis`;
+      bdHeading.innerHTML = `<img id="bd-flag" src="${flagSrc}" alt="Bandeira de ${countryName}" class="w-6 h-4.5 object-cover rounded-[2px] shadow-2xs border border-hairline/60 shrink-0 inline-block align-middle"><span id="bd-country-name">${countryName}</span> Dias Úteis`;
     }
 
     if (bdExcludeLabel) {
-      const b = COUNTRIES[code]?.base ?? code.toUpperCase();
-      bdExcludeLabel.textContent = `Excluir feriados federais de ${b} dos dias úteis`;
+      bdExcludeLabel.textContent = `Excluir feriados públicos de ${countryName} dos dias úteis`;
     }
-
-    // ── Holiday tab identifier ──
-    const holidayTabLabel = $("#holidays-hub-title span:last-child") as HTMLElement | null;
-    if (holidayTabLabel) holidayTabLabel.textContent = `Feriados Nacionais`;
 
     // Holidays nav label stays generic ("Feriados") — do NOT set to country code.
     const navHolidaysLabel = $("#nav-holidays-tab-label") as HTMLElement | null;
@@ -1737,16 +1700,24 @@ existe e é contado como qualquer outra data, e um período inclusivo adiciona o
     if (mobileHolidaysLabel) mobileHolidaysLabel.textContent = "Feriados";
   }
 
-  const countrySelector = document.getElementById("country-selector") as HTMLSelectElement | null;
-  countrySelector?.addEventListener("change", () => {
-    const code = countrySelector.value;
+  function applyCountry(code: string) {
     updateCountryUI(code);
     // Re-render holidays hub when country changes
-    loadHolidaysForTab(code, $("#holiday-year-select")?.value ?? "2026");
+    const year = ($("#holiday-year-select") as HTMLSelectElement | null)?.value ?? "2026";
+    loadHolidaysForTab(currentCountry.code, year);
+    // Holiday exclusion is country specific, so refresh both calculators.
+    updateResults();
+    updateBusinessDaysResults();
+  }
+
+  // The header selector is the single source of truth for the chosen country.
+  document.addEventListener("country-change", (event) => {
+    const code = (event as CustomEvent<{ code?: string }>).detail?.code;
+    if (code) applyCountry(code);
   });
 
-  // Initialize country UI with default (US)
-  updateCountryUI("US");
+  // Initialize the UI with the country the selector resolved (URL → stored → default).
+  updateCountryUI(resolveSelectedCountry().code);
 
   // ------------------------------------------------------------------
   // Tab switching (URL hash / data-tab)
@@ -1930,32 +1901,23 @@ existe e é contado como qualquer outra data, e um período inclusivo adiciona o
   }
 
   function countHolidaysInRange(start: Date, end: Date): number {
-    // Count US federal holidays in range (simplified)
-    let count = 0;
-    const y = start.getFullYear();
-    const holidays = getUSHolidays(y);
-    for (const h of holidays) {
-      const hd = new Date(h.date);
-      if (hd >= start && hd <= end) count += 1;
-    }
-    const y2 = end.getFullYear();
-    if (y2 !== y) {
-      const holidays2 = getUSHolidays(y2);
-      for (const h of holidays2) {
-        const hd = new Date(h.date);
-        if (hd >= start && hd <= end) count += 1;
-      }
-    }
-    return count;
-  }
+    // Public holidays of the selected country, counted on their observed date.
+    const startYear = start.getFullYear();
+    const endYear = end.getFullYear();
+    const from = formatDateISO(start);
+    const to = formatDateISO(end);
+    const occurrences = getOccurrencesForYears(
+      currentCountry.code,
+      startYear - 1,
+      endYear + 1,
+    );
 
-  function getUSHolidays(year: number) {
-    // Simplified US federal holidays
-    return [
-      { name: "New Year's Day", date: `${year}-01-01` },
-      { name: "Independence Day", date: `${year}-07-04` },
-      { name: "Christmas Day", date: `${year}-12-25` },
-    ];
+    const datesInRange = new Set<string>();
+    for (const occurrence of occurrences) {
+      const date = effectiveDate(occurrence);
+      if (date >= from && date <= to) datesInRange.add(date);
+    }
+    return datesInRange.size;
   }
 
   function updateResults() {
@@ -2243,63 +2205,21 @@ existe e é contado como qualquer outra data, e um período inclusivo adiciona o
 
   const HOLIDAYS_CACHE = new Map<string, HolidayEntry[]>();
 
-  // Simplified holiday data for demo - in production this would come from an API
-  const SIMPLE_HOLIDAYS: Record<string, { name: string; date: string }[]> = {
-    US: [
-      { name: "Ano Novo", date: "2026-01-01" },
-      { name: "Dia de Martin Luther King Jr.", date: "2026-01-19" },
-      { name: "Dia dos Presidentes", date: "2026-02-16" },
-      { name: "Memorial Day", date: "2026-05-25" },
-      { name: "Independência dos EUA", date: "2026-07-04" },
-      { name: "Dia do Trabalho", date: "2026-09-07" },
-      { name: "Dia de Columbus", date: "2026-10-12" },
-      { name: "Dia dos Veteranos", date: "2026-11-11" },
-      { name: "Dia de Ação de Graças", date: "2026-11-26" },
-      { name: "Natal", date: "2026-12-25" },
-    ],
-    BR: [
-      { name: "Confraternização Universal", date: "2026-01-01" },
-      { name: "Carnaval", date: "2026-02-17" },
-      { name: "Sexta-feira Santa", date: "2026-04-03" },
-      { name: "Páscoa", date: "2026-04-05" },
-      { name: "Tiradentes", date: "2026-04-21" },
-      { name: "Dia do Trabalho", date: "2026-05-01" },
-      { name: "Congonhas-do-Campo", date: "2026-06-10" },
-      { name: "Corpus Christi", date: "2026-06-18" },
-      { name: "Tireo", date: "2026-06-21" },
-      { name: "Independência do Brasil", date: "2026-09-07" },
-      { name: "Nossa Senhora Aparecida", date: "2026-10-12" },
-      { name: "Feriado Constitucional", date: "2026-11-02" },
-      { name: "Proclamação da República", date: "2026-11-15" },
-      { name: "Natal", date: "2026-12-25" },
-    ],
-    GB: [
-      { name: "Ano Novo", date: "2026-01-01" },
-      { name: "Sexta-feira Santa", date: "2026-04-03" },
-      { name: "Segunda-feira de Páscoa", date: "2026-04-06" },
-      { name: "Feriado Bancário de Maio", date: "2026-05-04" },
-      { name: "Feriado Bancário de Primavera", date: "2026-05-25" },
-      { name: "Feriado Bancário de Verão", date: "2026-08-31" },
-      { name: "Natal", date: "2026-12-25" },
-      { name: "Dia de Boxing", date: "2026-12-26" },
-    ],
-  };
-
   function getHolidaysForCountryAndYear(countryCode: string, year: string): HolidayEntry[] {
     const cacheKey = `${countryCode}-${year}`;
     if (HOLIDAYS_CACHE.has(cacheKey)) {
       return HOLIDAYS_CACHE.get(cacheKey)!;
     }
 
-    const holidays = SIMPLE_HOLIDAYS[countryCode] ?? SIMPLE_HOLIDAYS["US"];
     const yearNum = parseInt(year, 10);
-    const entries: HolidayEntry[] = holidays
-      .filter((h) => h.date.startsWith(String(yearNum)))
-      .map((h) => ({
-        name: h.name,
-        date: h.date,
-        countryCode,
-      }));
+    const country = countryInfoFor(countryCode);
+    const entries: HolidayEntry[] = getOccurrencesForCountry(country.code, yearNum).map(
+      (occurrence) => ({
+        name: occurrence.definition.name,
+        date: occurrence.date,
+        countryCode: country.code,
+      }),
+    );
 
     HOLIDAYS_CACHE.set(cacheKey, entries);
     return entries;
@@ -2366,14 +2286,12 @@ existe e é contado como qualquer outra data, e um período inclusivo adiciona o
   }
 
   // Load holidays for initial tab view
-  const initCountry = countrySelector?.value ?? "US";
-  const initYear = $("#holiday-year-select")?.value ?? "2026";
-  loadHolidaysForTab(initCountry, initYear);
+  const initYear = ($("#holiday-year-select") as HTMLSelectElement | null)?.value ?? "2026";
+  loadHolidaysForTab(currentCountry.code, initYear);
 
   $("#holiday-year-select")?.addEventListener("change", async () => {
-    const code = countrySelector?.value ?? "US";
     const year = ($("#holiday-year-select") as HTMLSelectElement).value;
-    await loadHolidaysForTab(code, year);
+    await loadHolidaysForTab(currentCountry.code, year);
   });
 
   // Initial results update

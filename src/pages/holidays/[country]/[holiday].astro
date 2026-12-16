@@ -43,7 +43,7 @@ const nextYearOccurrence = next
   : undefined;
 
 const daysAway = next ? diffCalendarDays(today, next.date) : null;
-const offsetSlug = daysAway !== null ? `${daysAway}-days-from-today` : "";
+const offsetSlug = daysAway !== null ? `${daysAway}-dias-de-hoje` : "";
 const offsetHref =
   offsetSlug && DATE_OFFSET_BY_SLUG[offsetSlug]
     ? `/add-subtract/${offsetSlug}/`
@@ -296,7 +296,7 @@ const eventSchema = next
                 <h2 class="text-sm font-semibold text-ink mb-3">Conte assim</h2>
                 <div class="space-y-2.5">
                   <a
-                    href={`/business-days/${country.businessSlug}/`}
+                    href={`/business-dias/${country.businessSlug}/`}
                     class="block p-3 rounded-md border border-hairline hover:border-link/40 transition-colors group"
                   >
                     <span class="block text-xs font-medium text-ink group-hover:text-link transition-colors">

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://onlinedayscalculator.com/sitemap-index.xml
+Sitemap: https://calculadoradediasonline.com/sitemap-index.xml

@@ -1,6 +1,16 @@
 import type { ISODate } from "../lib/dateMath";
 
-export type CountryCode = "US" | "FR" | "IT" | "IN" | "GB" | "DE" | "CA" | "AU";
+export type CountryCode =
+  | "US"
+  | "FR"
+  | "IT"
+  | "IN"
+  | "GB"
+  | "DE"
+  | "CA"
+  | "AU"
+  | "BR"
+  | "PT";
 
 export type ObservedRule = "us-federal" | "next-weekday" | "none";
 
@@ -15,7 +25,7 @@ export interface CountryInfo {
   code: CountryCode;
   /** Slug used by the holiday pages (/holidays/[slug]/). */
   slug: string;
-  /** Human-friendly slug used by the business-days pages (/business-days/[slug]/). */
+  /** Human-friendly slug used by the business-days pages (/business-dias/[slug]/). */
   businessSlug: string;
   name: string;
   /** Short label used in tight SEO titles (e.g. "US", "UK", "Australia"). */

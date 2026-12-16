@@ -5,7 +5,7 @@ import type { APIRoute } from "astro";
  * generated `sitemap-0.xml`, so both `/sitemap.xml` and `/sitemap-index.xml` work.
  */
 export const GET: APIRoute = ({ site }) => {
-  const baseUrl = site?.href ?? "https://onlinedayscalculator.com/";
+  const baseUrl = site?.href ?? "https://calculadoradediasonline.com/";
   const sitemap0Url = new URL("sitemap-0.xml", baseUrl).href;
   const lastmod = new Date().toISOString();
 

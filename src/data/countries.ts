@@ -1,4 +1,6 @@
-const countries = {
+import type { CountryInfo } from "../lib/holidayTypes";
+
+const countries: Record<string, CountryInfo> = {
 BR: {
     code: "BR",
     slug: "br",
@@ -233,10 +235,19 @@ BR: {
 
 export const COUNTRIES = countries;
 export const COUNTRY_LIST = Object.values(countries);
+export const COUNTRY_BY_SLUG: Record<string, CountryInfo> = Object.fromEntries(
+  COUNTRY_LIST.map((country) => [country.slug, country]),
+);
 
 export function resolveCountryParam(param: string | null | undefined): (typeof COUNTRIES)[keyof typeof COUNTRIES] | undefined {
   if (!param) return undefined;
+  const needle = param.trim().toLowerCase();
+  if (!needle) return undefined;
   return Object.values(COUNTRIES).find(
-    (country) => country.slug === param || country.code === param
+    (country) =>
+      country.slug.toLowerCase() === needle ||
+      country.code.toLowerCase() === needle ||
+      country.businessSlug.toLowerCase() === needle ||
+      country.shortName.toLowerCase() === needle
   );
 }

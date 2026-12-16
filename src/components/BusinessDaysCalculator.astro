@@ -88,7 +88,7 @@ const defaults = summarizeBusinessRange(country.code, defaultStart, defaultEnd, 
       </label>
       <label class="flex items-center gap-2 cursor-pointer text-sm text-body select-none">
         <input type="checkbox" id="exclude-holidays" class="rounded border-hairline text-link focus:ring-link w-4 h-4 cursor-pointer" checked />
-        <span id="exclude-holidays-label">Excluir feriados públicos nacionais</span>
+        <span id="exclude-holidays-label">Excluir feriados públicos de {country.name} dos dias úteis</span>
       </label>
     </div>
   </div>
@@ -165,29 +165,9 @@ const defaults = summarizeBusinessRange(country.code, defaultStart, defaultEnd, 
     isISODate,
     todayISO,
   } from "../lib/dateMath";
-  import { countBusinessDays, effectiveDate, getOccurrencesForYears } from "../lib/holidayEngine";
-  import { COUNTRIES, resolveCountryParam } from "../data/countries";
-
-  type CountryInfo = (typeof COUNTRIES)[keyof typeof COUNTRIES];
-
-  function resolveCountry(): CountryInfo {
-    try {
-      const params = new URLSearchParams(window.location.search);
-      const fromUrl = resolveCountryParam(params.get("country"));
-      if (fromUrl) return fromUrl;
-      const pageCountry = document
-        .querySelector("[data-default-country]")
-        ?.getAttribute("data-default-country");
-      const fromPage = resolveCountryParam(pageCountry);
-      if (fromPage) return fromPage;
-      const stored = localStorage.getItem("selected_country");
-      if (stored && COUNTRIES[stored as keyof typeof COUNTRIES]) {
-        return COUNTRIES[stored as keyof typeof COUNTRIES];
-      }
-    } catch {}
-    return COUNTRIES.US;
-  }
-
+  import { countBusinessDays, effectiveDate, getOccurrencesForYears } from "../lib/holidayEngine";
+  import { countryFromEvent, resolveSelectedCountry } from "../lib/countrySelection";
+
   document.addEventListener("DOMContentLoaded", () => {
     const startInput = document.getElementById("start-date") as HTMLInputElement | null;
     const endInput = document.getElementById("end-date") as HTMLInputElement | null;
@@ -199,7 +179,7 @@ const defaults = summarizeBusinessRange(country.code, defaultStart, defaultEnd, 
     const swapBtn = document.getElementById("swap-btn");
     const rangeButtons = document.querySelectorAll(".quick-range-btn");
 
-    let country = resolveCountry();
+    let country = resolveSelectedCountry();
     // Do not write query parameters during the first render.
     let syncUrlEnabled = false;
 
@@ -218,8 +198,11 @@ const defaults = summarizeBusinessRange(country.code, defaultStart, defaultEnd, 
       if (el) el.textContent = value;
     }
 
-    function syncCountryLabel() {
-      setText("exclude-holidays-label", `Excluir feriados públicos nacionais`);
+    function syncCountryLabel() {
+      setText(
+        "exclude-holidays-label",
+        `Excluir feriados públicos de ${country.name} dos dias úteis`,
+      );
     }
 
     function getWeekend(): number[] {
@@ -361,10 +344,10 @@ const defaults = summarizeBusinessRange(country.code, defaultStart, defaultEnd, 
       calculate();
     });
 
-    document.addEventListener("country-change", () => {
-      country = resolveCountry();
-      syncCountryLabel();
-      calculate();
+    document.addEventListener("country-change", (event) => {
+      country = countryFromEvent((event as CustomEvent).detail);
+      syncCountryLabel();
+      calculate();
     });
 
     syncCountryLabel();
